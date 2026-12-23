@@ -1,0 +1,9 @@
+kata_kunci,tren,p_HR,sen_per_tahun,changepoint,p_pettitt,rerata_sebelum,rerata_sesudah
+deepfake,increasing,3e-05,0.67925,2024-03,0.0,2.41026,4.875
+suara AI,increasing,0.0,1.8,2024-04,0.0,1.3,7.22581
+video AI,increasing,0.00013,17.05263,2023-12,0.0,3.86111,60.42857
+penipuan online,decreasing,0.0,-0.45283,2024-01,0.0,5.48649,3.85294
+telepon penipuan,no trend,0.16393,-0.70588,2025-06,0.00018,14.61111,9.94118
+penipuan investasi,no trend,0.11088,-1.09091,2022-07,0.0,18.42105,10.13462
+cek fakta,no trend,0.27026,0.6,2024-09,0.25493,41.22222,41.73077
+video palsu,no trend,0.69778,0.0,2025-10,0.00672,7.74138,10.61538

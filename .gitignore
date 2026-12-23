@@ -1,0 +1,15 @@
+# Sistem dan lingkungan Python
+.DS_Store
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Arsip kerja (dua di antaranya melewati batas 100 MB per file di GitHub)
+*.zip
+*.rar
+
+# Salinan ganda dari analysis/data/raw/bps/statistik_telekomunikasi_2025.pdf
+/BPS0000-statistik_telekomunikasi_indonesia_2025.pdf
+
+# Berkas berisi data pribadi ketua tim
+*Orisinalitas*

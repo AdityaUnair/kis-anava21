@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagram KIS ANAVA #21 — Konsep & Alur</title>
+<style>
+  :root{
+    --cream:#F3EFE6; --paper:#FBF9F4; --navy:#0F1E36; --navy2:#2B3A55; --muted:#6B7280;
+    --terra:#C8553D; --terra-l:#F6E1DB; --green:#1B998B; --green-l:#DDF1EE; --sage:#4A7C59;
+    --line:#D8D2C4; --amber:#B7791F; --amber-l:#FBEFD9;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--navy);font:15px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+  .wrap{max-width:1080px;margin:0 auto;padding:40px 24px 80px}
+  header h1{font-size:28px;margin:0 0 4px;letter-spacing:-.01em}
+  header p{margin:0;color:var(--muted)}
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 8px}
+  nav a{font-size:13px;color:var(--navy2);text-decoration:none;border:1px solid var(--line);padding:4px 10px;border-radius:999px;background:var(--paper)}
+  section{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px;margin-top:24px}
+  h2{font-size:19px;margin:0 0 4px}
+  .sub{color:var(--muted);font-size:13px;margin:0 0 18px}
+  .row{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}
+  .box{border:1.5px solid var(--navy);border-radius:10px;padding:10px 12px;background:#fff;font-size:13.5px}
+  .box b{display:block;font-size:14px}
+  .box small{color:var(--muted);display:block}
+  .navy{background:var(--navy);color:#fff;border-color:var(--navy)} .navy small{color:#C9D2E3}
+  .terra{border-color:var(--terra);background:var(--terra-l)}
+  .green{border-color:var(--green);background:var(--green-l)}
+  .amber{border-color:var(--amber);background:var(--amber-l)}
+  .arrow-down{text-align:center;color:var(--navy2);font-size:18px;line-height:1;margin:6px 0}
+  .arr{align-self:center;color:var(--navy2);font-size:18px}
+
+  /* Timeline */
+  .tl{position:relative;margin:10px 0 0;padding-left:0}
+  .tl-item{display:grid;grid-template-columns:150px 22px 1fr;gap:10px;align-items:start;min-height:42px}
+  .tl-date{text-align:right;font-size:12.5px;color:var(--navy2);font-weight:600;padding-top:2px}
+  .tl-dot{position:relative;height:100%}
+  .tl-dot:before{content:"";position:absolute;left:10px;top:0;bottom:0;width:2px;background:var(--line)}
+  .tl-dot i{position:absolute;left:4px;top:4px;width:14px;height:14px;border-radius:50%;background:#fff;border:2.5px solid var(--navy)}
+  .tl-item.done .tl-dot i{background:var(--line);border-color:#B5AE9E}
+  .tl-item.now .tl-dot i{background:var(--terra);border-color:var(--terra);box-shadow:0 0 0 4px var(--terra-l)}
+  .tl-item.key .tl-dot i{background:var(--navy)}
+  .tl-text{font-size:13.5px;padding-bottom:10px}
+  .tl-item.done .tl-text,.tl-item.done .tl-date{color:#9A9384}
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;margin-left:6px;vertical-align:1px}
+  .tag.now{background:var(--terra);color:#fff} .tag.dl{background:var(--navy);color:#fff}
+  .phase{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px 182px}
+
+  /* Concept map */
+  .cm{display:grid;gap:8px}
+  .cm .lvl{display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:center}
+  .cm .lbl{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:right}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chip{font-size:12.5px;padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--muted)}
+  .chip.on{border:1.5px solid var(--terra);background:var(--terra-l);color:var(--navy);font-weight:600}
+
+  /* Layout A3 */
+  .a3wrap{display:grid;grid-template-columns:330px 1fr;gap:24px;align-items:start}
+  .a3{width:330px;aspect-ratio:29.7/42;border:2px solid var(--navy);border-radius:4px;display:flex;flex-direction:column;background:var(--cream);overflow:hidden}
+  .z{border-bottom:1px dashed #A9A291;padding:8px 10px;font-size:11.5px;display:flex;flex-direction:column;gap:4px}
+  .z:last-child{border-bottom:0}
+  .z b{font-size:12px}
+  .z1{flex:21;background:#E9E2D2}
+  .z2{flex:29;background:#EEF1F6}
+  .z3{flex:23.5;background:var(--terra-l)}
+  .z4{flex:25;background:var(--green-l);padding:0}
+  .z4 .split{display:flex;flex:1}
+  .z4 .a{flex:6;padding:8px 10px;border-right:1px dashed #A9A291}
+  .z4 .b{flex:4;padding:8px 10px}
+  .z4 .ft{background:var(--navy);color:#fff;font-size:10px;padding:4px 10px}
+  .mini{display:flex;gap:4px;flex-wrap:wrap}
+  .mini span{background:#fff;border:1px solid #C9C2B2;border-radius:4px;font-size:10px;padding:1px 5px}
+  .legend dt{font-weight:700;font-size:13.5px;margin-top:10px}
+  .legend dd{margin:2px 0 0;font-size:13px;color:var(--navy2)}
+
+  /* Threat chain */
+  .chain{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s}
+  .chain .st{position:relative;background:#fff;border:1.5px solid var(--terra);padding:10px 14px 10px 22px;font-size:13px;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%)}
+  .chain .st:first-child{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);padding-left:14px}
+  .chain .st b{display:block;color:var(--terra)}
+
+  /* Defense layers */
+  .layers{display:flex;flex-direction:column;align-items:center;gap:0}
+  .layer{border-radius:12px;padding:10px 14px;text-align:center;font-size:13px}
+  .layer b{display:block;font-size:14px}
+
+  /* Submission flow */
+  .files{display:flex;flex-direction:column;gap:8px;flex:1.2}
+  /* Score bars */
+  .bars{display:grid;gap:8px}
+  .bar{display:grid;grid-template-columns:220px 1fr 46px;gap:10px;align-items:center;font-size:13.5px}
+  .bar .trk{height:18px;background:#EEE9DD;border-radius:5px;overflow:hidden}
+  .bar .fill{height:100%;background:var(--navy);border-radius:5px}
+  .bar .fill.hi{background:var(--terra)}
+  .bar .pct{font-weight:700;text-align:right}
+  .note{font-size:12.5px;color:var(--muted);margin-top:12px}
+  .status{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px}
+  .ok{background:var(--green-l);color:#0E6B60} .warn{background:var(--amber-l);color:#8A5A12} .bad{background:var(--terra-l);color:#9E3A25}
+  @media (max-width:760px){
+    .a3wrap{grid-template-columns:1fr} .a3{margin:0 auto}
+    .chain{grid-template-columns:1fr 1fr;gap:6px}
+    .tl-item{grid-template-columns:110px 22px 1fr} .phase{margin-left:142px}
+    .bar{grid-template-columns:140px 1fr 40px}
+    .cm .lvl{grid-template-columns:1fr} .cm .lbl{text-align:left}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Diagram KIS ANAVA #21</h1>
+  <p>Konsep karya dan alur lomba tim, digambar dari Guideline Penyisihan + Rangkuman Final Konsep (status per 18 Des 2026)</p>
+  <nav>
+    <a href="#d1">1 · Timeline</a><a href="#d2">2 · Peta konsep</a><a href="#d3">3 · Layout A3</a>
+    <a href="#d4">4 · Rantai ancaman</a><a href="#d5">5 · Solusi berlapis</a><a href="#d6">6 · Alur berkas</a><a href="#d7">7 · Bobot nilai</a>
+  </nav>
+</header>
+
+<!-- 1 TIMELINE -->
+<section id="d1">
+  <h2>1 · Timeline lomba &amp; posisi tim sekarang</h2>
+  <p class="sub">Titik merah = hari ini (18 Des 2026). Titik navy penuh = tenggat penting.</p>
+  <div class="phase">Pendaftaran</div>
+  <div class="tl">
+    <div class="tl-item done"><div class="tl-date">5–11 Des 2026</div><div class="tl-dot"><i></i></div><div class="tl-text">Early Bird, Rp 75.000 (lewat)</div></div>
+    <div class="tl-item now"><div class="tl-date">12–21 Des 2026</div><div class="tl-dot"><i></i></div><div class="tl-text"><b>Batch 1, Rp 90.000</b><span class="tag now">SEKARANG, sisa 3 hari</span></div></div>
+    <div class="tl-item"><div class="tl-date">22 Des – 2 Jan</div><div class="tl-dot"><i></i></div><div class="tl-text">Batch 2, Rp 110.000</div></div>
+  </div>
+  <div class="phase">Penyisihan</div>
+  <div class="tl">
+    <div class="tl-item key"><div class="tl-date">6 Des – 6 Jan 2027</div><div class="tl-dot"><i></i></div><div class="tl-text"><b>Open submission</b>, tutup <b>6 Jan 22.00 WIB</b><span class="tag dl">DEADLINE</span><br><small style="color:var(--muted)">Rencana tim: data selesai ±21 Des, desain ±22 Des–3 Jan, cek &amp; upload ±4–5 Jan</small></div></div>
+    <div class="tl-item"><div class="tl-date">18 Jan 2027</div><div class="tl-dot"><i></i></div><div class="tl-text">Pengumuman Top 15</div></div>
+    <div class="tl-item"><div class="tl-date">18–21 Jan</div><div class="tl-dot"><i></i></div><div class="tl-text">Open Like IG @anavaugm (hanya untuk Favorite, <b>tidak</b> memengaruhi kelolosan final)</div></div>
+    <div class="tl-item key"><div class="tl-date">24 Jan, 10.00</div><div class="tl-dot"><i></i></div><div class="tl-text">Pengumuman <b>6 finalis</b></div></div>
+  </div>
+  <div class="phase">Final</div>
+  <div class="tl">
+    <div class="tl-item key"><div class="tl-date">24–25 Jan, s.d. 15.00</div><div class="tl-dot"><i></i></div><div class="tl-text">Registrasi ulang finalis, Rp 120.000</div></div>
+    <div class="tl-item"><div class="tl-date">26 Jan, s.d. 20.00</div><div class="tl-dot"><i></i></div><div class="tl-text">Batas konfirmasi waiting list</div></div>
+    <div class="tl-item key"><div class="tl-date">27 Jan, 18.30</div><div class="tl-dot"><i></i></div><div class="tl-text">Technical Meeting (wajib)</div></div>
+    <div class="tl-item"><div class="tl-date">27–29 Jan</div><div class="tl-dot"><i></i></div><div class="tl-text">Kumpul PPT finalis</div></div>
+    <div class="tl-item key"><div class="tl-date">31 Jan 2027</div><div class="tl-dot"><i></i></div><div class="tl-text"><b>Final luring FMIPA UGM</b> (10′ presentasi + 15′ tanya jawab) + Awarding</div></div>
+  </div>
+</section>
+
+<!-- 2 CONCEPT MAP -->
+<section id="d2">
+  <h2>2 · Peta konsep: dari tema sampai solusi</h2>
+  <p class="sub">Yang disorot = pilihan tim. Diagram dibaca dari atas ke bawah.</p>
+  <div class="cm">
+    <div class="lvl"><div class="lbl">Tema ANAVA</div><div class="chips"><span class="chip on">SEAQUEST</span></div></div>
+    <div class="lvl"><div class="lbl">Tema KIS</div><div class="chips"><span class="chip on">ATLAS: Art That Lets Analysis Speak</span></div></div>
+    <div class="lvl"><div class="lbl">Tema karya</div><div class="chips"><span class="chip on">Indonesia in Data: Towards Inclusive &amp; Sustainable National Development</span></div></div>
+    <div class="lvl"><div class="lbl">Subtema</div><div class="chips">
+      <span class="chip">Social Inequality</span><span class="chip">Climate Change</span><span class="chip">Food Sustainability</span><span class="chip on">Digital Transformation</span><span class="chip">Renewable Energy</span></div></div>
+    <div class="lvl"><div class="lbl">Masalah</div><div class="chips"><span class="chip on">Lansia makin online, penipuan video/suara palsu AI makin canggih, tapi perlindungannya tertinggal</span></div></div>
+    <div class="lvl"><div class="lbl">Angle</div><div class="chips"><span class="chip on">No victim blaming</span><span class="chip on">"Hati di judul, otak di data"</span></div></div>
+    <div class="lvl"><div class="lbl">Judul</div><div class="chips"><span class="chip on">Mereka Tidak Tertinggal, Kita yang Terlambat Melindungi</span></div></div>
+  </div>
+  <div class="arrow-down">▼</div>
+  <div class="row">
+    <div class="box" style="flex:1"><b>Bukti data (Zona 2)</b><small>BPS lansia · BPS telekomunikasi · APJII · IMDI Komdigi · SNLIK OJK · IASC OJK · GASA · Mafindo</small></div>
+    <div class="arr">→</div>
+    <div class="box terra" style="flex:1"><b>Mekanisme ancaman (Zona 3)</b><small>Rantai 4 tahap + 2 modus: tokoh otoritas &amp; kloning suara kerabat</small></div>
+    <div class="arr">→</div>
+    <div class="box green" style="flex:1"><b>Solusi berlapis (Zona 4)</b><small>Keluarga (primer) · Komunitas · Platform/Bank · Regulator</small></div>
+    <div class="arr">→</div>
+    <div class="box navy" style="flex:.8"><b>SDGs</b><small>Poster: 9 · 10 · 16<br>Deskripsi: + 1, 4, 8, 17</small></div>
+  </div>
+</section>
+
+<!-- 3 LAYOUT A3 -->
+<section id="d3">
+  <h2>3 · Cetak biru layout A3 portrait</h2>
+  <p class="sub">42 × 29,7 cm · 300 ppi = 3508 × 4961 px · tinggi zona sesuai proporsi rencana tim</p>
+  <div class="a3wrap">
+    <div class="a3">
+      <div class="z z1"><b>Zona 1 · Pembuka emosional ~21%</b><span>Eyebrow · Judul (tipis/tebal + terakota) · Subjudul</span><div class="mini"><span>ilustrasi tangan + HP</span><span>2–3 angka makro</span></div></div>
+      <div class="z z2"><b>Zona 2 · Menyingkap jurang ~29%</b><div class="mini"><span>① line: internet lansia 2021–25</span><span>② dumbbell: 4 pilar IMDI</span><span>③ bar: SNLIK usia</span><span>④ callout: IASC/GASA</span><span>⑤ donut: format hoaks AI</span></div></div>
+      <div class="z z3"><b>Zona 3 · Realita yang direkayasa ~23%</b><div class="mini"><span>rantai 4 tahap</span><span>kartu modus A vs B</span><span>1–2 kasus cek fakta</span></div></div>
+      <div class="z z4"><div class="split"><div class="a"><b style="font-size:12px">Blok A · Keluarga 60%</b><div class="mini" style="margin-top:4px"><span>Stop–Telp–Tanya</span><span>Safe Word</span><span>HP Aman</span></div></div><div class="b"><b style="font-size:12px">Blok B · Sistem 40%</b><div class="mini" style="margin-top:4px"><span>Komunitas</span><span>Platform/Bank</span><span>Regulator</span></div></div></div><div class="ft">Footer: nomor tim · SDG 9·10·16 · sumber data</div></div>
+    </div>
+    <dl class="legend">
+      <dt>Wajib dari guideline yang harus terlihat di poster</dt>
+      <dd><span class="status ok">ada</span> Judul karya (Zona 1)</dd>
+      <dd><span class="status ok">ada</span> Nomor tim (footer)</dd>
+      <dd><span class="status ok">ada</span> Sumber data (footer + catatan kaki tiap grafik)</dd>
+      <dd><span class="status warn">belum dicek</span> Template panitia: header/footer template bisa memakan ruang. Total zona saat ini 95–102%, jadi kemungkinan perlu dipangkas</dd>
+      <dt>Catatan keterbacaan</dt>
+      <dd>Zona 2 berisi 5 grafik. Untuk A3, 3–4 grafik yang kuat biasanya lebih mudah dibaca. Bobot "visualisasi mudah dipahami" 25%.</dd>
+      <dt>Palet</dt>
+      <dd><span class="status" style="background:#F3EFE6;border:1px solid #ccc">#F3EFE6 latar</span> <span class="status" style="background:#0F1E36;color:#fff">#0F1E36 data</span> <span class="status" style="background:#C8553D;color:#fff">#C8553D risiko</span> <span class="status" style="background:#1B998B;color:#fff">#1B998B solusi</span></dd>
+    </dl>
+  </div>
+</section>
+
+<!-- 4 THREAT CHAIN -->
+<section id="d4">
+  <h2>4 · Rantai ancaman penipuan video/suara AI (isi Zona 3)</h2>
+  <p class="sub">Dua modus, satu rantai yang sama</p>
+  <div class="chain">
+    <div class="st"><b>1 · Akuisisi</b>Ambil sampel wajah/suara dari medsos, video publik, voice note</div>
+    <div class="st"><b>2 · Distribusi</b>Kirim lewat WhatsApp / iklan medsos (GASA: 73% via WA)</div>
+    <div class="st"><b>3 · Tekanan emosi</b>Panik, mendesak, atau iming-iming. Nalar kritis dimatikan</div>
+    <div class="st"><b>4 · Eksekusi</b>Transfer dana / data bocor, lalu kerugian finansial</div>
+  </div>
+  <div class="row" style="margin-top:14px">
+    <div class="box terra" style="flex:1"><b>Modus A · Impersonasi tokoh otoritas</b><small>Pejabat, dokter, pemuka agama, tokoh publik, dipakai untuk investasi bodong, bansos fiktif, obat palsu</small></div>
+    <div class="box terra" style="flex:1"><b>Modus B · Kloning suara kerabat</b><small>Suara anak/cucu panik: kecelakaan, kena kasus hukum, musibah, minta transfer darurat</small></div>
+  </div>
+  <div class="row" style="margin-top:10px">
+    <div class="box green" style="flex:1"><b>Titik putus rantai</b><small>Tahap 2: platform melabeli konten AI dan memverifikasi iklan · Tahap 3: protokol jeda keluarga + safe word · Tahap 4: cooling-off bank + Trusted Contact + blokir rekening IASC</small></div>
+  </div>
+</section>
+
+<!-- 5 DEFENSE LAYERS -->
+<section id="d5">
+  <h2>5 · Solusi pertahanan berlapis (defense-in-depth)</h2>
+  <p class="sub">Dari lapisan terluar (sistem) ke inti (lansia). Prinsipnya: jangan mengajari lansia mencari "glitch" visual karena ciri itu cepat usang.</p>
+  <div class="layers">
+    <div class="layer navy" style="width:100%"><b>Pemerintah &amp; Regulator</b>Komdigi · OJK/IASC · Polri · Kemensos/Kemenkes: wajib label AI, sanksi manipulasi identitas, blokir rekening lintas bank, call center manusia</div>
+    <div class="arrow-down">▼</div>
+    <div class="layer box" style="width:88%;border-color:var(--navy2)"><b>Platform Digital &amp; Bank</b>Watermark/provenance + peringatan suara · verifikasi iklan finansial · Trusted Contact · cooling-off 1–2 jam</div>
+    <div class="arrow-down">▼</div>
+    <div class="layer box amber" style="width:76%"><b>Komunitas lokal</b>Posyandu Lansia · PKK · Karang Taruna · RT/RW: simulasi 10–15 menit, pin nomor aduan &amp; kontak darurat</div>
+    <div class="arrow-down">▼</div>
+    <div class="layer box green" style="width:64%"><b>Keluarga = human firewall (sasaran primer)</b>Stop (5 menit) → Telepon balik → Tanya · Family Safe Word · Setelan "HP Aman"</div>
+    <div class="arrow-down">▼</div>
+    <div class="layer box terra" style="width:46%"><b>Lansia (penerima manfaat)</b>Satu kebiasaan: "Ada video/suara minta uang? Matikan, panggil anak/cucu."</div>
+  </div>
+</section>
+
+<!-- 6 SUBMISSION FLOW -->
+<section id="d6">
+  <h2>6 · Alur pengumpulan berkas</h2>
+  <p class="sub">Semua nama file memakai <b>Nomor Tim</b> dari panitia, contoh: KIS012345678</p>
+  <div class="row">
+    <div class="files">
+      <div class="box"><b>Infografis .png</b><small>A3 portrait · 300 ppi · template panitia<br>KIS_Karya_NomorTim_NamaTim</small></div>
+      <div class="box"><b>Deskripsi .pdf</b><small>A4 · TNR 12 · 1,15 · justify · 150–300 kata<br>KIS_Deskripsi_NomorTim_NamaTim</small></div>
+      <div class="box"><b>Orisinalitas .pdf</b><small>TTD ketua + meterai/e-meterai<br>KIS_Orisinalitas_NomorTim_NamaTim</small></div>
+    </div>
+    <div class="arr">→</div>
+    <div class="box amber" style="flex:1;align-self:center"><b>Arsip .zip / .rar</b><small><b style="display:inline;color:var(--terra)">maks. 15 MB</b><br>KIS_NomorTim_NamaTim</small></div>
+    <div class="arr">→</div>
+    <div class="box" style="flex:1;align-self:center"><b>Upload oleh ketua</b><small>Website ANAVA / formulir pengiriman<br>sebelum 6 Jan 2027, 22.00 WIB</small></div>
+    <div class="arr">→</div>
+    <div class="box" style="flex:1;align-self:center"><b>Unduh ulang &amp; cek</b><small>Pastikan file tidak rusak (file rusak = diskualifikasi)</small></div>
+    <div class="arr">→</div>
+    <div class="box navy" style="flex:1;align-self:center"><b>Konfirmasi WA</b><small>Dhimas · Konfirmasi_KIS_NomorTim_NamaTim + bukti</small></div>
+  </div>
+  <p class="note">⚠ PNG A3 300 ppi (3508 × 4961 px) dengan banyak gradien atau tekstur bisa berukuran 15–40 MB, sementara ZIP hampir tidak bisa mengecilkan PNG. Ekspor dengan warna flat, tes ukuran file sejak awal desain, dan kalau perlu kompres dengan pngquant/TinyPNG (resolusi tetap 300 ppi).</p>
+</section>
+
+<!-- 7 SCORE -->
+<section id="d7">
+  <h2>7 · Bobot penilaian penyisihan</h2>
+  <p class="sub">Merah = bobot terbesar. 50% nilai ada di visualisasi + kebermanfaatan.</p>
+  <div class="bars">
+    <div class="bar"><span>Daya tarik &amp; visualisasi data</span><div class="trk"><div class="fill hi" style="width:100%"></div></div><span class="pct">25%</span></div>
+    <div class="bar"><span>Kebermanfaatan &amp; informasi</span><div class="trk"><div class="fill hi" style="width:100%"></div></div><span class="pct">25%</span></div>
+    <div class="bar"><span>Kesesuaian tema</span><div class="trk"><div class="fill" style="width:60%"></div></div><span class="pct">15%</span></div>
+    <div class="bar"><span>Analisis data</span><div class="trk"><div class="fill" style="width:60%"></div></div><span class="pct">15%</span></div>
+    <div class="bar"><span>Orisinalitas</span><div class="trk"><div class="fill" style="width:40%"></div></div><span class="pct">10%</span></div>
+    <div class="bar"><span>Deskripsi karya</span><div class="trk"><div class="fill" style="width:40%"></div></div><span class="pct">10%</span></div>
+  </div>
+  <p class="note">Hasil cek kesesuaian lengkap ada di <b>03_Cek_Kesesuaian_Guideline.md</b>.</p>
+</section>
+</div>
+</body>
+</html>

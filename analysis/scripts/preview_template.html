@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview analisis KIS ANAVA 21</title>
+<meta name="claude:search" content="Preview hasil analisis data untuk Kompetisi Infografis Statistika ANAVA #21 bertopik lansia, transformasi digital, dan penipuan video serta suara palsu buatan AI. Berisi temuan utama, delapan grafik dari notebook Python, peringkat provinsi prioritas, daftar angka beserta metode dan sumber, serta daftar dataset yang diunduh. Bergaya laporan buletin statistik.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mut:light-dark(#5b6168,#9aa7a9);
+  --teal:light-dark(#0b5d63,#5cc0c5);--teal-l:light-dark(#e3f0f0,#12282b);--rule:light-dark(#d9dcdf,#26343a);
+  --warn:light-dark(#b13d1c,#ff8f6b);--warn-l:light-dark(#fbe9e3,#2c1a14);--soft:light-dark(#f4f6f7,#131d20)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));border-bottom:1px solid var(--rule)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,4.6vw,52px);max-width:20ch}
+h2{font-size:clamp(26px,3vw,36px);margin-bottom:8px;max-width:30ch}
+h3{font-size:17px;margin:20px 0 8px}
+p{margin:0 0 12px;max-width:70ch}
+.lead{font-size:18px;color:var(--mut);margin-top:14px}
+.mut{color:var(--mut)}.sm{font-size:13.5px}
+a{color:var(--teal)}
+.scroll{overflow-x:auto}
+nav.scroll{display:flex;gap:6px;padding:12px max(5vw,16px);border-bottom:1px solid var(--rule);background:var(--bg);white-space:nowrap}
+nav a{flex:none;text-decoration:none;font-size:14px;color:var(--ink);padding:8px 12px;border-radius:999px;border:1px solid var(--rule)}
+nav a:hover,nav a:focus-visible{border-color:var(--teal);color:var(--teal);outline:none}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+figure{margin:0}
+figure img{width:100%;height:auto;display:block;border-radius:8px;background:#fff}
+figcaption{font-size:13.5px;color:var(--mut);margin-top:8px}
+.figs{border-top:2px solid var(--ink);margin-top:22px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.fig{padding:12px 12px 12px 0;border-bottom:1px solid var(--rule)}
+.fig b{display:block;font-family:"Libre Caslon Text",Georgia,serif;font-size:clamp(24px,3vw,32px);font-weight:700;line-height:1.1}
+.fig.w b{color:var(--warn)}
+.fig span{font-size:13.5px;color:var(--mut)}
+@media(max-width:520px){.figs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px);align-items:start}
+@media(max-width:860px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.rq{margin:16px 0 0;padding:0;list-style:none;counter-reset:q;display:grid;gap:8px}
+.rq li{position:relative;padding:10px 12px 10px 48px;background:var(--soft);border-radius:8px}
+.rq li::before{counter-increment:q;content:"RQ" counter(q);position:absolute;left:10px;top:11px;font-weight:700;font-size:13px;color:var(--teal)}
+.split{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.split span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--teal-l);color:var(--teal);font-weight:600}
+.note{border-left:3px solid var(--warn);padding:8px 12px;background:var(--warn-l);border-radius:0 6px 6px 0;font-size:14.5px;max-width:none}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;border-bottom:2px solid var(--ink)}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:10px;border-radius:5px;background:var(--teal);min-width:4px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:999px;background:var(--teal-l);color:var(--teal)}
+.tag.w{background:var(--warn-l);color:var(--warn)}
+.ctl{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0}
+.ctl input{font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);min-width:min(320px,100%);min-height:44px}
+.ctl input:focus-visible{outline:2px solid var(--teal);outline-offset:1px}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:14px}
+.steps div{background:var(--soft);border-radius:8px;padding:12px;font-size:14px}
+.steps b{display:block;color:var(--teal);margin-bottom:4px}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band">
+ <div class="in hero">
+  <div>
+   <p class="mut sm" style="margin-bottom:14px">KIS ANAVA #21 · Digital Transformation · hasil notebook Python, 18 Desember 2026</p>
+   <h1>Lansia masuk dunia digital 2,4 kali lebih banyak, tapi perlindungannya belum ikut</h1>
+   <p class="lead">Analisis 16 dataset resmi (BPS, OJK, APJII, Google Trends) mendukung judul "Mereka Tidak Tertinggal, Kita yang Terlambat Melindungi". Lansia mengejar dengan cepat, akses keuangan melaju melampaui pemahaman, dan ancaman konten AI naik sementara pencatatannya tertinggal.</p>
+   <div class="figs">
+    <div class="fig"><b>34,13%</b><span>lansia online 2025 (14,10% di 2021)</span></div>
+    <div class="fig w"><b>30,5 poin</b><span>selisih inklusi vs literasi keuangan usia 51–79</span></div>
+    <div class="fig"><b>30/32</b><span>provinsi dengan tren naik signifikan</span></div>
+    <div class="fig w"><b>18 poin</b><span>lansia memakai HP tapi belum internet (rawan kloning suara)</span></div>
+    <div class="fig"><b>0,23%</b><span>laporan IASC yang tercatat memakai AI†</span></div>
+    <div class="fig w"><b>3%</b><span>korban penipuan yang melapor†</span></div>
+   </div>
+  </div>
+  <figure>
+   <img src="figures/fig01_tren_internet_lansia_vs_penduduk.png" alt="Grafik garis: akses internet lansia naik dari 14,1 persen pada 2021 menjadi 34,1 persen pada 2025, penduduk 5 tahun ke atas dari 66,5 menjadi 77,6 persen">
+   <figcaption>Akses internet lansia 60+ vs penduduk 5+. Rasio lansia terhadap penduduk naik dari 0,29 (2022) ke 0,44 (2025). Sumber: BPS Statistik Lansia 2021–2025, Statistik Telekomunikasi 2025.</figcaption>
+  </figure>
+ </div>
+</header>
+
+<nav class="scroll" aria-label="Bagian">
+ <a href="#kerangka">Kerangka</a><a href="#latar">Latar belakang</a><a href="#pembahasan">Pembahasan</a><a href="#provinsi">Provinsi prioritas</a><a href="#klaster">Klastering</a><a href="#forecast">Forecasting 2045</a><a href="#solusi">Solusi</a><a href="#angka">Daftar angka</a><a href="#data">Dataset</a>
+</nav>
+
+<section class="band" id="kerangka">
+ <div class="in grid2">
+  <div>
+   <h2>Lima pertanyaan riset, mengikuti format tab Anava 2026</h2>
+   <ol class="rq">
+    <li>Seberapa cepat lansia masuk dunia digital, dan apakah ketertinggalannya menyempit?</li>
+    <li>Siapa di antara lansia yang paling terhubung, dan apakah pemahaman keuangannya ikut naik?</li>
+    <li>Di provinsi mana lansia paling terpapar sekaligus paling rentan?</li>
+    <li>Seberapa nyata ancaman konten AI dan penipuan digital, dan apa yang tidak tercatat?</li>
+    <li>Solusi apa yang paling didukung data, untuk siapa, dan bagaimana mengukurnya?</li>
+   </ol>
+  </div>
+  <div>
+   <h3 style="margin-top:0">Porsi bagian poster</h3>
+   <div class="split"><span>Header 15%</span><span>Latar belakang 20%</span><span>Pembahasan 25%</span><span>Solusi & kesimpulan 40%</span></div>
+   <h3>Alur data</h3>
+   <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr))">
+    <div><b>Unduh</b>16 file resmi, dicatat URL dan SHA-256</div>
+    <div><b>Parsing</b>Tabel PDF BPS → CSV, dicek ke angka nasional</div>
+    <div><b>Uji</b>Mann–Kendall, Theil–Sen, konvergensi, indeks, Moran's I, Pettitt</div>
+    <div><b>Ketahanan</b>Bobot alternatif + Monte Carlo 5.000×</div>
+    <div><b>Klaim</b>Semua angka tercatat dengan metode dan sumber</div>
+   </div>
+   <p class="note" style="margin-top:16px">Tidak ada data publik yang menyilangkan usia korban dengan modus deepfake. Analisis menunjukkan paparan, kerentanan, dan ancaman secara terpisah, tanpa klaim sebab-akibat.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="latar">
+ <div class="in">
+  <h2>Latar belakang: mereka mengejar, tapi akses melaju lebih cepat daripada pemahaman</h2>
+  <div class="grid2" style="margin-top:18px">
+   <figure>
+    <img src="figures/fig02_panel_provinsi_konvergensi.png" alt="Kiri: dumbbell 32 provinsi 2021 ke 2025, semua naik. Kanan: scatter konvergensi beta dengan garis menurun">
+    <figcaption><b>Provinsi yang tertinggal tumbuh paling cepat.</b> Konvergensi β = −0,12 (p &lt; 0,001; R² = 0,80); koefisien variasi antarprovinsi turun dari 0,65 ke 0,32. Laju tercepat: Kepulauan Riau 8,2, Kalimantan Tengah 7,4, Kalimantan Timur 7,2 poin/tahun (Theil–Sen).</figcaption>
+   </figure>
+   <figure>
+    <img src="figures/fig04_snlik_literasi_inklusi.png" alt="Kiri: dumbbell literasi dan inklusi keuangan per kelompok umur 2026. Kanan: selisih inklusi minus literasi usia 51 sampai 79 menurut metode">
+    <figcaption><b>Usia 51–79: inklusi 90,51%, literasi 60,01%.</b> Selisihnya 1,7 kali kelompok 26–35. Pada metode setara 2024→2025, akses naik +3,35 dan pemahaman +2,04. Pada 2025→2026 pemahaman mulai mengejar (+4,98 vs +0,81). Sumber: SNLIK 2024–2026.</figcaption>
+   </figure>
+  </div>
+  <figure style="margin-top:28px;max-width:860px">
+   <img src="figures/fig03_disparitas_lansia_2025.png" alt="Batang horizontal: persentase lansia memakai HP, mengakses internet, dan punya rekening menurut umur, jenis kelamin, disabilitas, dan pengeluaran">
+   <figcaption><b>Ketimpangan di dalam lansia.</b> 20% teratas 3,7 kali lebih sering online daripada 40% terbawah (65,99% vs 18,03%); umur 60–69 tahun 41,45% vs 80+ 12,17%. Hanya 34,98% lansia punya rekening. Sumber: BPS Statistik Lansia 2025 Tabel 3.4 dan 6.3.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="band" id="pembahasan">
+ <div class="in">
+  <h2>Pembahasan: minat pada media sintetis melonjak, sementara yang tercatat hanya puncak gunung es</h2>
+  <figure style="margin-top:18px">
+   <img src="figures/fig07_google_trends.png" alt="Delapan grafik kecil Google Trends 2021 sampai 2026 dengan garis titik perubahan">
+   <figcaption>Google Trends Indonesia (indeks relatif). "video AI" melonjak sejak Desember 2023 (rerata 3,9 → 60,4); "suara AI" sejak April 2024; "deepfake" sejak Maret 2024. Semua naik signifikan (Mann–Kendall Hamed–Rao, p &lt; 0,001). "video palsu" tidak bertren. Indeks ini mengukur minat, bukan jumlah korban.</figcaption>
+  </figure>
+  <div class="grid2" style="margin-top:28px">
+   <figure>
+    <img src="figures/fig08_gunung_es_dan_permintaan_fitur.png" alt="Kiri: corong survei GASA 70, 10, 3 persen. Kanan: persentase memilih fitur anti penipuan per generasi naik dari 23,2 ke 28,9">
+    <figcaption>Kiri: hanya 3% korban yang melapor†, sehingga 1.379 laporan AI di IASC† adalah batas bawah. Kanan: Gen Z 23,2% → Pre-Boomers 28,9% memilih fitur anti-penipuan sebagai yang terpenting. Gradiennya naik tapi belum signifikan 5% (Cochran–Armitage p = 0,08). Sumber: GASA 2026†, APJII 2026.</figcaption>
+   </figure>
+   <div>
+    <h3 style="margin-top:0">Angka pendukung Zona 3</h3>
+    <table class="stack"><thead><tr><th>Indikator</th><th>Nilai</th></tr></thead><tbody>
+     <tr><td>Laju laporan penipuan ke IASC†</td><td>≈1.088/hari (Jan–Nov 2026); ≈1.305/hari (Nov)</td></tr>
+     <tr><td>Laporan terindikasi AI†</td><td>1.379 (≈0,23% dari total, s.d. Jun 2026)</td></tr>
+     <tr><td>Dana korban dikembalikan†</td><td>22,2% dari Rp950,98 miliar yang diblokir</td></tr>
+     <tr><td>APJII: mengalami penipuan online</td><td>22,1% (2025) → 13,6% (2026)</td></tr>
+     <tr><td>APJII: "tidak tahu/tidak pernah" kasus keamanan</td><td>41,4% → 63,3% (penipuan bisa makin tak dikenali)</td></tr>
+    </tbody></table>
+    <p class="sm mut" style="margin-top:10px">† sekunder-media: cocokkan dulu ke rilis resmi OJK/GASA sebelum dicetak.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="provinsi">
+ <div class="in">
+  <h2>Delapan provinsi tetap di 10 besar pada ≥90% simulasi, dan risikonya tersebar, bukan regional</h2>
+  <p class="mut">Indeks Kerentanan Digital-Finansial Lansia (IKDL) = √(Paparan × Kerentanan). Paparan: internet, HP, rekening. Kerentanan: pendidikan rendah, tinggal sendiri, 40% pengeluaran terbawah. Peringkat stabil terhadap bobot alternatif (Spearman 0,79–0,93). Moran's I = 0,10 (p = 0,07), tidak ada hot spot LISA.</p>
+  <div class="grid2" style="margin-top:18px">
+   <figure>
+    <img src="figures/fig05_peta_ikdl_klaster.png" alt="Peta Indonesia: nilai IKDL per provinsi dan tipologi K-Means empat klaster">
+    <figcaption>Atas: IKDL per provinsi. Bawah: K-Means awal di 6 indikator (silhouette 0,26, struktur lemah). Tipologi final yang lebih kuat ada di bagian Klastering.</figcaption>
+   </figure>
+   <div>
+    <div class="scroll"><table class="stack" id="toptab"><thead><tr><th>#</th><th>Provinsi</th><th>IKDL</th><th>Interval peringkat 90%</th><th>Peluang top-10</th><th>Internet</th><th>Tinggal sendiri</th></tr></thead><tbody></tbody></table></div>
+    <figure style="margin-top:18px">
+     <img src="figures/fig06_kuadran_paparan_kerentanan.png" alt="Scatter paparan versus kerentanan per provinsi dengan garis median">
+     <figcaption>Kanan atas = terpapar sekaligus rentan.</figcaption>
+    </figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="klaster">
+ <div class="in">
+  <h2>Klastering: 235 konfigurasi diuji, tipologi terpilih punya struktur wajar dan sangat stabil</h2>
+  <p class="mut">Sembilan metode (K-Means, Agglomerative ward/average/complete, GMM, Spectral, BIRCH, DBSCAN, HDBSCAN, OPTICS) × lima ruang fitur × dua skenario outlier. Kriteria: silhouette ≥0,51 (patokan Kaufman–Rousseeuw "wajar"), stabilitas bootstrap ARI ≥0,75, tiap klaster ≥3 provinsi, noise ≤15%.</p>
+  <div class="figs" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+   <div class="fig"><b>0,26</b><span>K-Means awal (6 indikator)</span></div>
+   <div class="fig"><b>0,485</b><span>terbaik bila semua 38 provinsi dipaksa ikut</span></div>
+   <div class="fig"><b>0,573</b><span>DBSCAN tertinggi, tapi tidak stabil (ARI 0,66)</span></div>
+   <div class="fig w"><b>0,525</b><span>terpilih: K-Means k=3, ruang Paparan–Kerentanan, ARI 0,96</span></div>
+  </div>
+  <div class="grid2" style="margin-top:22px">
+   <figure>
+    <img src="figures/fig09_perbandingan_metode_klastering.png" alt="Batang horizontal silhouette terbaik per metode klastering untuk skenario semua provinsi dan tanpa outlier, dengan garis batas lemah, wajar, kuat">
+    <figcaption>Silhouette terbaik per metode. Semua metode baru melewati garis "wajar" setelah 5 provinsi ekstrem dipisahkan lebih dulu dengan LOF.</figcaption>
+   </figure>
+   <figure>
+    <img src="figures/fig10_tipologi_klastering_terpilih.png" alt="Scatter paparan versus kerentanan berwarna menurut tipologi dan peta Indonesia tipologi provinsi">
+    <figcaption>Tipologi final di sumbu yang sama dengan indeks IKDL. Kandidat dengan silhouette berselisih ≤0,02 dianggap setara, lalu dipilih yang paling stabil (aturan ditambahkan setelah melihat hasil, karena ada skor seri).</figcaption>
+   </figure>
+  </div>
+  <div class="scroll" style="margin-top:18px"><table class="stack"><thead><tr><th>Tipologi</th><th>n</th><th>Ciri</th><th>Anggota</th><th>Arah aksi</th></tr></thead><tbody>
+   <tr><td><b>T3 · Kerentanan tinggi</b></td><td>5</td><td>Paparan 0,33, kerentanan 0,74; tinggal sendiri 7,8%</td><td>DI Yogyakarta, Kalimantan Selatan, Nusa Tenggara Barat, Jawa Tengah, Jawa Timur</td><td>Prioritas Posyandu Lansia &amp; tetangga untuk lansia tinggal sendiri</td></tr>
+   <tr><td><b>T2 · Paparan tinggi</b></td><td>11</td><td>Paparan 0,57; internet 41,0%</td><td>Kepulauan Riau, Kalimantan Timur, Sulawesi Tenggara, Sumatera Barat, Kalimantan Tengah, Kalimantan Utara, Sumatera Utara, Papua Barat Daya, Riau, Papua Barat, Maluku</td><td>Fitur platform &amp; bank (label AI, cooling-off), kartu keluarga digital</td></tr>
+   <tr><td><b>T1 · Sedang–sedang</b></td><td>17</td><td>Paparan 0,36, kerentanan 0,49</td><td>Jawa Barat, Aceh, Sulawesi Selatan, Lampung, NTT, Bangka Belitung, Gorontalo, Bengkulu, Bali, Kalimantan Barat, Sulawesi Barat, Jambi, Banten, Sulawesi Utara, Sumatera Selatan, Sulawesi Tengah, Maluku Utara</td><td>Edukasi pencegahan sebelum paparan naik</td></tr>
+   <tr><td><b>Khusus · paparan sangat tinggi</b></td><td>2</td><td>Paparan 0,84; internet 55,5%</td><td>DKI Jakarta, Papua</td><td>Uji coba fitur sistemik lebih dulu</td></tr>
+   <tr><td><b>Khusus · akses sangat rendah</b></td><td>3</td><td>Paparan 0,18; internet 22,2%</td><td>Papua Selatan, Papua Tengah, Papua Pegunungan</td><td>Inklusi digital aman sejak awal</td></tr>
+  </tbody></table></div>
+  <p class="sm mut" style="margin-top:10px">Detail: <code>analysis/notebooks/02_perbandingan_metode_klastering.ipynb</code> · semua 235 konfigurasi di <code>data/processed/klastering_grid_semua.csv</code>.</p>
+ </div>
+</section>
+
+<section class="band" id="forecast">
+ <div class="in">
+  <h2>Forecasting 2045: desa menyusul kota sekitar 2030, lansia nyaris setara penduduk umum di 2040-an</h2>
+  <p class="mut">Data: BPS Statistik Telekomunikasi Indonesia 2025 (Susenas 2022–2025, penduduk 5+), ditambah lansia 60+ dari BPS Statistik Lansia 2021–2025. Model: ensemble kurva-S logistik dan Gompertz dengan batas atas 92–99%, Monte Carlo 5.000 kali. Angka di bawah adalah median, rentang dalam kurung = 80%.</p>
+  <div class="figs" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+   <div class="fig"><b>87,8%</b><span>nasional 2030 (85,1–90,1)</span></div>
+   <div class="fig"><b>±2032</b><span>akses nasional tembus 90% (2030–2036)</span></div>
+   <div class="fig w"><b>12,6 → 5,8</b><span>poin selisih kota–desa, 2025 ke 2030; hampir 0 di 2045</span></div>
+   <div class="fig w"><b>60,7%</b><span>lansia 60+ online 2030 (54,4–68,1); 92,3% di 2045</span></div>
+  </div>
+  <figure style="margin-top:22px">
+   <img src="figures/fig11_forecast_internet_2045.png" alt="Dua panel proyeksi: kiri perkotaan, nasional, perdesaan menuju sekitar 95 persen pada 2045; kanan lansia 60 plus naik dari 34 persen ke sekitar 92 persen">
+   <figcaption>Garis tebal = data BPS, garis putus = median proyeksi, pita = rentang 80% (kanan juga 95%). Rasio akses lansia terhadap penduduk naik dari 0,44 (2025) ke 0,87 (2035). Separuh lansia online sekitar 2028–2029.</figcaption>
+  </figure>
+  <div class="grid2" style="margin-top:24px">
+   <figure>
+    <img src="figures/fig12_forecast_provinsi_2045.png" alt="Dot plot 38 provinsi: nilai 2025, proyeksi 2030 dan 2045, diurutkan menurut 2030">
+    <figcaption>Per provinsi. Tahun 2030 lebih bisa dipercaya daripada 2045: 11 provinsi sudah ≥90% pada 2030, sementara Papua Pegunungan (42%), Papua Tengah (62%), Papua Selatan (75%), dan NTT (80%) masih paling jauh. Pada 2045 semua mendekati batas atas karena semua provinsi diberi K yang sama.</figcaption>
+   </figure>
+   <div>
+    <h3 style="margin-top:0">Kejujuran model</h3>
+    <ul style="padding-left:18px;margin:0;font-size:15px;line-height:1.55">
+     <li><b>Data hanya 4 tahun.</b> Proyeksi 20 tahun adalah skenario, jadi tulis selalu bersama rentangnya.</li>
+     <li><b>Backtest di 32 provinsi:</b> semua model setara di horizon 1–2 tahun (MAE 2,0–2,6 poin). Kurva-S dipilih karena garis lurus akan menembus 100% sekitar 2031.</li>
+     <li><b>Semua model menebak 2025 terlalu rendah</b> karena lonjakan 2025, sehingga proyeksi jangka pendek cenderung konservatif.</li>
+     <li><b>Papua dan Papua Barat</b> punya patahan data akibat pemekaran. Keduanya dan 4 provinsi baru memakai laju median 32 provinsi.</li>
+     <li><b>Batas atas K</b> adalah asumsi terbesar. Lansia 2045 bergeser dari 89% ke 96% bila K diubah dari 92 ke 99.</li>
+    </ul>
+    <figure style="margin-top:16px">
+     <img src="figures/fig14_backtest_forecast.png" alt="Batang MAE backtest per model untuk horizon 1 dan 2 tahun">
+     <figcaption>Backtest: latih 2022–2024 (atau 2022–2023), tebak 2025.</figcaption>
+    </figure>
+   </div>
+  </div>
+  <p class="sm mut" style="margin-top:10px">Detail: <code>analysis/notebooks/03_forecasting_internet_2045.ipynb</code> · tabel tahunan di <code>data/processed/forecast_internet_2026_2045.csv</code> dan <code>forecast_internet_provinsi_2045.csv</code>.</p>
+ </div>
+</section>
+
+<section class="band" id="solusi">
+ <div class="in">
+  <h2>Solusi (40% poster): setiap aksi ditautkan ke temuan dan indikator keberhasilannya</h2>
+  <div class="scroll" style="margin-top:14px"><table class="stack"><thead><tr><th>Temuan data</th><th>Aktor</th><th>Solusi</th><th>Indikator keberhasilan (usulan tim)</th></tr></thead><tbody>
+   <tr><td>18 poin lansia memakai HP tanpa internet; akses naik cepat</td><td>Keluarga</td><td>Stop–Telepon Balik–Tanya, safe word keluarga, juga untuk panggilan suara biasa</td><td>Kartu dibagikan di grup WA keluarga</td></tr>
+   <tr><td>Selisih inklusi–literasi 30,5 poin (51–79)</td><td>OJK & bank</td><td>Edukasi risiko di alur pembukaan rekening; Trusted Contact; cooling-off transfer pertama</td><td>Selisih turun di SNLIK berikutnya</td></tr>
+   <tr><td>8 provinsi IKDL paling stabil</td><td>Pemda, Posyandu Lansia, PKK</td><td>Simulasi 10–15 menit, prioritas lansia tinggal sendiri</td><td>Cakupan Posyandu di provinsi prioritas</td></tr>
+   <tr><td>Lonjakan minat video/suara AI; modus terbanyak deepfake tokoh publik†</td><td>Platform & Komdigi</td><td>Label/provenance konten AI berbahasa Indonesia; verifikasi pengiklan finansial</td><td>Porsi iklan finansial terverifikasi</td></tr>
+   <tr><td>Hanya 3% korban melapor†; pemulihan dana 22,2%†</td><td>OJK-IASC, Polri</td><td>Kanal lapor via telepon dengan operator manusia; blokir lintas bank lebih cepat</td><td>Tingkat lapor dan rasio pemulihan dana</td></tr>
+   <tr><td>Senior cenderung memprioritaskan fitur anti-penipuan</td><td>WhatsApp, bank, operator</td><td>Mode "HP Aman Lansia" default: blokir spam, peringatan nomor asing, limit transfer</td><td>Adopsi fitur pengguna 60+</td></tr>
+  </tbody></table></div>
+ </div>
+</section>
+
+<section class="band" id="angka">
+ <div class="in">
+  <h2>Daftar angka untuk poster, lengkap dengan metode dan sumber</h2>
+  <div class="ctl"><label for="q" class="sm">Cari</label><input id="q" type="search" placeholder="mis. SNLIK, provinsi, Trends"><span class="sm mut" id="cnt"></span></div>
+  <div class="scroll"><table class="stack" id="ctab"><thead><tr><th>ID</th><th>Klaim</th><th>Nilai</th><th>Metode</th><th>Sumber</th></tr></thead><tbody></tbody></table></div>
+ </div>
+</section>
+
+<section class="band" id="data">
+ <div class="in">
+  <h2>16 file diunduh sendiri dari sumber resmi</h2>
+  <p class="mut">Semua file ada di zip <b>KIS_ANAVA21_Lansia_Penipuan_AI.zip</b> (folder <code>analysis/data/raw</code>), bersama notebook, skrip, dan dokumentasi lengkap di <code>analysis/DATASETS.md</code>.</p>
+  <div class="scroll" style="margin-top:12px"><table class="stack" id="dtab"><thead><tr><th>File</th><th>Keterangan</th><th>Ukuran</th></tr></thead><tbody></tbody></table></div>
+  <h3>Dicoba tapi tidak bisa dipakai</h3>
+  <p class="sm">World Bank WDI API (diblokir WAF) · TurnBackHoax dan cekfakta.com (diblokir Cloudflare) · dataset hoaks BRIN di HuggingFace (perlu login) · Buku IMDI 2024 per provinsi (tautan mati) · Patroli Siber Polri (diblokir).</p>
+  <h3>Batasan utama</h3>
+  <p class="sm">Definisi umur berbeda antarsumber (BPS 60+, SNLIK 51–79, APJII per generasi). SNLIK berganti metode, jadi hanya pasangan setara yang dibandingkan. Panel provinsi memakai 32 provinsi berbatas tetap. Google Trends adalah indeks relatif. Perkiraan jumlah lansia online (≈11,7 juta) memakai asumsi populasi APJII 2026.</p>
+ </div>
+</section>
+
+<script>
+{
+const CLAIMS=/*CLAIMS*/[], TOP=/*TOP*/[], MAN=/*MAN*/[];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const f=(v,d=2)=>v.toFixed(d).replace('.',',');
+document.querySelector('#toptab tbody').innerHTML=TOP.map((r,i)=>`<tr><td>${i+1}</td><td><b>${esc(r.p)}</b></td><td class="n">${f(r.ikdl)}</td><td>${r.lo}–${r.hi}</td><td><div class="bar" style="width:${r.pt*100}%" title="${f(r.pt*100,0)}%"></div><span class="sm">${f(r.pt*100,0)}%</span></td><td class="n">${f(r.net)}%</td><td class="n">${f(r.sen)}%</td></tr>`).join('');
+const ctb=document.querySelector('#ctab tbody'), q=document.getElementById('q'), cnt=document.getElementById('cnt');
+const sec=c=>/sekunder/i.test(c.sumber);
+function draw(){
+ const t=q.value.trim().toLowerCase();
+ const rows=CLAIMS.filter(c=>!t||[c.id,c.klaim,c.nilai,c.metode,c.sumber].join(' ').toLowerCase().includes(t));
+ ctb.innerHTML=rows.map(c=>`<tr><td><b>${esc(c.id)}</b></td><td>${esc(c.klaim)}</td><td>${esc(c.nilai)}</td><td class="sm">${esc(c.metode)}</td><td class="sm">${esc(c.sumber)} ${sec(c)?'<span class="tag w">sekunder</span>':''}</td></tr>`).join('');
+ cnt.textContent=`${rows.length} dari ${CLAIMS.length} klaim`;
+}
+q.addEventListener('input',draw); draw();
+addEventListener("claude:export",e=>e.detail.setRows("#ctab",CLAIMS.map(c=>({ID:c.id,Klaim:c.klaim,Nilai:c.nilai,Metode:c.metode,Sumber:c.sumber}))));
+const mb=b=>b>1e6?f(b/1e6,1)+' MB':f(b/1e3,1)+' KB';
+document.querySelector('#dtab tbody').innerHTML=MAN.map(m=>`<tr><td><code>${esc(m.f)}</code></td><td>${esc(m.k)}</td><td class="n">${mb(m.b)}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>

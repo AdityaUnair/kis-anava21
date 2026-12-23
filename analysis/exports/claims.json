@@ -1,0 +1,268 @@
+[
+ {
+  "id": "C01",
+  "klaim": "Lansia 60+ yang mengakses internet 2021→2025",
+  "nilai": "14.10% → 34.13% (2.42×)",
+  "metode": "Susenas Maret",
+  "sumber": "BPS Statistik Lansia 2021–2025"
+ },
+ {
+  "id": "C02",
+  "klaim": "Pertumbuhan majemuk tahunan (CAGR) akses internet lansia 2021–2025",
+  "nilai": "24.7%/tahun",
+  "metode": "CAGR",
+  "sumber": "BPS Statistik Lansia 2021–2025"
+ },
+ {
+  "id": "C03",
+  "klaim": "Tren akses internet lansia (Mann–Kendall, n=5)",
+  "nilai": "S=10.0, p=0.027; Sen slope 4.64 pp/tahun",
+  "metode": "Mann–Kendall + Theil–Sen",
+  "sumber": "BPS Statistik Lansia 2021–2025"
+ },
+ {
+  "id": "C04",
+  "klaim": "Lonjakan tahunan terbesar",
+  "nilai": "+7.71 pp (2024→2025)",
+  "metode": "selisih tahunan",
+  "sumber": "BPS Statistik Lansia"
+ },
+ {
+  "id": "C05",
+  "klaim": "Rasio akses internet lansia terhadap penduduk 5+, 2022→2025",
+  "nilai": "0.29 → 0.44",
+  "metode": "rasio",
+  "sumber": "BPS Lansia + Statistik Telekomunikasi 2025"
+ },
+ {
+  "id": "C06",
+  "klaim": "Selisih akses lansia vs penduduk 5+, 2022→2025",
+  "nilai": "47.1 → 43.5 poin",
+  "metode": "selisih",
+  "sumber": "BPS Lansia + Statistik Telekomunikasi 2025"
+ },
+ {
+  "id": "C07",
+  "klaim": "Provinsi (batas tetap) dengan tren naik signifikan (MK p<0,05)",
+  "nilai": "30 dari 32",
+  "metode": "Mann–Kendall per provinsi",
+  "sumber": "BPS Statistik Lansia 2021–2025"
+ },
+ {
+  "id": "C08",
+  "klaim": "Laju tercepat (Theil–Sen)",
+  "nilai": "Kepulauan Riau 8.2 pp/thn, Kalimantan Tengah 7.4 pp/thn, Kalimantan Timur 7.2 pp/thn",
+  "metode": "Theil–Sen",
+  "sumber": "BPS Statistik Lansia 2021–2025"
+ },
+ {
+  "id": "C09",
+  "klaim": "Konvergensi β akses internet lansia antarprovinsi",
+  "nilai": "β=-0.119 (p=0.0000), R²=0.80",
+  "metode": "OLS pertumbuhan log ~ log awal",
+  "sumber": "BPS Statistik Lansia 2021–2025"
+ },
+ {
+  "id": "C10",
+  "klaim": "Konvergensi σ (koefisien variasi antarprovinsi)",
+  "nilai": "0.65 (2021) → 0.32 (2025)",
+  "metode": "CV",
+  "sumber": "BPS Statistik Lansia 2021–2025"
+ },
+ {
+  "id": "C11",
+  "klaim": "Lansia pengguna HP vs pengguna internet (2025)",
+  "nilai": "52.23% vs 34.13% → 18.1 pp memakai HP tanpa internet",
+  "metode": "selisih",
+  "sumber": "BPS Statistik Lansia 2025 Tabel 3.4"
+ },
+ {
+  "id": "C12",
+  "klaim": "Rasio akses internet lansia 20% teratas vs 40% terbawah",
+  "nilai": "65.99% vs 18.03% (3.7×)",
+  "metode": "rasio",
+  "sumber": "BPS Statistik Lansia 2025 Tabel 3.4"
+ },
+ {
+  "id": "C13",
+  "klaim": "Akses internet lansia muda 60–69 vs lansia tua 80+",
+  "nilai": "41.45% vs 12.17%",
+  "metode": "perbandingan",
+  "sumber": "BPS Statistik Lansia 2025 Tabel 3.4"
+ },
+ {
+  "id": "C14",
+  "klaim": "Lansia yang memiliki rekening tabungan (2025)",
+  "nilai": "34.98%",
+  "metode": "Susenas",
+  "sumber": "BPS Statistik Lansia 2025 Tabel 6.3"
+ },
+ {
+  "id": "C15",
+  "klaim": "Usia 51–79: inklusi vs literasi keuangan (2026)",
+  "nilai": "90.51% vs 60.01% → selisih 30.50 poin",
+  "metode": "selisih",
+  "sumber": "SNLIK 2026 (SPB 152)"
+ },
+ {
+  "id": "C16",
+  "klaim": "Selisih inklusi–literasi 51–79 dibanding 26–35 (2026)",
+  "nilai": "30.50 vs 17.57 poin (1.74×)",
+  "metode": "rasio selisih",
+  "sumber": "SNLIK 2026"
+ },
+ {
+  "id": "C17",
+  "klaim": "Literasi 51–79 relatif terhadap nasional (2026)",
+  "nilai": "0.863× (selisih 9.56 poin)",
+  "metode": "rasio",
+  "sumber": "SNLIK 2026"
+ },
+ {
+  "id": "C18",
+  "klaim": "Perubahan 51–79, metode keberlanjutan 2024→2025",
+  "nilai": "literasi +2.04 pp, inklusi +3.35 pp (akses naik lebih cepat dari pemahaman)",
+  "metode": "selisih metode setara",
+  "sumber": "SNLIK 2024, 2025"
+ },
+ {
+  "id": "C19",
+  "klaim": "Perubahan 51–79, metode DNKI 2025→2026",
+  "nilai": "literasi +4.98 pp, inklusi +0.81 pp (selisih mulai menyempit)",
+  "metode": "selisih metode setara",
+  "sumber": "SNLIK 2025, 2026"
+ },
+ {
+  "id": "C20",
+  "klaim": "10 provinsi IKDL tertinggi (paparan × kerentanan lansia)",
+  "nilai": "DI Yogyakarta, Kepulauan Riau, Kalimantan Selatan, Kalimantan Timur, Sulawesi Tenggara, Sumatera Barat, Nusa Tenggara Barat, Kalimantan Tengah, Jawa Barat, Kalimantan Utara",
+  "metode": "indeks komposit geometrik",
+  "sumber": "BPS Statistik Lansia 2025"
+ },
+ {
+  "id": "C21",
+  "klaim": "Ketahanan peringkat terhadap bobot alternatif",
+  "nilai": "Spearman 0.79–0.93; irisan top-10 6–8/10",
+  "metode": "aritmetik, PCA, entropi",
+  "sumber": "BPS Statistik Lansia 2025"
+ },
+ {
+  "id": "C22",
+  "klaim": "Provinsi yang ≥90% simulasi tetap di top-10",
+  "nilai": "DI Yogyakarta, Kalimantan Selatan, Kalimantan Tengah, Kalimantan Timur, Kepulauan Riau, Nusa Tenggara Barat, Sulawesi Tenggara, Sumatera Barat",
+  "metode": "Monte Carlo 5.000× (RSE internet)",
+  "sumber": "BPS Statistik Lansia 2025 Tabel 3.13"
+ },
+ {
+  "id": "C23",
+  "klaim": "Tipologi provinsi (K-Means)",
+  "nilai": "k=4 (silhouette 0.257; semua k 2–6 di 0.24–0.27 → struktur klaster lemah, tipologi hanya deskriptif)",
+  "metode": "K-Means + silhouette + aturan parsimoni",
+  "sumber": "BPS Statistik Lansia 2025"
+ },
+ {
+  "id": "C24",
+  "klaim": "Autokorelasi spasial IKDL (Moran's I, KNN k=4)",
+  "nilai": "I=0.099, E[I]=-0.027, p(perm)=0.0720",
+  "metode": "Moran's I + 9.999 permutasi",
+  "sumber": "BPS 2025 + GeoJSON 38 provinsi"
+ },
+ {
+  "id": "C25",
+  "klaim": "Hot spot lokal (LISA High-High, p<0,05)",
+  "nilai": "tidak ada",
+  "metode": "Local Moran 2.999 permutasi",
+  "sumber": "BPS 2025 + GeoJSON"
+ },
+ {
+  "id": "C26-video AI",
+  "klaim": "Google Trends 'video AI': tren & titik perubahan",
+  "nilai": "increasing, p=0.00013; changepoint 2023-12 (rerata 3.9→60.4)",
+  "metode": "MK Hamed–Rao + Pettitt",
+  "sumber": "Google Trends ID 2021-01–2026-11"
+ },
+ {
+  "id": "C26-suara AI",
+  "klaim": "Google Trends 'suara AI': tren & titik perubahan",
+  "nilai": "increasing, p=3.8e-06; changepoint 2024-04 (rerata 1.3→7.2)",
+  "metode": "MK Hamed–Rao + Pettitt",
+  "sumber": "Google Trends ID 2021-01–2026-11"
+ },
+ {
+  "id": "C26-deepfake",
+  "klaim": "Google Trends 'deepfake': tren & titik perubahan",
+  "nilai": "increasing, p=2.7e-05; changepoint 2024-03 (rerata 2.4→4.9)",
+  "metode": "MK Hamed–Rao + Pettitt",
+  "sumber": "Google Trends ID 2021-01–2026-11"
+ },
+ {
+  "id": "C26-video palsu",
+  "klaim": "Google Trends 'video palsu': tren & titik perubahan",
+  "nilai": "no trend, p=0.7; changepoint 2025-10 (rerata 7.7→10.6)",
+  "metode": "MK Hamed–Rao + Pettitt",
+  "sumber": "Google Trends ID 2021-01–2026-11"
+ },
+ {
+  "id": "C27",
+  "klaim": "Laju laporan penipuan ke IASC",
+  "nilai": "≈1,088/hari (14 Jan–30 Nov 2026); ≈1,305/hari (Nov 2026)",
+  "metode": "selisih kumulatif / hari",
+  "sumber": "Kontan, Tirto, MediaKompeten, Koran Manado (sekunder)"
+ },
+ {
+  "id": "C28",
+  "klaim": "Porsi laporan terindikasi AI di IASC (s.d. Jun 2026)",
+  "nilai": "1,379 dari ≈610,139 (0.23%)",
+  "metode": "interpolasi linear penyebut",
+  "sumber": "Kontan Agu 2026 (sekunder)"
+ },
+ {
+  "id": "C29",
+  "klaim": "Dana korban yang sudah dikembalikan dari dana diblokir",
+  "nilai": "210.89/950.98 Rp miliar = 22.2%",
+  "metode": "rasio",
+  "sumber": "Bisnis, Maklumat Des 2026 (sekunder)"
+ },
+ {
+  "id": "C30",
+  "klaim": "Rekening diblokir dari rekening terverifikasi",
+  "nilai": "50.0%",
+  "metode": "rasio",
+  "sumber": "MediaKompeten, Bisnis (sekunder)"
+ },
+ {
+  "id": "C31",
+  "klaim": "Corong GASA 2026: terpapar → rugi → melapor",
+  "nilai": "70% → 10% → 3% korban melapor",
+  "metode": "survei n=1.160 (estimasi)",
+  "sumber": "GASA 2026 via media (sekunder)"
+ },
+ {
+  "id": "C32",
+  "klaim": "Gradien naik: generasi lebih tua lebih sering memilih fitur anti-penipuan sebagai terpenting (APJII 2026); belum signifikan pada α=5%",
+  "nilai": "Gen Z 23.2% → Pre Boomer 28.9%; Cochran–Armitage z=1.76, p=0.079 (n per generasi diaproksimasi)",
+  "metode": "Cochran–Armitage trend test",
+  "sumber": "APJII 2026 hlm 10, 24, 44"
+ },
+ {
+  "id": "C33",
+  "klaim": "Responden APJII yang mengalami penipuan online (laporan diri)",
+  "nilai": "22.1% (2025) → 13.6% (2026); 'tidak tahu/tidak pernah' 41,4% → 63,3%",
+  "metode": "deskriptif (perubahan bisa karena kuesioner)",
+  "sumber": "APJII 2026 hlm 37"
+ },
+ {
+  "id": "C34",
+  "klaim": "Minat 'penipuan online' (GT) vs akses internet lansia per provinsi",
+  "nilai": "rho=0.37, p=0.035, n=32",
+  "metode": "Spearman (eksploratif)",
+  "sumber": "Google Trends + BPS 2025"
+ },
+ {
+  "id": "C35",
+  "klaim": "Perkiraan kasar jumlah lansia online & pengguna HP",
+  "nilai": "≈11.7 juta online; ≈17.9 juta memakai HP (dari ≈34.3 juta lansia)",
+  "metode": "perkalian proporsi (asumsi populasi APJII 2026)",
+  "sumber": "BPS 2025 + APJII 2026"
+ }
+]

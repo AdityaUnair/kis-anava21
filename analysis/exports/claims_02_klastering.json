@@ -1,0 +1,72 @@
+[
+ {
+  "id": "K01",
+  "klaim": "Provinsi outlier menurut LOF (skor >1,5)",
+  "nilai": "Papua, DKI Jakarta, Papua Selatan, Papua Tengah, Papua Pegunungan",
+  "metode": "Local Outlier Factor k=5",
+  "sumber": "BPS Statistik Lansia 2025 (via provinsi_2025_master_ikdl.csv)"
+ },
+ {
+  "id": "K02",
+  "klaim": "Konfigurasi klastering valid yang diuji",
+  "nilai": "235 unik (9 metode × 5 ruang fitur × 2 skenario)",
+  "metode": "grid search",
+  "sumber": "BPS Statistik Lansia 2025 (via provinsi_2025_master_ikdl.csv)"
+ },
+ {
+  "id": "K03",
+  "klaim": "Silhouette terbaik tanpa membuang outlier (skenario A)",
+  "nilai": "0.485 · Agglomerative-complete k=2 di ruang ES2",
+  "metode": "grid search",
+  "sumber": "BPS Statistik Lansia 2025 (via provinsi_2025_master_ikdl.csv)"
+ },
+ {
+  "id": "K04b",
+  "klaim": "Silhouette tertinggi yang lolos kriteria",
+  "nilai": "0.539 · GMM-diag k=4 · ruang pca2 (ARI 0.76)",
+  "metode": "grid search + bootstrap",
+  "sumber": "BPS Statistik Lansia 2025 (via provinsi_2025_master_ikdl.csv)"
+ },
+ {
+  "id": "K04",
+  "klaim": "Metode klastering terpilih (lolos silhouette ≥0,51 & ARI ≥0,75; paling stabil di antara yang setara)",
+  "nilai": "KMeans k=3 · ruang ES2 · B: tanpa outlier · silhouette 0.525, DB 0.62, ARI 0.96, k=3",
+  "metode": "grid search + bootstrap 200×",
+  "sumber": "BPS Statistik Lansia 2025 (via provinsi_2025_master_ikdl.csv)"
+ },
+ {
+  "id": "K05-Khusus: akses sangat rendah",
+  "klaim": "Tipologi Khusus: akses sangat rendah (n=3)",
+  "nilai": "E=0.18, S=0.56, internet 22.2%, tinggal sendiri 6.1% · Papua Selatan, Papua Tengah, Papua Pegunungan",
+  "metode": "profil rata-rata klaster",
+  "sumber": "BPS Statistik Lansia 2025 (via provinsi_2025_master_ikdl.csv)"
+ },
+ {
+  "id": "K05-Khusus: paparan sangat tinggi",
+  "klaim": "Tipologi Khusus: paparan sangat tinggi (n=2)",
+  "nilai": "E=0.84, S=0.26, internet 55.5%, tinggal sendiri 3.5% · Papua, DKI Jakarta",
+  "metode": "profil rata-rata klaster",
+  "sumber": "BPS Statistik Lansia 2025 (via provinsi_2025_master_ikdl.csv)"
+ },
+ {
+  "id": "K05-T1",
+  "klaim": "Tipologi T1 (n=17)",
+  "nilai": "E=0.36, S=0.49, internet 30.3%, tinggal sendiri 3.4% · Jawa Barat, Aceh, Sulawesi Selatan, Lampung, Nusa Tenggara Timur, Kep. Bangka Belitung, Gorontalo, Bengkulu, Bali, Kalimantan Barat, Sulawesi Barat, Jambi, Banten, Sulawesi Utara, Sumatera Selatan, Sulawesi Tengah, Maluku Utara",
+  "metode": "profil rata-rata klaster",
+  "sumber": "BPS Statistik Lansia 2025 (via provinsi_2025_master_ikdl.csv)"
+ },
+ {
+  "id": "K05-T2",
+  "klaim": "Tipologi T2 (n=11)",
+  "nilai": "E=0.57, S=0.44, internet 41.0%, tinggal sendiri 3.7% · Kepulauan Riau, Kalimantan Timur, Sulawesi Tenggara, Sumatera Barat, Kalimantan Tengah, Kalimantan Utara, Sumatera Utara, Papua Barat Daya, Riau, Papua Barat, Maluku",
+  "metode": "profil rata-rata klaster",
+  "sumber": "BPS Statistik Lansia 2025 (via provinsi_2025_master_ikdl.csv)"
+ },
+ {
+  "id": "K05-T3",
+  "klaim": "Tipologi T3 (n=5)",
+  "nilai": "E=0.33, S=0.74, internet 30.5%, tinggal sendiri 7.8% · DI Yogyakarta, Kalimantan Selatan, Nusa Tenggara Barat, Jawa Tengah, Jawa Timur",
+  "metode": "profil rata-rata klaster",
+  "sumber": "BPS Statistik Lansia 2025 (via provinsi_2025_master_ikdl.csv)"
+ }
+]

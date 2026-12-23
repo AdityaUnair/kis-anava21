@@ -1,0 +1,135 @@
+[
+ {
+  "id": "F01",
+  "klaim": "Backtest 32 provinsi berbatas tetap, horizon 1 (latih 2022–2024, tebak 2025)",
+  "nilai": "semua model setara: MAE 2.02–2.59 poin, RMSE 2.58–3.02; MAE terkecil drift, RMSE terkecil drift",
+  "metode": "backtest out-of-sample",
+  "sumber": "BPS Statistik Telekomunikasi Indonesia 2025 (Lampiran 8–10)"
+ },
+ {
+  "id": "F02",
+  "klaim": "Backtest horizon 2 (latih 2022–2023, tebak 2025)",
+  "nilai": "MAE 3.11–3.60 poin; semua model menebak terlalu rendah (bias -2.26 s.d. -3.50) karena lonjakan 2025, sehingga proyeksi cenderung konservatif",
+  "metode": "backtest out-of-sample",
+  "sumber": "BPS Statistik Telekomunikasi Indonesia 2025 (Lampiran 8–10)"
+ },
+ {
+  "id": "F14",
+  "klaim": "Kenapa tidak pakai garis lurus untuk 2045",
+  "nilai": "tren linear nasional (3.70 poin/tahun) menembus 100% sekitar 2031, mustahil secara logis",
+  "metode": "OLS linear 2022–2025",
+  "sumber": "BPS Statistik Telekomunikasi Indonesia 2025 (Lampiran 8–10)"
+ },
+ {
+  "id": "F03",
+  "klaim": "Bobot ensemble dari backtest",
+  "nilai": "logistik 0.52 · Gompertz 0.48",
+  "metode": "inverse-MSE pada K=96",
+  "sumber": "BPS Statistik Telekomunikasi Indonesia 2025 (Lampiran 8–10)"
+ },
+ {
+  "id": "F04-Nasional",
+  "klaim": "Proyeksi akses internet Nasional (median [80%])",
+  "nilai": "2030: 87.8% [85.1–90.1] · 2045: 94.8% [91.9–97.8]",
+  "metode": "ensemble logistik+Gompertz, Monte Carlo 5.000×",
+  "sumber": "BPS Statistik Telekomunikasi 2025"
+ },
+ {
+  "id": "F04-Perkotaan",
+  "klaim": "Proyeksi akses internet Perkotaan (median [80%])",
+  "nilai": "2030: 90.1% [88.1–91.8] · 2045: 95.0% [92.2–97.9]",
+  "metode": "ensemble logistik+Gompertz, Monte Carlo 5.000×",
+  "sumber": "BPS Statistik Telekomunikasi 2025"
+ },
+ {
+  "id": "F04-Perdesaan",
+  "klaim": "Proyeksi akses internet Perdesaan (median [80%])",
+  "nilai": "2030: 84.3% [80.1–87.5] · 2045: 94.5% [91.7–97.6]",
+  "metode": "ensemble logistik+Gompertz, Monte Carlo 5.000×",
+  "sumber": "BPS Statistik Telekomunikasi 2025"
+ },
+ {
+  "id": "F04-Lansia 60+",
+  "klaim": "Proyeksi akses internet Lansia 60+ (median [80%])",
+  "nilai": "2030: 60.7% [54.4–68.1] · 2045: 92.3% [87.8–96.9]",
+  "metode": "ensemble logistik+Gompertz, Monte Carlo 5.000×",
+  "sumber": "BPS Statistik Lansia 2021–2025"
+ },
+ {
+  "id": "F05",
+  "klaim": "Tahun akses internet nasional (5+) menembus 90%",
+  "nilai": "median 2032 (80%: 2030–2036)",
+  "metode": "Monte Carlo",
+  "sumber": "BPS Statistik Telekomunikasi Indonesia 2025 (Lampiran 8–10)"
+ },
+ {
+  "id": "F06",
+  "klaim": "Kesenjangan perkotaan–perdesaan (poin, skenario K & model sama)",
+  "nilai": "2025: 12.6 → 2030: 5.8 → 2045: 0.3 (80% 2045: -0.3–1.5)",
+  "metode": "selisih simulasi berpasangan",
+  "sumber": "BPS Statistik Telekomunikasi Indonesia 2025 (Lampiran 8–10)"
+ },
+ {
+  "id": "F07",
+  "klaim": "Tahun perdesaan menyamai level perkotaan 2025 (82,7%)",
+  "nilai": "median 2030 (80%: 2029–2032)",
+  "metode": "Monte Carlo",
+  "sumber": "BPS Statistik Telekomunikasi Indonesia 2025 (Lampiran 8–10)"
+ },
+ {
+  "id": "F08",
+  "klaim": "Rasio akses lansia 60+ terhadap penduduk 5+",
+  "nilai": "2025: 0.44 → 2035: 0.87 → 2045: 0.99 (80% 2045: 0.93–1.00)",
+  "metode": "rasio dalam skenario K & model yang sama",
+  "sumber": "BPS Statistik Lansia + Statistik Telekomunikasi"
+ },
+ {
+  "id": "F09",
+  "klaim": "Tahun separuh lansia 60+ online",
+  "nilai": "median 2028 (80%: 2028–2029)",
+  "metode": "Monte Carlo",
+  "sumber": "BPS Statistik Lansia 2021–2025"
+ },
+ {
+  "id": "F10",
+  "klaim": "Provinsi ≥90% akses internet (skenario dasar K=96)",
+  "nilai": "2025: 2 · 2030: 11 · 2045: 38 dari 38",
+  "metode": "ensemble per provinsi",
+  "sumber": "BPS Statistik Telekomunikasi Indonesia 2025 (Lampiran 8–10)"
+ },
+ {
+  "id": "F11",
+  "klaim": "Provinsi paling rendah pada 2045 (skenario dasar)",
+  "nilai": "Papua Pegunungan ⚠ 92%, Kalimantan Utara 93%, Papua Tengah ⚠ 94%, Jawa Timur 95%, Nusa Tenggara Timur 95%",
+  "metode": "ensemble per provinsi; ⚠ = 2 titik data (pemekaran), memakai laju median 32 provinsi",
+  "sumber": "BPS Statistik Telekomunikasi Indonesia 2025 (Lampiran 8–10)"
+ },
+ {
+  "id": "F15",
+  "klaim": "Provinsi Papua (2 titik karena pemekaran): proyeksi 2045 laju median vs laju sendiri",
+  "nilai": "Papua Pegunungan 92% vs 96%; Papua Tengah 94% vs 89%; Papua Selatan 95% vs 76%; Papua 95% vs 91%; Papua Barat 96% vs 96%; Papua Barat Daya 96% vs 96%",
+  "metode": "pooling laju median 32 provinsi vs ekstrapolasi 2 titik",
+  "sumber": "BPS Statistik Telekomunikasi Indonesia 2025 (Lampiran 8–10)"
+ },
+ {
+  "id": "F12",
+  "klaim": "Ketimpangan antarprovinsi (koefisien variasi)",
+  "nilai": "0.193 (2025) → 0.008 (2045)",
+  "metode": "CV proyeksi dasar",
+  "sumber": "BPS Statistik Telekomunikasi Indonesia 2025 (Lampiran 8–10)"
+ },
+ {
+  "id": "F16",
+  "klaim": "Catatan konvergensi 2045",
+  "nilai": "CV antarprovinsi turun ke 0.008 sebagian karena semua provinsi diberi batas atas K yang sama; urutan 2030 (n≥90% = 11) lebih informatif daripada angka 2045",
+  "metode": "keterbatasan model",
+  "sumber": "BPS Statistik Telekomunikasi Indonesia 2025 (Lampiran 8–10)"
+ },
+ {
+  "id": "F13",
+  "klaim": "Sensitivitas: proyeksi lansia 2045 bila K = 92 vs 99",
+  "nilai": "89.4% vs 95.6%",
+  "metode": "ensemble deterministik per K",
+  "sumber": "BPS Statistik Lansia 2021–2025"
+ }
+]

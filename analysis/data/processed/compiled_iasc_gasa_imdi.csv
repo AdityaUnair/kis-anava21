@@ -1,0 +1,25 @@
+lembaga,tanggal_cutoff,indikator,nilai,satuan,sumber_url,status
+IASC,2026-01-14,laporan_kumulatif,432637,laporan,https://tirto.id/mafindo-kerugian-masyarakat-akibat-scam-capai-rp91-triliun-hrwa,sekunder-media
+IASC,2026-01-14,kerugian_dilaporkan_kumulatif,9.1,Rp triliun,https://tirto.id/mafindo-kerugian-masyarakat-akibat-scam-capai-rp91-triliun-hrwa,sekunder-media
+IASC,2026-06-30,laporan_terindikasi_ai_kumulatif,1379,laporan,https://keuangan.kontan.co.id/news/per-juni-2026-iasc-terima-1379-laporan-penipuan-terindikasi-memanfaatkan-ai,sekunder-media
+IASC,2026-10-28,laporan_kumulatif,737686,laporan,https://www.mediakompeten.co.id/ojk-laporan-penipuan-iasc,sekunder-media
+IASC,2026-10-28,rekening_diblokir_kumulatif,743589,rekening,https://finansial.bisnis.com/read/20261105/563/2018868/ojk-blokir-743589-rekening-terkait-scam-selamatkan-dana-korban-rp9675-miliar,sekunder-media
+IASC,2026-10-31,laporan_kumulatif,741545,laporan,https://www.koranmanado.co.id/iasc-laporan-penipuan-blokir-rekening,sekunder-media
+IASC,2026-10-31,rekening_diblokir_kumulatif,748284,rekening,https://www.koranmanado.co.id/iasc-laporan-penipuan-blokir-rekening,sekunder-media
+IASC,2026-11-30,laporan_kumulatif,780706,laporan,https://keuangan.kontan.co.id/news/iasc-terima-780706-laporan-kasus-penipuan-hingga-november-2026,sekunder-media
+IASC,2026-11-30,rekening_diblokir_kumulatif,792397,rekening,https://finansial.bisnis.com/read/20261208/55/2027979/ojk-blokir-792397-rekening-terindikasi-scam-amankan-rp95098-miliar-dana-korban,sekunder-media
+IASC,2026-11-30,rekening_terverifikasi_kumulatif,1583947,rekening,https://www.mediakompeten.co.id/iasc-catat-laporan-penipuan-november,sekunder-media
+IASC,2026-11-30,dana_diblokir_kumulatif,950.98,Rp miliar,https://finansial.bisnis.com/read/20261208/55/2027979/ojk-blokir-792397-rekening-terindikasi-scam-amankan-rp95098-miliar-dana-korban,sekunder-media
+IASC,2026-11-30,dana_dikembalikan_kumulatif,210.89,Rp miliar,https://maklumat.id/hampir-800-ribu-rekening-diblokir-dana-korban-penipuan-tembus-rp950-miliar/,sekunder-media
+GASA,2026-04-30,terpapar_upaya_penipuan_pct,70,% responden,https://teknologi.bisnis.com/read/20261122/84/2023413/gasa-proyeksi-kerugian-akibat-scam-di-ri-tembus-rp104-triliun-2026-meningkat-112,sekunder-media
+GASA,2025-04-30,terpapar_upaya_penipuan_pct,66,% responden,https://teknologi.bisnis.com/read/20261122/84/2023413/gasa-proyeksi-kerugian-akibat-scam-di-ri-tembus-rp104-triliun-2026-meningkat-112,sekunder-media
+GASA,2026-04-30,rugi_finansial_pct,10,% responden,dikutip di Rangkuman Final Konsep tim (sumber GASA 2026),sekunder-media
+GASA,2026-04-30,melapor_ke_otoritas_pct,3,% korban,dikutip di Rangkuman Final Konsep tim (sumber GASA 2026),sekunder-media
+GASA,2026-04-30,via_platform_pesan_langsung_pct,83,% upaya penipuan,https://teknologi.bisnis.com/read/20261123/84/2023554/10-fakta-penipuan-digital-ri-2026-kerugian-nyaris-setara-proyek-kereta-cepat-whoosh,sekunder-media
+GASA,2026-04-30,via_whatsapp_pct,73,% yang terpapar,https://katadata.co.id/digital/teknologi/6afc1ffaeca3b/kerugian-warga-ri-imbas-penipuan-rp-104-triliun-rerata-korban-rugi-rp-4-9-juta,sekunder-media
+GASA,2026-04-30,rerata_kerugian_per_korban,4.89,Rp juta,https://katadata.co.id/digital/teknologi/6afc1ffaeca3b/kerugian-warga-ri-imbas-penipuan-rp-104-triliun-rerata-korban-rugi-rp-4-9-juta,sekunder-media
+GASA,2026-04-30,estimasi_kerugian_nasional,104.3,Rp triliun (ekstrapolasi survei),https://teknologi.bisnis.com/read/20261122/84/2023413/gasa-proyeksi-kerugian-akibat-scam-di-ri-tembus-rp104-triliun-2026-meningkat-112,sekunder-media
+GASA,2026-04-30,n_responden,1160,orang 18+,https://teknologi.bisnis.com/read/20261122/84/2023413/gasa-proyeksi-kerugian-akibat-scam-di-ri-tembus-rp104-triliun-2026-meningkat-112,sekunder-media
+Komdigi-IMDI,2025-08-31,imdi_total,44.53,skor 0-100,https://infopublik.id/kategori/siaran-pers/940595/siaran-pers-imdi-2025-naik-ke-4453-indonesia-makin-cakap-digital,sekunder-media
+Komdigi-IMDI,2025-08-31,imdi_pilar_infrastruktur,53.06,skor 0-100,https://teknologi.bisnis.com/read/20251006/101/1917721/skor-digital-ri-imdi-capai-4453-infrastruktur-tertinggi-pemberdayaan-terendah,sekunder-media
+Komdigi-IMDI,2025-08-31,imdi_pilar_pemberdayaan,34.42,skor 0-100,https://teknologi.bisnis.com/read/20251006/101/1917721/skor-digital-ri-imdi-capai-4453-infrastruktur-tertinggi-pemberdayaan-terendah,sekunder-media

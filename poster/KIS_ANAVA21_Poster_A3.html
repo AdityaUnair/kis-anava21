@@ -1,0 +1,1474 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>KIS ANAVA #21 — Mereka Tidak Tertinggal, Kita yang Terlambat Melindungi</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1754px;
+    height: 2481px;
+    overflow: hidden;
+    background: #F6F2E9;
+    color: #0F213B;
+    font-family: 'Avenir Next', -apple-system, 'Helvetica Neue', sans-serif;
+    font-variant-numeric: tabular-nums;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .poster {
+    width: 1754px;
+    height: 2481px;
+    padding: 44px 52px 34px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background: #F6F2E9;
+    position: relative;
+  }
+
+  /* Subtle top & bottom publication trim bars */
+  .poster::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 10px;
+    background: linear-gradient(90deg, #0F213B 0%, #0F213B 58%, #C4482E 58%, #C4482E 82%, #0E6359 82%, #0E6359 100%);
+  }
+
+  .serif { font-family: 'Charter', 'Georgia', serif; }
+
+  /* ==================== ZONE 1: HEADER ==================== */
+  .header-zone {
+    flex: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .eyebrow-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    border-bottom: 1.5px solid #D5CCB8;
+  }
+  .eyebrow-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .tag-navy {
+    background: #0F213B;
+    color: #F6F2E9;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.09em;
+    padding: 5px 12px;
+    border-radius: 5px;
+    text-transform: uppercase;
+  }
+  .eyebrow-text {
+    font-size: 15px;
+    font-weight: 600;
+    color: #374458;
+    letter-spacing: 0.01em;
+  }
+  .team-badge {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 800;
+    color: #0F213B;
+    border: 2px solid #0F213B;
+    border-radius: 7px;
+    padding: 4px 14px;
+    background: #FDFBF6;
+    letter-spacing: 0.04em;
+  }
+  .team-badge span.dot {
+    width: 7px; height: 7px; border-radius: 50%; background: #C4482E; display: inline-block;
+  }
+
+  .hero-split {
+    display: grid;
+    grid-template-columns: 1.85fr 1fr;
+    gap: 28px;
+    align-items: stretch;
+  }
+  .hero-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .hero-title {
+    font-family: 'Charter', 'Georgia', serif;
+    font-size: 62px;
+    line-height: 1.06;
+    letter-spacing: -0.02em;
+    color: #0F213B;
+    font-weight: 400;
+  }
+  .hero-title strong {
+    font-weight: 900;
+    display: block;
+    margin-top: 3px;
+  }
+  .hero-title .accent {
+    color: #C4482E;
+  }
+  .hero-sub {
+    font-size: 24px;
+    line-height: 1.32;
+    font-weight: 600;
+    color: #374458;
+  }
+
+  .hero-hook-strip {
+    background: #0F213B;
+    color: #F6F2E9;
+    border-radius: 14px;
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+  .hook-num {
+    font-size: 46px;
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+    flex: none;
+  }
+  .hook-num .arrow { color: #E87D64; margin: 0 4px; }
+  .hook-num .end { color: #F28B72; }
+  .hook-divider {
+    width: 2px;
+    height: 46px;
+    background: rgba(246, 242, 233, 0.25);
+    flex: none;
+  }
+  .hook-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .hook-copy p {
+    font-size: 18px;
+    line-height: 1.3;
+    font-weight: 600;
+    color: #F6F2E9;
+  }
+  .hook-copy span {
+    font-size: 12.5px;
+    color: #B6C2D4;
+    font-weight: 600;
+  }
+
+  .hero-art {
+    height: 310px;
+    border-radius: 18px;
+    overflow: hidden;
+  }
+
+  /* ==================== SECTION HEADERS ==================== */
+  .zone {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .zone-head {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    border-top: 2.5px solid #0F213B;
+    padding-top: 10px;
+  }
+  .zone-pill {
+    font-size: 12.5px;
+    font-weight: 800;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    padding: 4px 11px;
+    border-radius: 5px;
+    color: #FDFBF6;
+    flex: none;
+  }
+  .zone-pill.latar { background: #0F213B; }
+  .zone-pill.bahas { background: #C4482E; }
+  .zone-pill.solusi { background: #0E6359; }
+  .zone-bridge {
+    font-size: 15px;
+    font-weight: 600;
+    color: #4A5668;
+  }
+
+  /* ==================== CARDS ==================== */
+  .card {
+    background: #FDFBF6;
+    border: 1.5px solid #DFD7C6;
+    border-radius: 14px;
+    padding: 18px 20px 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    min-width: 0;
+  }
+  .card-title {
+    font-family: 'Charter', 'Georgia', serif;
+    font-size: 23px;
+    line-height: 1.18;
+    font-weight: 800;
+    color: #0F213B;
+    letter-spacing: -0.01em;
+  }
+  .card-copy {
+    font-size: 15.2px;
+    line-height: 1.44;
+    color: #2C394B;
+    font-weight: 500;
+  }
+  .card-foot {
+    font-size: 11.5px;
+    line-height: 1.32;
+    color: #5C6879;
+    font-weight: 600;
+    border-top: 1px solid #EAE3D5;
+    padding-top: 7px;
+  }
+
+  /* ==================== ZONE 2: LATAR BELAKANG ==================== */
+  .latar-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+  .latar-grid .card {
+    height: 416px;
+  }
+  .chart-wrap {
+    flex: 1;
+    display: flex;
+    align-items: center;
+  }
+
+  /* ==================== ZONE 3: PEMBAHASAN ==================== */
+  .bahas-grid {
+    display: grid;
+    grid-template-columns: 1.34fr 1.28fr 0.72fr;
+    gap: 20px;
+  }
+  .bahas-grid .card {
+    height: 612px;
+  }
+
+  /* P1 internal flow, modus, and dual strip */
+  .p1-flow {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .flow-step {
+    background: #F6ECE6;
+    border: 1px solid #EBCFC5;
+    border-radius: 9px;
+    padding: 9px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .flow-step.last {
+    background: #C4482E;
+    border-color: #C4482E;
+    color: #FDFBF6;
+  }
+  .flow-num {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    color: #A2341E;
+    text-transform: uppercase;
+  }
+  .flow-step.last .flow-num { color: #FAD8CE; }
+  .flow-title {
+    font-size: 14px;
+    font-weight: 800;
+    color: #0F213B;
+  }
+  .flow-step.last .flow-title { color: #FDFBF6; }
+  .flow-desc {
+    font-size: 12px;
+    line-height: 1.28;
+    color: #463936;
+    font-weight: 500;
+  }
+  .flow-step.last .flow-desc { color: #FCEBE6; }
+
+  .modus-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .modus-card {
+    border: 1.5px solid #D99B8A;
+    background: #FCF6F3;
+    border-radius: 10px;
+    padding: 9px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .modus-tag {
+    font-size: 11px;
+    font-weight: 800;
+    color: #A2341E;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .modus-body {
+    font-size: 13px;
+    line-height: 1.35;
+    color: #2B3647;
+    font-weight: 600;
+  }
+
+  .p1-bottom {
+    display: grid;
+    grid-template-columns: 1.32fr 1fr;
+    gap: 14px;
+    align-items: stretch;
+  }
+  .p1-subbox {
+    background: #F4EFE3;
+    border: 1px solid #E2DACA;
+    border-radius: 10px;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .subbox-title {
+    font-size: 11px;
+    font-weight: 800;
+    color: #374458;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  /* Iceberg funnel */
+  .funnel {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+    justify-content: center;
+  }
+  .funnel-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .funnel-bar {
+    height: 29px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    color: #FDFBF6;
+    font-size: 13px;
+    font-weight: 800;
+    white-space: nowrap;
+  }
+  .funnel-note {
+    font-size: 11px;
+    color: #4A5568;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  /* P2 top-8 matrix */
+  .p2-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7px 18px;
+  }
+  .p2-row {
+    display: grid;
+    grid-template-columns: 20px 130px 1fr 34px;
+    align-items: center;
+    gap: 6px;
+    font-size: 12.2px;
+  }
+  .p2-rank {
+    width: 19px;
+    height: 19px;
+    border-radius: 50%;
+    color: #FDFBF6;
+    font-size: 10.5px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .p2-name {
+    font-weight: 700;
+    color: #0F213B;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .p2-bar-bg {
+    height: 9px;
+    background: #EAE3D5;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .p2-bar-fill {
+    height: 100%;
+    border-radius: 4px;
+  }
+  .p2-val {
+    font-weight: 800;
+    text-align: right;
+  }
+  .p2-tip-note {
+    background: #F4EFE3;
+    border-left: 4px solid #C4482E;
+    border-radius: 0 8px 8px 0;
+    padding: 8px 11px;
+    font-size: 12px;
+    line-height: 1.35;
+    color: #2C394B;
+    font-weight: 600;
+  }
+
+  /* P3 note box */
+  .p3-note {
+    background: #F4EFE3;
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 11.8px;
+    line-height: 1.35;
+    color: #374458;
+    font-weight: 600;
+  }
+
+  /* ==================== ZONE 4: SOLUSI & KESIMPULAN ==================== */
+  .solusi-zone {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .solusi-split {
+    display: grid;
+    grid-template-columns: 1.44fr 1fr;
+    gap: 22px;
+    flex: 1;
+    min-height: 0;
+  }
+
+  /* S-A: Tactile Saveable Family Card */
+  .family-card {
+    background: #0E5E55;
+    color: #F6F2E9;
+    border-radius: 18px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+  }
+  .family-inner {
+    border: 2px dashed rgba(246, 242, 233, 0.38);
+    border-radius: 13px;
+    padding: 20px 22px 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+    height: 100%;
+  }
+  .family-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+  }
+  .family-title {
+    font-family: 'Charter', 'Georgia', serif;
+    font-size: 34px;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #FDFBF6;
+  }
+  .save-pill {
+    background: rgba(246, 242, 233, 0.16);
+    border: 1.5px solid rgba(246, 242, 233, 0.55);
+    color: #FDFBF6;
+    border-radius: 99px;
+    padding: 6px 14px;
+    font-size: 12.5px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .step-box {
+    background: rgba(255, 255, 255, 0.11);
+    border: 1px solid rgba(246, 242, 233, 0.22);
+    border-radius: 12px;
+    padding: 17px 16px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .step-top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .step-circle {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #F6F2E9;
+    color: #0E5E55;
+    font-size: 18px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+  }
+  .step-label {
+    font-size: 19px;
+    font-weight: 800;
+    color: #FDFBF6;
+    line-height: 1.15;
+  }
+  .step-text {
+    font-size: 16px;
+    line-height: 1.44;
+    color: #EBF5F3;
+    font-weight: 500;
+  }
+
+  .setup-grid {
+    display: grid;
+    grid-template-columns: 0.92fr 1.08fr;
+    gap: 14px;
+  }
+  .setup-box {
+    background: rgba(8, 52, 46, 0.45);
+    border: 1.5px solid rgba(246, 242, 233, 0.32);
+    border-radius: 12px;
+    padding: 16px 17px;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .setup-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+    background: rgba(246, 242, 233, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    margin-top: 2px;
+  }
+  .setup-body {
+    font-size: 15.6px;
+    line-height: 1.44;
+    color: #EBF5F3;
+    font-weight: 500;
+  }
+  .setup-body b {
+    color: #FDFBF6;
+    font-weight: 800;
+  }
+
+  .lansia-banner {
+    background: #F6F2E9;
+    color: #0F213B;
+    border-radius: 13px;
+    border-left: 8px solid #C4482E;
+    padding: 15px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .lansia-kicker {
+    font-size: 11.5px;
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    color: #A2341E;
+    text-transform: uppercase;
+  }
+  .lansia-quote {
+    font-family: 'Charter', 'Georgia', serif;
+    font-size: 23px;
+    line-height: 1.24;
+    font-weight: 900;
+    color: #0F213B;
+  }
+
+  /* S-B: Systemic Actors */
+  .system-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .system-head {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .system-title {
+    font-family: 'Charter', 'Georgia', serif;
+    font-size: 29px;
+    font-weight: 900;
+    color: #0F213B;
+    line-height: 1.15;
+  }
+  .system-sub {
+    font-size: 14px;
+    font-weight: 600;
+    color: #5A6678;
+  }
+  .actor-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex: 1;
+    justify-content: space-between;
+  }
+  .actor-card {
+    background: #FDFBF6;
+    border: 1.5px solid #DFD7C6;
+    border-left: 6px solid #0F213B;
+    border-radius: 12px;
+    padding: 14px 16px;
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    flex: 1;
+  }
+  .actor-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    margin-top: 2px;
+  }
+  .actor-content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+  }
+  .actor-name {
+    font-size: 16px;
+    font-weight: 800;
+    color: #0F213B;
+  }
+  .actor-desc {
+    font-size: 14.8px;
+    line-height: 1.4;
+    color: #2E3B4E;
+    font-weight: 500;
+  }
+  .mini-gauge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 4px;
+  }
+  .mini-gauge-bg {
+    flex: 1;
+    height: 8px;
+    border-radius: 4px;
+    background: #E4DDD0;
+    overflow: hidden;
+  }
+  .mini-gauge-fill {
+    width: 22.2%;
+    height: 100%;
+    background: #0E6359;
+    border-radius: 4px;
+  }
+  .mini-gauge-lbl {
+    font-size: 11px;
+    font-weight: 800;
+    color: #0E6359;
+    white-space: nowrap;
+  }
+
+  /* S-C: Editorial Closing Band */
+  .closing-band {
+    background: #0F213B;
+    color: #F6F2E9;
+    border-radius: 13px;
+    padding: 18px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  .closing-text {
+    font-family: 'Charter', 'Georgia', serif;
+    font-size: 27px;
+    line-height: 1.24;
+    font-weight: 700;
+  }
+  .closing-text .hi {
+    color: #F28B72;
+    font-weight: 900;
+  }
+  .closing-mark {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #B7C4D6;
+    border-left: 2px solid rgba(246, 242, 233, 0.25);
+    padding-left: 18px;
+    white-space: nowrap;
+    line-height: 1.4;
+  }
+
+  /* S-D: Footer */
+  .footer {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    border-top: 1.5px solid #C9C0AE;
+    padding-top: 12px;
+  }
+  .sdg-group {
+    display: flex;
+    gap: 7px;
+    flex: none;
+  }
+  .sdg-pill {
+    width: 56px;
+    height: 52px;
+    border-radius: 7px;
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    line-height: 1.08;
+  }
+  .sdg-pill .s-top { font-size: 9px; letter-spacing: 0.06em; opacity: 0.92; }
+  .sdg-pill .s-num { font-size: 20px; }
+  .sdg-10 { background: #DD1367; }
+  .sdg-16 { background: #00689D; }
+  .sdg-4  { background: #C5192D; }
+
+  .footer-sources {
+    flex: 1;
+    font-size: 11.4px;
+    line-height: 1.42;
+    color: #3E4A5C;
+    font-weight: 500;
+  }
+  .footer-sources b {
+    color: #0F213B;
+    font-weight: 800;
+  }
+  .footer-id {
+    flex: none;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .footer-id .tid {
+    font-size: 14px;
+    font-weight: 900;
+    color: #0F213B;
+  }
+  .footer-id .evt {
+    font-size: 11px;
+    font-weight: 700;
+    color: #5A6678;
+    letter-spacing: 0.04em;
+  }
+</style>
+</head>
+<body>
+<div class="poster">
+
+  <!-- ==================== ZONE 1: HEADER (15%) ==================== -->
+  <header class="header-zone">
+    <div class="eyebrow-bar">
+      <div class="eyebrow-left">
+        <span class="tag-navy">Transformasi Digital</span>
+        <span class="eyebrow-text">Indonesia dalam Data · Menuju Pembangunan Digital yang Inklusif</span>
+      </div>
+      <div class="team-badge"><span class="dot"></span><span>KIS ANAVA #21 · [NOMOR TIM]</span></div>
+    </div>
+
+    <div class="hero-split">
+      <div class="hero-left">
+        <h1 class="hero-title">
+          Mereka Tidak Tertinggal,
+          <strong>Kita yang <span class="accent">Terlambat Melindungi</span></strong>
+        </h1>
+        <p class="hero-sub">Menjaga lansia dari penipuan video dan suara palsu buatan AI</p>
+        <div class="hero-hook-strip">
+          <div class="hook-num">14,10%<span class="arrow">→</span><span class="end">34,13%</span></div>
+          <div class="hook-divider"></div>
+          <div class="hook-copy">
+            <p>Begitu cepat lansia 60+ mengakses internet dari 2021 ke 2025.</p>
+            <span>BPS, Statistik Penduduk Lanjut Usia 2021–2025 (Susenas)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <svg viewBox="0 0 540 310" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustrasi vektor orisinal tangan lansia memegang ponsel dengan panggilan video yang pecah menjadi piksel dan gelombang suara buatan AI">
+  <defs>
+    <clipPath id="screenClip">
+      <rect x="210" y="34" width="144" height="226" rx="14"/>
+    </clipPath>
+    <clipPath id="realHalf">
+      <polygon points="210,34 316,34 252,260 210,260"/>
+    </clipPath>
+    <clipPath id="fakeHalf">
+      <polygon points="316,34 354,34 354,260 252,260"/>
+    </clipPath>
+    <linearGradient id="bgCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#13294B"/>
+      <stop offset="100%" stop-color="#0B192E"/>
+    </linearGradient>
+    <linearGradient id="screenWarm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#27476E"/>
+      <stop offset="100%" stop-color="#17304F"/>
+    </linearGradient>
+    <linearGradient id="screenGlitch" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A1F24"/>
+      <stop offset="100%" stop-color="#231424"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Editorial dark maritime canvas backdrop -->
+  <rect x="0" y="0" width="540" height="310" rx="18" fill="url(#bgCard)"/>
+
+  <!-- Subtle ATLAS compass/latitude arcs -->
+  <g fill="none" stroke="#F6F2E9" opacity="0.09" stroke-width="1">
+    <circle cx="282" cy="152" r="120" stroke-dasharray="4 6"/>
+    <circle cx="282" cy="152" r="168"/>
+    <circle cx="282" cy="152" r="218" stroke-dasharray="2 8"/>
+    <line x1="36" y1="152" x2="504" y2="152" stroke-dasharray="3 7"/>
+    <line x1="282" y1="18" x2="282" y2="294" stroke-dasharray="3 7"/>
+  </g>
+
+  <!-- Floating synthetic audio waveform on the right -->
+  <g transform="translate(384, 72)">
+    <rect x="-10" y="-22" width="142" height="106" rx="12" fill="#183254" stroke="#E07A5F" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="4" y="-4" fill="#F2B8A2" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.08em">SUARA TIRUAN AI</text>
+    <!-- Waveform bars -->
+    <g fill="#E06346">
+      <rect x="4" y="34" width="5" height="16" rx="2.5"/>
+      <rect x="13" y="24" width="5" height="36" rx="2.5"/>
+      <rect x="22" y="12" width="5" height="60" rx="2.5"/>
+      <rect x="31" y="28" width="5" height="28" rx="2.5"/>
+      <rect x="40" y="18" width="5" height="48" rx="2.5" fill="#E6A94C"/>
+      <rect x="49" y="8" width="5" height="68" rx="2.5" fill="#E6A94C"/>
+      <rect x="58" y="22" width="5" height="40" rx="2.5"/>
+      <rect x="67" y="30" width="5" height="24" rx="2.5"/>
+      <rect x="76" y="14" width="5" height="56" rx="2.5" fill="#E6A94C"/>
+      <rect x="85" y="24" width="5" height="36" rx="2.5"/>
+      <rect x="94" y="32" width="5" height="20" rx="2.5"/>
+      <rect x="103" y="20" width="5" height="44" rx="2.5"/>
+      <rect x="112" y="35" width="5" height="14" rx="2.5"/>
+    </g>
+    <!-- Signal connection dashed line to phone -->
+    <line x1="-10" y1="36" x2="-30" y2="36" stroke="#E06346" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <circle cx="-30" cy="36" r="3.5" fill="#E06346"/>
+  </g>
+
+  <!-- Floating speech bubble / scam urgency cue on left -->
+  <g transform="translate(14, 62)">
+    <rect x="0" y="0" width="166" height="74" rx="12" fill="#F6F2E9"/>
+    <polygon points="166,32 178,38 166,44" fill="#F6F2E9"/>
+    <circle cx="17" cy="20" r="5" fill="#C4482E"/>
+    <text x="28" y="24" fill="#A2341E" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="10.2" font-weight="800" letter-spacing="0.06em">PANGGILAN MASUK</text>
+    <text x="13" y="44" fill="#0F213B" font-family="Charter, Georgia, serif" font-size="13" font-weight="700">"Mbah, tolong transfer</text>
+    <text x="13" y="61" fill="#0F213B" font-family="Charter, Georgia, serif" font-size="13" font-weight="700">sekarang, darurat..."</text>
+  </g>
+
+  <!-- Subtle floating fractured pixels escaping screen on right -->
+  <g>
+    <rect x="366" y="176" width="13" height="13" rx="2" fill="#C4482E" opacity="0.95"/>
+    <rect x="384" y="192" width="9" height="9" rx="1.5" fill="#E6A94C" opacity="0.85"/>
+    <rect x="372" y="207" width="11" height="11" rx="2" fill="#E06346" opacity="0.7"/>
+    <rect x="398" y="178" width="7" height="7" rx="1" fill="#F6F2E9" opacity="0.45"/>
+    <rect x="406" y="200" width="14" height="14" rx="2" fill="#C4482E" opacity="0.55"/>
+    <rect x="389" y="220" width="8" height="8" rx="1" fill="#E6A94C" opacity="0.65"/>
+    <rect x="424" y="187" width="8" height="8" rx="1.5" fill="#E06346" opacity="0.4"/>
+  </g>
+
+  <!-- Elderly hand & sleeve (warm stylized editorial vector, back fingers behind phone) -->
+  <g>
+    <!-- Soft knit batik/cardigan sleeve cuff entering from bottom-left -->
+    <path d="M 64,310 C 86,262 128,236 178,224 L 222,276 L 194,310 Z" fill="#1C6B61"/>
+    <path d="M 94,310 C 110,275 142,253 184,242" fill="none" stroke="#F6F2E9" stroke-width="2" opacity="0.35" stroke-dasharray="5 5"/>
+    <!-- Palm & wrist -->
+    <path d="M 152,248 C 166,214 192,190 218,184 L 234,264 C 228,284 206,300 180,310 L 136,310 Z" fill="#D9A882"/>
+    <!-- Gentle elderly wrist lines -->
+    <path d="M 164,254 C 174,250 186,252 194,258" fill="none" stroke="#B6805B" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 170,264 C 180,260 190,263 197,269" fill="none" stroke="#B6805B" stroke-width="1.3" stroke-linecap="round"/>
+    <!-- Right-side fingertips wrapping behind/around phone edge -->
+    <rect x="352" y="128" width="22" height="19" rx="9" fill="#CE9B74"/>
+    <rect x="352" y="152" width="24" height="19" rx="9" fill="#D9A882"/>
+    <rect x="352" y="176" width="22" height="19" rx="9" fill="#CE9B74"/>
+    <rect x="350" y="200" width="19" height="17" rx="8" fill="#C4916B"/>
+    <!-- Subtle knuckle crease on fingers -->
+    <line x1="364" y1="133" x2="364" y2="142" stroke="#AE7A56" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="366" y1="157" x2="366" y2="166" stroke="#AE7A56" stroke-width="1.2" stroke-linecap="round"/>
+    <line x1="364" y1="181" x2="364" y2="190" stroke="#AE7A56" stroke-width="1.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Smartphone body -->
+  <g>
+    <rect x="200" y="20" width="164" height="260" rx="22" fill="#081324" stroke="#E8DFCE" stroke-width="3"/>
+    <!-- Speaker pill -->
+    <rect x="262" y="26" width="40" height="4" rx="2" fill="#3B5373"/>
+    <!-- Screen base -->
+    <rect x="210" y="34" width="144" height="226" rx="14" fill="url(#screenWarm)"/>
+
+    <!-- Screen Content inside clip -->
+    <g clip-path="url(#screenClip)">
+      <!-- Left REAL half: warm human portrait of grandchild -->
+      <g clip-path="url(#realHalf)">
+        <rect x="210" y="34" width="144" height="226" fill="url(#screenWarm)"/>
+        <!-- Soft halo -->
+        <circle cx="282" cy="116" r="48" fill="#F6F2E9" opacity="0.1"/>
+        <!-- Shoulders -->
+        <path d="M 232,212 C 232,174 252,158 282,158 C 312,158 332,174 332,212 L 332,240 L 232,240 Z" fill="#E8DFCE"/>
+        <!-- Neck -->
+        <rect x="271" y="140" width="22" height="22" rx="8" fill="#E0B18B"/>
+        <!-- Face -->
+        <ellipse cx="282" cy="114" rx="29" ry="34" fill="#E7BC98"/>
+        <!-- Hair -->
+        <path d="M 252,110 C 250,82 268,72 286,74 C 306,76 314,90 312,112 C 306,96 294,89 278,90 C 266,91 258,99 252,110 Z" fill="#1C2C44"/>
+        <!-- Gentle smiling eye & mouth (left side visible) -->
+        <circle cx="271" cy="112" r="2.7" fill="#1C2C44"/>
+        <path d="M 264,104 C 268,101 273,101 276,103" fill="none" stroke="#1C2C44" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M 271,127 C 276,132 284,132 289,128" fill="none" stroke="#9B563E" stroke-width="2" stroke-linecap="round"/>
+      </g>
+
+      <!-- Right FAKE/DEEPFAKE half: fractured terracotta wireframe & pixel grid -->
+      <g clip-path="url(#fakeHalf)">
+        <rect x="210" y="34" width="144" height="226" fill="url(#screenGlitch)"/>
+        <!-- Glitch pixel matrix -->
+        <g opacity="0.9">
+          <rect x="282" y="76" width="14" height="14" fill="#C4482E"/>
+          <rect x="298" y="84" width="16" height="16" fill="#E06346"/>
+          <rect x="316" y="92" width="12" height="12" fill="#E6A94C"/>
+          <rect x="276" y="96" width="18" height="14" fill="#E8A287"/>
+          <rect x="296" y="104" width="15" height="15" fill="#C4482E"/>
+          <rect x="314" y="110" width="18" height="14" fill="#9E2F1E"/>
+          <rect x="280" y="116" width="14" height="16" fill="#E6A94C"/>
+          <rect x="296" y="122" width="20" height="14" fill="#E06346"/>
+          <rect x="320" y="128" width="12" height="12" fill="#C4482E"/>
+          <rect x="272" y="138" width="16" height="14" fill="#C4482E"/>
+          <rect x="292" y="142" width="18" height="16" fill="#9E2F1E"/>
+          <rect x="314" y="148" width="16" height="14" fill="#E6A94C"/>
+          <rect x="266" y="162" width="24" height="18" fill="#E06346"/>
+          <rect x="294" y="164" width="22" height="18" fill="#C4482E"/>
+          <rect x="320" y="168" width="20" height="16" fill="#7D1E14"/>
+          <rect x="260" y="186" width="28" height="18" fill="#C4482E"/>
+          <rect x="292" y="188" width="24" height="20" fill="#E6A94C" opacity="0.75"/>
+          <rect x="320" y="190" width="18" height="18" fill="#E06346"/>
+        </g>
+        <!-- Digital scanlines -->
+        <g stroke="#F6F2E9" stroke-opacity="0.16" stroke-width="1">
+          <line x1="250" y1="68" x2="354" y2="68"/>
+          <line x1="250" y1="88" x2="354" y2="88"/>
+          <line x1="250" y1="108" x2="354" y2="108"/>
+          <line x1="250" y1="128" x2="354" y2="128"/>
+          <line x1="250" y1="148" x2="354" y2="148"/>
+          <line x1="250" y1="168" x2="354" y2="168"/>
+          <line x1="250" y1="188" x2="354" y2="188"/>
+        </g>
+      </g>
+
+      <!-- Crisp glowing diagonal fracture seam -->
+      <line x1="316" y1="34" x2="252" y2="260" stroke="#F6F2E9" stroke-width="2.5"/>
+      <line x1="319" y1="34" x2="255" y2="260" stroke="#E06346" stroke-width="2" opacity="0.85"/>
+
+      <!-- Call UI header bar -->
+      <rect x="218" y="42" width="128" height="22" rx="11" fill="#081324" fill-opacity="0.72"/>
+      <circle cx="230" cy="53" r="3.5" fill="#E06346"/>
+      <text x="239" y="56.5" fill="#F6F2E9" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="9.5" font-weight="700">VIDEO CALL · "CUCU"</text>
+
+      <!-- Bottom call controls bar -->
+      <rect x="210" y="216" width="144" height="44" fill="#081324" fill-opacity="0.82"/>
+      <circle cx="246" cy="238" r="12" fill="#2A4465"/>
+      <path d="M 242,238 h 8 M 246,234 v 8" stroke="#F6F2E9" stroke-width="1.6" opacity="0.7"/>
+      <!-- Red hang-up icon (visual anchor for "Tutup dulu") -->
+      <circle cx="282" cy="238" r="14" fill="#C4482E"/>
+      <path d="M 274,240 C 278,235 286,235 290,240" fill="none" stroke="#F6F2E9" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="318" cy="238" r="12" fill="#2A4465"/>
+      <rect x="314" y="234" width="8" height="8" rx="1.5" fill="none" stroke="#F6F2E9" stroke-width="1.5" opacity="0.7"/>
+    </g>
+
+    <!-- Bottom home indicator -->
+    <rect x="258" y="268" width="48" height="4" rx="2" fill="#52698A"/>
+  </g>
+
+  <!-- Thumb wrapping over left bezel (foreground) -->
+  <g>
+    <path d="M 186,196 C 202,188 222,190 226,204 C 229,215 215,228 194,232 L 176,222 Z" fill="#E1B28C"/>
+    <!-- Thumbnail & crease -->
+    <ellipse cx="215" cy="204" rx="7" ry="5.5" transform="rotate(-12 215 204)" fill="#F0CEB3" opacity="0.8"/>
+    <path d="M 196,204 C 200,210 201,216 198,221" fill="none" stroke="#BA8560" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bottom-right micro caption badge -->
+  <g transform="translate(376, 252)">
+    <rect x="0" y="0" width="148" height="36" rx="8" fill="#183254" stroke="#F6F2E9" stroke-opacity="0.18"/>
+    <text x="10" y="15" fill="#F6F2E9" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="9.2" font-weight="700" opacity="0.88">ILUSTRASI VEKTOR ORISINAL</text>
+    <text x="10" y="28" fill="#E8A287" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="9" font-weight="600">Bukan gambar buatan AI</text>
+  </g>
+</svg>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== ZONE 2: LATAR BELAKANG (20%) ==================== -->
+  <section class="zone">
+    <div class="zone-head">
+      <span class="zone-pill latar">01 · Latar Belakang</span>
+      <span class="zone-bridge">Lansia sudah masuk ke dunia digital, sementara pemahaman risiko dan perlindungan belum menyusul.</span>
+    </div>
+
+    <div class="latar-grid">
+      <!-- L1 -->
+      <article class="card">
+        <div>
+          <h2 class="card-title">Mereka mengejar, makin cepat</h2>
+          <p class="card-copy" style="margin-top:7px">Ini bukan kebetulan setahun. Pada 2021, satu dari tujuh lansia mengakses internet. Pada 2025, sudah satu dari tiga. Setahun terakhir (2024–2025) naik 7,71 poin. Tren ini naik di 30 dari 32 provinsi.</p>
+        </div>
+        <div class="chart-wrap"><svg viewBox="0 0 490 210" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Avenir Next, Helvetica Neue, sans-serif">
+  <line x1="36" y1="182.0" x2="418" y2="182.0" stroke="#0F213B" stroke-width="1.2" /><text x="29" y="185.5" text-anchor="end" fill="#5A6678" font-size="10.5" font-weight="600">0%</text><line x1="36" y1="142.0" x2="418" y2="142.0" stroke="#D6CEBF" stroke-width="0.9" stroke-dasharray="3 3"/><text x="29" y="145.5" text-anchor="end" fill="#5A6678" font-size="10.5" font-weight="600">25%</text><line x1="36" y1="102.0" x2="418" y2="102.0" stroke="#D6CEBF" stroke-width="0.9" stroke-dasharray="3 3"/><text x="29" y="105.5" text-anchor="end" fill="#5A6678" font-size="10.5" font-weight="600">50%</text><line x1="36" y1="62.0" x2="418" y2="62.0" stroke="#D6CEBF" stroke-width="0.9" stroke-dasharray="3 3"/><text x="29" y="65.5" text-anchor="end" fill="#5A6678" font-size="10.5" font-weight="600">75%</text><line x1="36" y1="22.0" x2="418" y2="22.0" stroke="#D6CEBF" stroke-width="0.9" stroke-dasharray="3 3"/><text x="29" y="25.5" text-anchor="end" fill="#5A6678" font-size="10.5" font-weight="600">100%</text>
+  <!-- Shaded convergence gap -->
+  <polygon points="131.5,75.6 227.0,71.3 322.5,65.6 418.0,57.8 418.0,127.4 322.5,139.7 227.0,145.4 131.5,150.9" fill="#0F213B" opacity="0.065"/>
+  <text x="227.0" y="95.6" text-anchor="middle" fill="#475569" font-size="10" font-weight="600">Jarak menyempit:</text>
+  <text x="227.0" y="111.6" text-anchor="middle" fill="#0F213B" font-size="10.2" font-weight="700">47,1 → 43,5 poin</text>
+
+  <!-- Series lines -->
+  <polyline points="131.5,75.6 227.0,71.3 322.5,65.6 418.0,57.8" fill="none" stroke="#0F213B" stroke-width="2.6" stroke-linejoin="round"/>
+  <polyline points="36.0,159.4 131.5,150.9 227.0,145.4 322.5,139.7 418.0,127.4" fill="none" stroke="#C4482E" stroke-width="3.4" stroke-linejoin="round"/>
+
+  <!-- Highlight 2024->2025 jump pill -->
+  <rect x="328.2" y="92.4" width="76" height="19" rx="9.5" fill="#F8E5DF" stroke="#C4482E" stroke-width="1"/>
+  <text x="366.2" y="105.4" text-anchor="middle" fill="#A2341E" font-size="10.2" font-weight="800">+7,71 poin</text>
+  <line x1="372.2" y1="111.4" x2="374.2" y2="130.6" stroke="#C4482E" stroke-width="1" stroke-dasharray="2 2"/>
+
+  <circle cx="131.5" cy="75.6" r="3.5" fill="#0F213B" stroke="#FDFBF6" stroke-width="1.5"/><text x="131.5" y="66.6" text-anchor="middle" fill="#0F213B" font-size="11" font-weight="700">66,48%</text><circle cx="227.0" cy="71.3" r="3.5" fill="#0F213B" stroke="#FDFBF6" stroke-width="1.5"/><circle cx="322.5" cy="65.6" r="3.5" fill="#0F213B" stroke="#FDFBF6" stroke-width="1.5"/><circle cx="418.0" cy="57.8" r="4.5" fill="#0F213B" stroke="#FDFBF6" stroke-width="1.5"/><text x="427.0" y="60.8" text-anchor="start" fill="#0F213B" font-size="12.5" font-weight="800">77,63%</text><text x="427.0" y="73.8" text-anchor="start" fill="#374458" font-size="10" font-weight="600">Penduduk 5+</text>
+  <circle cx="36.0" cy="159.4" r="4.0" fill="#C4482E" stroke="#FDFBF6" stroke-width="1.8"/><text x="41.0" y="149.4" text-anchor="start" fill="#A2341E" font-size="11.5" font-weight="800">14,10%</text><circle cx="131.5" cy="150.9" r="4.0" fill="#C4482E" stroke="#FDFBF6" stroke-width="1.8"/><circle cx="227.0" cy="145.4" r="4.0" fill="#C4482E" stroke="#FDFBF6" stroke-width="1.8"/><circle cx="322.5" cy="139.7" r="4.0" fill="#C4482E" stroke="#FDFBF6" stroke-width="1.8"/><text x="318.5" y="155.7" text-anchor="middle" fill="#A2341E" font-size="10.5" font-weight="700">26,42%</text><circle cx="418.0" cy="127.4" r="5.5" fill="#C4482E" stroke="#FDFBF6" stroke-width="1.8"/><text x="427.0" y="131.4" text-anchor="start" fill="#A2341E" font-size="13" font-weight="900">34,13%</text><text x="427.0" y="144.4" text-anchor="start" fill="#A2341E" font-size="10" font-weight="700">Lansia 60+</text>
+  <text x="36.0" y="203" text-anchor="middle" fill="#374458" font-size="11.5" font-weight="700">2021</text><text x="131.5" y="203" text-anchor="middle" fill="#374458" font-size="11.5" font-weight="700">2022</text><text x="227.0" y="203" text-anchor="middle" fill="#374458" font-size="11.5" font-weight="700">2023</text><text x="322.5" y="203" text-anchor="middle" fill="#374458" font-size="11.5" font-weight="700">2024</text><text x="418.0" y="203" text-anchor="middle" fill="#374458" font-size="11.5" font-weight="700">2025</text>
+</svg></div>
+        <div class="card-foot">Uji Mann–Kendall (p = 0,027; 30/32 provinsi naik signifikan) · BPS 2021–2025.</div>
+      </article>
+
+      <!-- L2 -->
+      <article class="card">
+        <div>
+          <h2 class="card-title">Rekening ada, pemahaman belum</h2>
+          <p class="card-copy" style="margin-top:7px">Di usia 51–79 tahun, sembilan dari sepuluh orang (90,51%) sudah memakai layanan keuangan. Tapi yang benar-benar paham cara kerjanya baru enam (60,01%). Selisih 30,5 poin ini hampir dua kali lipat kelompok 26–35 tahun (17,6 poin).</p>
+        </div>
+        <div class="chart-wrap"><svg viewBox="0 0 490 210" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Avenir Next, Helvetica Neue, sans-serif">
+  <circle cx="61" cy="12" r="5" fill="#C4482E"/><text x="71" y="16" fill="#374458" font-size="11" font-weight="700">Literasi (paham)</text><circle cx="191" cy="12" r="5" fill="#0E6359"/><text x="201" y="16" fill="#374458" font-size="11" font-weight="700">Inklusi (memakai)</text><text x="484" y="16" text-anchor="end" fill="#5A6678" font-size="10.5" font-weight="700">Selisih (poin)</text><line x1="89.8" y1="28" x2="89.8" y2="186" stroke="#DED7C8" stroke-width="0.9" stroke-dasharray="3 3"/><text x="89.8" y="203" text-anchor="middle" fill="#5A6678" font-size="10.5" font-weight="600">50%</text><line x1="258.9" y1="28" x2="258.9" y2="186" stroke="#DED7C8" stroke-width="0.9" stroke-dasharray="3 3"/><text x="258.9" y="203" text-anchor="middle" fill="#5A6678" font-size="10.5" font-weight="600">75%</text><line x1="428.0" y1="28" x2="428.0" y2="186" stroke="#DED7C8" stroke-width="0.9" stroke-dasharray="3 3"/><text x="428.0" y="203" text-anchor="middle" fill="#5A6678" font-size="10.5" font-weight="600">100%</text><line x1="130.7" y1="49.2" x2="354.5" y2="49.2" stroke="#B5ADA0" stroke-width="3.0" stroke-opacity="0.75" stroke-linecap="round"/><text x="46" y="53.2" text-anchor="end" fill="#374458" font-size="11.5" font-weight="700">15–17</text><circle cx="130.7" cy="49.2" r="5.0" fill="#C4482E" stroke="#FDFBF6" stroke-width="1.6"/><circle cx="354.5" cy="49.2" r="5.0" fill="#0E6359" stroke="#FDFBF6" stroke-width="1.6"/><text x="476" y="53.2" text-anchor="end" fill="#5A6678" font-size="11.5" font-weight="700">33,1</text><line x1="247.5" y1="79.6" x2="398.8" y2="79.6" stroke="#B5ADA0" stroke-width="3.0" stroke-opacity="0.75" stroke-linecap="round"/><text x="46" y="83.6" text-anchor="end" fill="#374458" font-size="11.5" font-weight="700">18–25</text><circle cx="247.5" cy="79.6" r="5.0" fill="#C4482E" stroke="#FDFBF6" stroke-width="1.6"/><circle cx="398.8" cy="79.6" r="5.0" fill="#0E6359" stroke="#FDFBF6" stroke-width="1.6"/><text x="476" y="83.6" text-anchor="end" fill="#5A6678" font-size="11.5" font-weight="700">22,4</text><line x1="283.9" y1="110.0" x2="402.8" y2="110.0" stroke="#B5ADA0" stroke-width="3.0" stroke-opacity="0.75" stroke-linecap="round"/><text x="46" y="114.0" text-anchor="end" fill="#374458" font-size="11.5" font-weight="700">26–35</text><circle cx="283.9" cy="110.0" r="5.0" fill="#C4482E" stroke="#FDFBF6" stroke-width="1.6"/><circle cx="402.8" cy="110.0" r="5.0" fill="#0E6359" stroke="#FDFBF6" stroke-width="1.6"/><text x="275.9" y="113.5" text-anchor="end" fill="#5A6678" font-size="9.5" font-weight="600">78,7%</text><text x="476" y="114.0" text-anchor="end" fill="#0F213B" font-size="11.5" font-weight="800">17,6</text><line x1="250.9" y1="140.4" x2="392.6" y2="140.4" stroke="#B5ADA0" stroke-width="3.0" stroke-opacity="0.75" stroke-linecap="round"/><text x="46" y="144.4" text-anchor="end" fill="#374458" font-size="11.5" font-weight="700">36–50</text><circle cx="250.9" cy="140.4" r="5.0" fill="#C4482E" stroke="#FDFBF6" stroke-width="1.6"/><circle cx="392.6" cy="140.4" r="5.0" fill="#0E6359" stroke="#FDFBF6" stroke-width="1.6"/><text x="476" y="144.4" text-anchor="end" fill="#5A6678" font-size="11.5" font-weight="700">21,0</text><rect x="2" y="156.6" width="486" height="28.4" rx="8" fill="#F8E5DF" stroke="#C4482E" stroke-opacity="0.45" stroke-width="1"/><line x1="157.5" y1="170.8" x2="363.8" y2="170.8" stroke="#C4482E" stroke-width="5.5" stroke-opacity="0.7" stroke-linecap="round"/><text x="46" y="174.8" text-anchor="end" fill="#A2341E" font-size="12.5" font-weight="800">51–79</text><circle cx="157.5" cy="170.8" r="6.5" fill="#C4482E" stroke="#FDFBF6" stroke-width="1.6"/><circle cx="363.8" cy="170.8" r="6.5" fill="#0E6359" stroke="#FDFBF6" stroke-width="1.6"/><text x="148.5" y="174.8" text-anchor="end" fill="#A2341E" font-size="10.5" font-weight="800">60,01%</text><text x="372.8" y="174.8" text-anchor="start" fill="#0E6359" font-size="10.5" font-weight="800">90,51%</text><rect x="434" y="160.8" width="50" height="20" rx="10" fill="#C4482E"/><text x="459" y="174.8" text-anchor="middle" fill="#FDFBF6" font-size="11.5" font-weight="900">30,5</text>
+</svg></div>
+        <div class="card-foot">SNLIK 2026 (OJK–LPS–BPS, n = 75.000) · Catatan: rentang umur survei 51–79, bukan 60+.</div>
+      </article>
+
+      <!-- L3 -->
+      <article class="card">
+        <div>
+          <h2 class="card-title">Cukup lewat telepon biasa</h2>
+          <p class="card-copy" style="margin-top:7px">Penipu tidak menunggu lansia paham internet. Suara tiruan anak atau cucu bisa masuk lewat telepon biasa. Ada 52,23% lansia memakai HP, padahal yang mengakses internet baru 34,13%. Di 20% rumah tangga terkaya (65,99%), aksesnya 3,7 kali lipat 40% termiskin (18,03%).</p>
+        </div>
+        <div class="chart-wrap"><svg viewBox="0 0 490 206" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Avenir Next, Helvetica Neue, sans-serif">
+  <text x="94" y="29" text-anchor="end" fill="#0F213B" font-size="12" font-weight="700">Memakai HP</text><rect x="104" y="14" width="324" height="22" rx="5" fill="#EBE4D6"/><rect x="104" y="14" width="169.2" height="22" rx="5" fill="#0F213B"/><text x="281.2" y="29.5" fill="#0F213B" font-size="12.5" font-weight="800">52,23%</text><text x="94" y="63" text-anchor="end" fill="#0F213B" font-size="12" font-weight="700">Punya rekening</text><rect x="104" y="48" width="324" height="22" rx="5" fill="#EBE4D6"/><rect x="104" y="48" width="113.3" height="22" rx="5" fill="#0E6359"/><text x="225.3" y="63.5" fill="#0E6359" font-size="12.5" font-weight="800">34,98%</text><text x="94" y="97" text-anchor="end" fill="#0F213B" font-size="12" font-weight="700">Akses internet</text><rect x="104" y="82" width="324" height="22" rx="5" fill="#EBE4D6"/><rect x="104" y="82" width="110.6" height="22" rx="5" fill="#C4482E"/><text x="222.6" y="97.5" fill="#C4482E" font-size="12.5" font-weight="800">34,13%</text><line x1="214.6" y1="14" x2="214.6" y2="104" stroke="#C4482E" stroke-width="1.2" stroke-dasharray="3 3"/><rect x="376.0" y="48" width="112" height="38" rx="8" fill="#F8E5DF" stroke="#C4482E" stroke-opacity="0.5"/><text x="432.0" y="64" text-anchor="middle" fill="#A2341E" font-size="11.5" font-weight="900">+18,1 poin</text><text x="432.0" y="78" text-anchor="middle" fill="#7D2A19" font-size="9.2" font-weight="700">HP tanpa internet</text><rect x="0" y="122" width="490" height="82" rx="10" fill="#EFE9DC" stroke="#DCD3C1"/><text x="14" y="140" fill="#374458" font-size="10.5" font-weight="800" letter-spacing="0.04em">AKSES INTERNET LANSIA MENURUT PENGELUARAN RUMAH TANGGA</text><text x="88" y="165" text-anchor="end" fill="#0F213B" font-size="11.5" font-weight="700">20% terkaya</text><rect x="96" y="152" width="240" height="17" rx="4" fill="#DDD5C5"/><rect x="96" y="152" width="158.4" height="17" rx="4" fill="#0F213B"/><text x="261.4" y="165" fill="#0F213B" font-size="12" font-weight="800">65,99%</text><text x="88" y="190" text-anchor="end" fill="#5A6678" font-size="11.5" font-weight="700">40% termiskin</text><rect x="96" y="177" width="240" height="17" rx="4" fill="#DDD5C5"/><rect x="96" y="177" width="43.3" height="17" rx="4" fill="#7D8899"/><text x="146.3" y="190" fill="#4A5568" font-size="12" font-weight="800">18,03%</text><rect x="394" y="150" width="84" height="45" rx="9" fill="#C4482E"/><text x="436" y="174" text-anchor="middle" fill="#FDFBF6" font-size="21" font-weight="900">3,7×</text><text x="436" y="188" text-anchor="middle" fill="#FCE5DE" font-size="9.2" font-weight="700">lebih tinggi</text>
+</svg></div>
+        <div class="card-foot">BPS, Statistik Penduduk Lanjut Usia 2025, Tabel 3.4 dan 6.3.</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ==================== ZONE 3: PEMBAHASAN (28%) ==================== -->
+  <section class="zone">
+    <div class="zone-head">
+      <span class="zone-pill bahas">02 · Pembahasan</span>
+      <span class="zone-bridge">Anatomi jebakan AI, peta 38 provinsi yang paling rawan, dan suara lansia sendiri.</span>
+    </div>
+
+    <div class="bahas-grid">
+      <!-- P1 -->
+      <article class="card">
+        <div>
+          <h2 class="card-title">Wajah dan suara bisa dipalsukan</h2>
+          <p class="card-copy" style="margin-top:6px">Pencarian "video AI" melonjak sejak Desember 2023, lalu "suara AI" April 2024. IASC OJK menerima lebih dari 1.000 laporan penipuan per hari, tapi baru 1.379 terindikasi AI sampai Juni 2026. Hanya 3% korban melapor; angka ini batas bawah.</p>
+        </div>
+
+        <div class="p1-flow">
+          <div class="flow-step">
+            <span class="flow-num">Tahap 1</span>
+            <span class="flow-title">Ambil</span>
+            <span class="flow-desc">Wajah atau suara dari medsos</span>
+          </div>
+          <div class="flow-step">
+            <span class="flow-num">Tahap 2</span>
+            <span class="flow-title">Kirim</span>
+            <span class="flow-desc">Lewat WhatsApp atau iklan</span>
+          </div>
+          <div class="flow-step">
+            <span class="flow-num">Tahap 3</span>
+            <span class="flow-title">Tekan</span>
+            <span class="flow-desc">Bikin panik atau iming-iming</span>
+          </div>
+          <div class="flow-step last">
+            <span class="flow-num">Tahap 4</span>
+            <span class="flow-title">Transfer</span>
+            <span class="flow-desc">Uang hilang dalam hitungan menit</span>
+          </div>
+        </div>
+
+        <div class="modus-grid">
+          <div class="modus-card">
+            <span class="modus-tag">Modus A · Tokoh publik palsu</span>
+            <span class="modus-body">Investasi dengan deepfake tokoh publik. Modus AI terbanyak menurut OJK†.</span>
+          </div>
+          <div class="modus-card">
+            <span class="modus-tag">Modus B · Suara keluarga panik</span>
+            <span class="modus-body">Meniru suara anak atau cucu untuk meminta transfer darurat.</span>
+          </div>
+        </div>
+
+        <div class="p1-bottom">
+          <div class="p1-subbox">
+            <span class="subbox-title">Indeks Google Trends (2021–2026)</span>
+            <svg viewBox="0 0 315 138" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Avenir Next, Helvetica Neue, sans-serif">
+  <!-- Grid -->
+  <line x1="26" y1="116.0" x2="303" y2="116.0" stroke="#0F213B" stroke-width="1"/>
+  <line x1="26" y1="71.2" x2="303" y2="71.2" stroke="#DED7C8" stroke-dasharray="3 3" stroke-width="0.9"/>
+  <line x1="26" y1="26.5" x2="303" y2="26.5" stroke="#DED7C8" stroke-dasharray="3 3" stroke-width="0.9"/>
+  <text x="21" y="29.5" text-anchor="end" fill="#5A6678" font-size="9">100</text>
+  <text x="21" y="74.2" text-anchor="end" fill="#5A6678" font-size="9">50</text>
+  <text x="21" y="119.0" text-anchor="end" fill="#5A6678" font-size="9">0</text>
+
+  <!-- Area & Lines -->
+  <polygon points="26.0,116.0 26.0,115.1 30.0,115.1 33.9,115.1 37.9,115.1 41.8,115.1 45.8,115.1 49.7,115.1 53.7,115.1 57.7,115.1 61.6,114.2 65.6,115.1 69.5,115.1 73.5,115.1 77.4,115.1 81.4,115.1 85.4,115.1 89.3,115.1 93.3,115.1 97.2,115.1 101.2,115.1 105.1,115.1 109.1,115.1 113.1,115.1 117.0,115.1 121.0,114.2 124.9,113.3 128.9,112.4 132.8,110.6 136.8,105.3 140.8,105.3 144.7,105.3 148.7,104.4 152.6,105.3 156.6,104.4 160.5,104.4 164.5,105.3 168.5,103.5 172.4,101.7 176.4,102.6 180.3,101.7 184.3,100.8 188.2,98.1 192.2,92.7 196.2,56.9 200.1,79.3 204.1,82.0 208.0,82.0 212.0,81.1 215.9,77.5 219.9,50.6 223.9,74.8 227.8,72.1 231.8,64.1 235.7,44.4 239.7,64.1 243.6,67.7 247.6,26.5 251.6,52.4 255.5,34.5 259.5,35.4 263.4,35.4 267.4,45.3 271.3,39.0 275.3,44.4 279.3,35.4 283.2,39.9 287.2,47.1 291.1,42.6 295.1,32.7 299.0,28.3 303.0,30.1 303.0,116.0" fill="#C4482E" opacity="0.14"/>
+  <polyline points="26.0,115.1 30.0,115.1 33.9,115.1 37.9,115.1 41.8,115.1 45.8,115.1 49.7,115.1 53.7,115.1 57.7,115.1 61.6,114.2 65.6,115.1 69.5,115.1 73.5,115.1 77.4,115.1 81.4,115.1 85.4,115.1 89.3,115.1 93.3,115.1 97.2,115.1 101.2,115.1 105.1,115.1 109.1,115.1 113.1,115.1 117.0,115.1 121.0,114.2 124.9,113.3 128.9,112.4 132.8,110.6 136.8,105.3 140.8,105.3 144.7,105.3 148.7,104.4 152.6,105.3 156.6,104.4 160.5,104.4 164.5,105.3 168.5,103.5 172.4,101.7 176.4,102.6 180.3,101.7 184.3,100.8 188.2,98.1 192.2,92.7 196.2,56.9 200.1,79.3 204.1,82.0 208.0,82.0 212.0,81.1 215.9,77.5 219.9,50.6 223.9,74.8 227.8,72.1 231.8,64.1 235.7,44.4 239.7,64.1 243.6,67.7 247.6,26.5 251.6,52.4 255.5,34.5 259.5,35.4 263.4,35.4 267.4,45.3 271.3,39.0 275.3,44.4 279.3,35.4 283.2,39.9 287.2,47.1 291.1,42.6 295.1,32.7 299.0,28.3 303.0,30.1" fill="none" stroke="#C4482E" stroke-width="2.2" stroke-linejoin="round"/>
+  <polyline points="26.0,116.0 30.0,116.0 33.9,116.0 37.9,116.0 41.8,116.0 45.8,116.0 49.7,116.0 53.7,116.0 57.7,116.0 61.6,116.0 65.6,116.0 69.5,116.0 73.5,116.0 77.4,116.0 81.4,116.0 85.4,116.0 89.3,116.0 93.3,116.0 97.2,116.0 101.2,116.0 105.1,116.0 109.1,116.0 113.1,116.0 117.0,116.0 121.0,116.0 124.9,115.1 128.9,115.1 132.8,114.2 136.8,111.5 140.8,112.4 144.7,112.4 148.7,112.4 152.6,113.3 156.6,112.4 160.5,112.4 164.5,112.4 168.5,112.4 172.4,111.5 176.4,112.4 180.3,113.3 184.3,111.5 188.2,111.5 192.2,110.6 196.2,110.6 200.1,110.6 204.1,109.7 208.0,109.7 212.0,109.7 215.9,110.6 219.9,108.8 223.9,110.6 227.8,109.7 231.8,107.9 235.7,108.8 239.7,109.7 243.6,110.6 247.6,109.7 251.6,108.8 255.5,108.8 259.5,109.7 263.4,109.7 267.4,109.7 271.3,110.6 275.3,109.7 279.3,108.8 283.2,108.8 287.2,109.7 291.1,108.8 295.1,107.9 299.0,107.0 303.0,106.2" fill="none" stroke="#C98A2B" stroke-width="2.0" stroke-linejoin="round"/>
+
+  <!-- Changepoint markers -->
+  <line x1="164.5" y1="18" x2="164.5" y2="116.0" stroke="#A2341E" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <rect x="106.5" y="40" width="54" height="16" rx="4" fill="#F8E5DF" stroke="#C4482E" stroke-opacity="0.45"/>
+  <text x="133.5" y="51" text-anchor="middle" fill="#A2341E" font-size="8.6" font-weight="800">Des 2023</text>
+
+  <line x1="180.3" y1="32" x2="180.3" y2="116.0" stroke="#B07419" stroke-width="1.1" stroke-dasharray="2 2"/>
+  <rect x="183.3" y="25" width="50" height="15" rx="4" fill="#F6ECD9"/>
+  <text x="208.3" y="35.5" text-anchor="middle" fill="#9A6312" font-size="8.4" font-weight="800">Apr 2024</text>
+
+  <!-- Inline legend cleanly in open upper-left space -->
+  <line x1="30" y1="10" x2="43" y2="10" stroke="#C4482E" stroke-width="2.4"/>
+  <text x="47" y="13" fill="#A2341E" font-size="9.5" font-weight="800">"video AI"</text>
+  <line x1="106" y1="10" x2="119" y2="10" stroke="#C98A2B" stroke-width="2.2"/>
+  <text x="123" y="13" fill="#9A6312" font-size="9.5" font-weight="800">"suara AI"</text>
+
+  <text x="26.0" y="133" text-anchor="middle" fill="#5A6678" font-size="9.5" font-weight="600">2021</text><text x="73.5" y="133" text-anchor="middle" fill="#5A6678" font-size="9.5" font-weight="600">2022</text><text x="121.0" y="133" text-anchor="middle" fill="#5A6678" font-size="9.5" font-weight="600">2023</text><text x="168.5" y="133" text-anchor="middle" fill="#5A6678" font-size="9.5" font-weight="600">2024</text><text x="215.9" y="133" text-anchor="middle" fill="#5A6678" font-size="9.5" font-weight="600">2025</text><text x="263.4" y="133" text-anchor="middle" fill="#5A6678" font-size="9.5" font-weight="600">2026</text>
+</svg>
+          </div>
+          <div class="p1-subbox">
+            <span class="subbox-title">Gunung es (GASA 2026†)</span>
+            <div class="funnel">
+              <div class="funnel-row">
+                <div class="funnel-bar" style="width:100%;background:#0F213B">70% sasaran</div>
+              </div>
+              <div class="funnel-row">
+                <div class="funnel-bar" style="width:66%;background:#0E6359">10% rugi uang</div>
+              </div>
+              <div class="funnel-row">
+                <div class="funnel-bar" style="width:46%;background:#C4482E">3% melapor</div>
+              </div>
+            </div>
+            <div class="funnel-note">Survei 1.160 responden. Angka resmi IASC baru mencerminkan puncak kecilnya.</div>
+          </div>
+        </div>
+
+        <div class="card-foot">Uji titik perubahan Pettitt & MK Hamed–Rao (Google Trends 2021–2026) · IASC OJK† · GASA 2026†.</div>
+      </article>
+
+      <!-- P2 -->
+      <article class="card">
+        <div>
+          <h2 class="card-title">Provinsi mana yang paling rawan</h2>
+          <p class="card-copy" style="margin-top:6px">Risiko lansia tidak sama di tiap provinsi. Saat kami menggabungkan paparan (internet, HP, rekening) dan kerentanan (pendidikan, tinggal sendiri, kemiskinan), 8 provinsi bertahan di 10 besar pada 90% dari 5.000 simulasi. Polanya tidak mengelompok per pulau, jadi perlindungan perlu menyasar per provinsi.</p>
+        </div>
+
+        <div><svg viewBox="0 0 560 224" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Avenir Next, Helvetica Neue, sans-serif">
+  <rect x="0" y="0" width="560" height="224" rx="10" fill="#F2EDE1" stroke="#E0D8C8"/>
+  <path d="M318.7,94.0L318.6,93.8L318.4,93.9L318.7,94.0Z M306.8,64.6L307.2,64.3L307.0,64.1L306.8,64.6Z M297.5,83.7L297.8,86.5L295.9,88.7L297.0,89.7L298.9,89.8L298.8,90.8L301.1,93.2L300.8,95.7L303.4,94.9L305.9,95.8L307.4,95.2L311.1,97.9L315.4,98.3L315.3,99.5L319.5,99.6L323.2,101.9L321.9,104.6L326.6,106.5L327.4,106.0L328.7,106.6L329.3,108.4L331.3,107.4L328.6,105.9L329.4,104.8L325.8,102.7L323.7,98.4L320.5,97.1L318.9,94.5L318.0,95.3L317.6,93.3L319.4,93.5L320.6,95.0L321.9,94.9L323.9,92.4L330.2,90.3L335.0,84.7L338.4,83.6L340.8,85.8L342.4,82.9L341.8,81.6L337.9,80.8L334.3,82.0L336.8,82.8L328.0,83.1L326.8,84.9L325.1,85.2L322.4,84.8L321.4,83.3L318.0,85.9L315.3,89.7L312.1,88.9L310.4,89.5L308.4,85.2L307.3,84.5L306.1,84.9L303.2,81.5L302.6,76.9L304.1,73.1L306.1,70.8L308.4,69.9L310.6,69.9L312.9,71.1L318.0,70.3L317.9,69.2L316.0,68.3L316.6,67.0L324.1,65.0L325.9,65.8L327.9,64.5L325.5,64.7L324.9,63.9L320.5,64.3L319.0,63.0L319.5,61.8L317.1,62.6L313.0,61.3L311.9,61.6L311.9,64.6L309.9,65.5L309.4,67.4L307.2,67.0L306.4,66.4L306.6,65.1L305.8,65.1L305.2,67.0L303.0,67.8L303.1,69.9L301.2,70.4L301.4,72.9L299.9,73.1L301.1,74.1L301.0,75.7L300.5,76.3L299.1,75.1L298.0,75.2L298.8,76.3L300.4,76.5L299.8,80.1L301.1,83.9L299.4,81.8L297.5,83.7Z M321.8,80.9L322.6,80.1L324.4,80.6L324.7,79.6L322.8,79.4L321.8,80.9Z M321.0,77.2L321.5,76.4L320.6,76.7L321.0,77.2Z M324.6,79.5L326.4,78.6L324.0,78.9L324.6,79.5Z M326.2,77.9L326.7,77.5L326.1,77.8L326.2,77.9Z M326.5,79.1L327.4,78.7L326.7,77.9L326.5,79.1Z M330.1,78.8L330.1,78.0L328.3,77.3L329.2,77.7L330.1,78.8Z M327.4,77.7L328.6,78.0L327.8,77.3L327.4,77.7Z M331.6,106.5L331.5,106.2L331.2,106.4L331.6,106.5Z M332.2,80.4L332.6,79.9L331.8,80.1L332.2,80.4Z M338.5,112.1L339.1,111.3L337.7,111.6L338.5,112.1Z M338.1,94.6L338.9,93.9L338.7,93.1L337.9,93.7L338.1,94.6Z M335.9,91.4L338.8,88.3L339.4,90.5L338.4,91.4L340.0,91.8L340.2,89.8L342.5,90.5L343.7,88.1L341.4,87.6L340.1,89.2L339.4,86.8L336.2,87.1L334.8,89.8L335.9,91.4Z M340.4,93.2L341.7,92.6L341.5,92.1L340.4,93.2Z M340.8,88.1L341.0,87.2L340.9,87.0L340.4,87.4L340.8,88.1Z M342.9,92.4L344.3,92.4L343.5,90.2L342.8,90.8L342.9,92.4Z M345.1,94.2L344.9,94.5L345.1,94.5L345.1,94.2Z M347.6,96.3L347.0,96.0L347.5,96.3L347.6,96.3Z M346.3,95.7L346.0,95.7L346.1,96.0L346.3,95.7Z M346.3,95.2L347.2,95.2L346.3,94.2L346.3,95.2Z M345.8,94.6L345.4,94.7L345.6,94.9L345.8,94.6Z M349.1,93.8L348.7,93.6L349.2,94.3L349.1,93.8Z" fill="#E5D5BF" stroke="#F6F2E9" stroke-width="0.55"/><path d="M297.5,83.7L294.5,88.0L294.2,92.3L295.2,94.0L294.8,95.0L293.4,95.4L292.6,100.3L290.1,102.1L288.9,101.7L288.2,103.4L288.3,104.2L289.6,104.4L288.5,106.9L290.4,111.2L294.6,109.9L296.5,110.7L295.5,107.8L298.3,106.7L297.7,103.1L299.6,102.7L298.8,98.3L301.0,95.6L301.1,93.2L298.8,90.8L298.9,89.8L296.1,89.1L297.8,86.5L297.5,83.7Z" fill="#E5D5BF" stroke="#F6F2E9" stroke-width="0.55"/><path d="M278.7,129.6L278.6,129.9L278.9,129.8L278.7,129.6Z M275.7,128.0L275.4,127.9L275.5,128.1L275.7,128.0Z M292.4,144.8L292.1,144.7L292.1,144.9L292.4,144.8Z M294.2,130.7L294.4,131.3L294.7,130.9L294.2,130.7Z M307.7,142.4L307.5,142.1L307.5,142.6L307.7,142.4Z M307.4,137.9L307.4,137.5L307.1,138.1L307.4,137.9Z M314.1,149.1L311.7,149.0L314.8,149.3L314.1,149.1Z M309.9,147.6L311.6,146.9L309.7,146.3L309.9,147.6Z M311.7,144.9L311.9,144.2L311.7,144.0L311.7,144.9Z M308.3,133.8L308.1,141.1L309.1,136.7L308.3,133.8Z M295.5,107.8L296.2,112.8L297.7,115.6L298.3,115.4L298.3,119.0L296.6,123.4L297.1,125.2L295.1,129.2L295.8,131.6L299.1,133.1L301.7,131.5L304.1,131.9L306.2,131.1L307.9,132.1L305.7,127.4L306.1,124.6L307.8,122.4L306.6,120.1L306.5,116.7L306.5,114.7L307.6,113.2L307.4,108.3L305.5,107.2L304.8,105.2L309.2,102.4L312.0,101.7L315.0,102.5L314.0,103.8L314.0,104.0L314.1,104.3L315.1,103.3L319.4,105.7L322.1,104.4L323.2,101.9L319.5,99.6L315.3,99.5L314.6,98.0L311.1,97.9L309.0,95.7L308.3,96.5L307.4,95.2L306.3,95.8L302.5,95.0L299.2,97.0L299.6,102.7L297.7,103.1L297.3,104.6L298.3,106.7L295.5,107.8Z M323.2,150.6L323.8,150.1L323.6,149.6L322.8,149.9L323.2,150.6Z M314.9,150.1L316.0,149.8L315.1,149.4L314.9,150.1Z M322.9,148.9L322.6,149.1L323.0,149.2L322.9,148.9Z" fill="#EBB99A" stroke="#F6F2E9" stroke-width="0.55"/><path d="M474.2,102.4L473.7,102.6L474.4,102.6L474.2,102.4Z M475.5,119.0L476.1,119.3L476.1,119.2L475.5,119.0Z M485.2,106.0L484.9,106.1L485.0,106.2L485.2,106.0Z M484.4,105.4L484.4,105.0L484.2,105.3L484.4,105.4Z M496.6,124.2L496.4,124.5L496.7,124.5L496.6,124.2Z M474.7,118.3L478.4,120.5L486.7,120.8L488.8,122.1L496.1,124.6L496.4,124.2L496.9,124.2L497.2,125.1L501.9,125.8L507.0,128.1L509.5,123.7L508.0,122.3L509.8,121.8L508.8,120.9L509.9,120.1L510.3,118.0L509.3,118.6L509.0,117.9L507.6,118.0L507.6,117.0L509.8,117.7L510.7,114.7L512.5,114.9L514.8,113.7L513.7,113.5L514.3,112.8L513.8,112.0L511.4,111.3L511.1,108.8L512.0,108.5L510.8,107.5L511.2,105.4L509.2,106.4L506.3,106.0L500.4,107.0L499.2,108.8L498.6,108.5L499.6,107.7L498.0,107.2L498.7,109.6L497.9,109.7L497.4,108.2L496.2,108.3L496.4,107.6L495.3,107.0L495.3,107.9L494.1,108.2L494.2,106.1L491.5,105.9L489.9,103.6L487.7,102.6L486.7,105.2L485.4,106.0L484.9,106.2L484.8,106.1L484.4,106.3L481.9,109.2L477.3,109.5L474.4,108.1L473.7,107.0L474.2,104.6L473.4,105.5L472.4,105.3L471.8,103.1L471.5,106.9L472.8,109.3L475.1,110.1L476.2,111.7L478.3,111.7L476.2,112.9L477.1,115.4L474.7,118.3Z" fill="#DDD7C9" stroke="#F6F2E9" stroke-width="0.55"/><path d="M447.2,101.9L446.6,102.2L447.2,102.1L447.2,101.9Z M447.1,106.8L446.8,106.9L447.2,107.0L447.1,106.8Z M449.4,110.8L449.0,109.7L448.6,109.7L449.4,110.8Z M456.8,116.8L458.2,118.3L459.3,118.2L459.3,118.0L456.8,116.8Z M457.6,101.6L457.3,101.5L457.4,101.9L457.6,101.6Z M458.8,101.8L458.8,101.5L458.6,101.6L458.8,101.8Z M458.1,101.1L457.6,101.0L457.8,101.2L457.7,101.4L457.9,101.5L457.9,101.8L457.6,101.9L457.5,102.4L457.7,102.3L457.9,102.3L457.9,101.9L458.1,101.9L458.1,101.1Z M457.7,101.2L457.4,101.2L457.6,101.7L457.9,101.5L457.7,101.4L457.7,101.2Z M459.4,101.1L458.9,101.3L459.0,101.6L459.3,101.6L459.4,101.1Z M458.4,100.7L458.2,101.7L458.7,101.9L458.6,101.6L458.8,101.4L458.4,100.7Z M458.1,101.0L457.8,100.6L457.5,101.0L457.8,100.9L458.1,101.0Z M458.9,99.8L458.9,100.3L460.0,100.5L459.8,100.1L458.9,99.8Z M457.0,100.0L456.5,99.9L457.1,100.5L457.0,100.0Z M460.1,110.0L459.8,110.0L460.0,110.2L460.1,110.0Z M462.0,106.5L461.7,106.4L461.8,106.6L462.0,106.5Z M461.3,101.1L461.0,101.0L460.9,101.7L461.6,101.7L461.6,102.1L462.0,102.1L462.1,102.0L461.9,101.4L461.6,101.1L461.3,101.1Z M462.1,101.0L461.7,101.0L462.2,101.7L462.1,101.0Z M461.4,100.6L460.9,100.8L461.1,101.0L461.4,101.1L461.6,101.1L461.4,100.6Z M460.6,100.5L460.2,100.6L460.6,100.8L460.6,100.5Z M448.2,97.4L448.7,98.3L452.4,98.4L454.9,97.4L460.0,97.8L462.6,96.4L463.8,96.3L464.1,96.5L463.8,97.8L464.4,97.9L464.3,98.5L463.8,98.7L464.3,99.1L464.3,99.4L464.1,99.4L463.8,99.4L464.3,99.9L464.1,100.3L463.3,100.3L462.9,100.1L462.8,100.2L462.4,100.0L462.2,100.2L461.9,100.4L462.2,101.0L462.2,102.0L461.8,102.2L460.5,102.1L460.3,100.8L459.0,102.0L458.4,101.9L458.2,101.9L457.9,102.0L457.9,102.3L457.6,102.5L457.5,102.4L457.3,102.1L457.2,100.6L455.3,99.6L449.7,103.6L448.1,102.5L444.0,102.1L440.7,103.3L442.0,103.4L441.3,103.8L442.3,105.2L444.6,104.9L446.7,105.9L448.8,107.6L448.2,107.9L449.0,108.8L450.7,108.2L450.8,110.1L452.2,111.2L451.6,112.1L450.0,112.0L449.8,112.5L451.9,116.6L455.8,116.5L458.2,114.3L457.6,112.6L459.8,111.0L458.6,109.4L460.2,109.8L460.4,106.8L462.6,104.9L463.0,106.1L460.6,108.1L461.0,109.7L460.1,110.4L460.9,112.4L462.3,113.0L462.5,111.3L463.8,114.2L466.0,113.2L466.6,114.1L465.8,114.8L467.9,116.3L467.6,115.2L468.5,115.4L468.5,114.7L470.3,116.2L472.3,114.9L475.6,115.2L472.1,115.6L472.6,116.5L471.7,117.0L474.1,118.4L475.3,118.1L477.1,115.4L476.2,112.9L478.2,111.5L476.2,111.7L475.1,110.1L472.8,109.3L471.5,106.9L471.8,100.6L470.6,100.0L469.9,100.7L470.5,103.5L469.7,104.2L466.5,99.0L465.2,92.1L467.6,88.7L464.6,84.9L466.0,83.9L464.1,82.4L458.5,82.6L457.9,87.1L455.8,87.1L453.1,88.8L451.9,88.2L449.8,93.9L448.6,94.5L449.3,96.1L448.2,97.4Z M462.9,100.1L461.6,99.7L461.3,99.9L461.8,100.3L462.4,99.9L462.9,100.2L462.9,100.1Z M462.5,97.7L462.2,97.8L462.1,97.7L461.8,97.8L461.8,98.2L462.0,98.3L462.2,98.0L462.5,97.9L462.5,97.7Z M462.9,97.8L462.5,97.5L462.5,97.7L462.5,97.9L462.2,98.0L462.1,98.3L462.6,98.3L462.7,97.8L462.9,97.8Z M461.5,97.9L461.4,97.6L461.1,97.8L461.5,97.9Z M463.1,97.8L462.8,97.5L462.9,97.7L462.7,98.3L463.2,98.1L463.1,97.8Z M461.5,97.5L461.2,97.2L460.7,97.7L461.5,97.5Z M462.6,97.4L461.9,97.2L461.8,97.4L462.6,97.4Z M462.9,96.5L462.5,96.8L462.9,96.9L462.9,96.5Z M463.3,113.2L463.2,114.1L463.5,114.4L463.3,113.2Z M462.9,99.3L462.9,100.0L464.1,100.3L463.8,99.5L462.9,99.3Z M464.3,99.2L463.2,98.8L462.6,99.1L463.8,99.4L464.3,99.4L464.3,99.2Z M463.4,98.5L463.0,98.3L463.0,98.4L463.4,98.5Z M464.4,97.9L463.9,97.8L463.8,98.0L463.7,98.4L463.5,98.6L462.4,98.8L463.8,98.7L464.4,97.9Z M463.3,97.8L463.1,97.9L463.2,98.1L463.5,98.2L463.3,97.8Z M463.7,97.9L463.3,97.4L463.5,98.0L463.7,97.9Z M463.7,97.3L463.5,97.1L463.3,97.2L463.7,97.3Z M463.6,97.1L463.1,96.9L462.9,97.1L463.6,97.1Z M463.3,96.8L463.0,96.6L463.0,96.8L463.3,96.8Z M464.1,96.4L463.8,96.5L464.0,96.6L464.1,96.4Z M463.9,96.4L463.6,96.3L463.6,96.5L463.9,96.4Z M464.9,114.2L464.4,113.9L464.5,114.2L464.9,114.2Z M465.6,114.9L465.4,115.6L466.6,115.9L466.3,115.5L465.6,114.9Z M466.5,94.6L466.7,93.3L467.2,92.8L466.1,93.7L466.5,94.6Z M467.4,116.0L467.1,116.1L467.5,116.2L467.4,116.0Z M469.0,100.9L468.7,101.0L469.0,101.3L469.0,100.9Z M468.7,96.9L468.6,95.4L468.5,97.1L468.7,96.9Z M469.4,115.8L468.9,116.1L469.3,116.0L469.4,115.8Z M472.4,115.1L472.4,115.4L472.7,115.1L472.4,115.1Z M470.3,99.4L471.3,99.4L471.1,98.6L470.3,99.4Z" fill="#EBB99A" stroke="#F6F2E9" stroke-width="0.55"/><path d="M318.0,70.3L319.8,70.2L320.2,69.5L323.5,70.8L330.3,69.8L338.0,69.9L341.2,72.0L342.7,71.8L343.6,70.6L343.4,69.2L340.4,68.0L340.4,66.9L338.6,65.7L336.5,65.3L335.3,66.8L330.9,64.6L327.9,64.5L325.9,65.8L324.1,65.0L316.6,67.0L316.0,68.3L317.9,69.2L318.0,70.3Z M334.6,65.8L334.8,66.2L335.0,66.1L334.6,65.8Z" fill="#EBB99A" stroke="#F6F2E9" stroke-width="0.55"/><path d="M87.6,56.8L87.4,56.6L87.4,56.9L87.6,56.8Z M78.9,52.9L78.8,52.6L78.6,52.5L78.9,52.9Z M80.0,52.2L79.7,53.1L80.4,53.5L80.3,53.1L80.3,52.9L80.1,52.7L80.0,52.2Z M106.9,69.1L106.3,68.5L106.7,69.3L106.9,69.1Z M72.7,66.7L74.6,68.1L73.6,68.7L74.5,70.9L76.6,70.9L76.7,71.9L79.2,73.2L81.0,72.8L80.3,74.2L81.3,74.6L79.9,75.6L81.1,78.6L82.8,78.3L83.6,80.2L88.7,83.3L91.3,83.9L91.5,85.0L94.5,84.0L97.6,84.4L98.7,85.6L101.7,86.5L106.0,82.8L111.0,83.0L110.8,80.4L115.0,78.6L111.2,77.0L111.4,76.1L111.8,75.9L112.7,75.7L112.8,75.3L113.1,75.1L115.3,75.2L114.2,72.0L109.7,69.5L107.3,71.2L105.0,67.8L101.0,67.6L99.3,67.0L97.1,65.0L96.1,61.1L91.7,58.2L89.3,58.4L87.4,57.7L86.4,54.3L83.4,51.8L80.2,51.9L80.4,53.5L80.1,53.9L77.8,53.2L75.9,51.5L75.0,49.2L75.6,52.5L74.5,56.7L75.8,57.2L76.3,59.6L74.8,60.7L71.9,61.1L73.2,63.2L72.7,66.7Z M101.0,67.3L104.3,67.0L106.2,68.1L106.6,67.1L102.9,64.7L99.2,66.0L101.0,67.3Z M103.0,64.5L106.8,66.6L107.7,66.5L104.7,63.6L102.9,63.3L101.6,64.7L103.0,64.5Z M100.1,65.2L101.4,64.9L100.6,63.6L99.7,64.1L100.1,65.2Z M96.8,60.8L97.6,64.9L99.0,65.8L100.0,65.4L99.5,64.2L100.0,62.5L97.6,60.7L96.8,60.8Z M95.8,60.2L97.7,60.5L100.3,62.2L99.7,59.6L94.4,58.9L95.8,60.2Z M87.7,56.6L88.9,57.8L91.1,57.3L91.9,55.3L91.0,53.8L87.5,54.5L87.7,56.6Z M112.5,77.1L112.0,76.9L111.8,77.1L112.5,77.1Z M111.9,76.2L111.7,76.0L111.5,76.2L111.8,76.3L111.9,76.2Z M112.7,76.1L112.0,76.0L111.8,76.3L112.7,76.1Z M113.5,75.5L113.9,75.5L113.4,75.2L113.5,75.5Z M113.4,75.3L112.9,75.3L113.5,75.6L113.4,75.3Z M108.4,69.8L109.5,69.0L108.4,67.9L107.6,69.3L108.4,69.8Z M107.1,67.0L106.9,67.5L107.1,67.8L107.3,67.6L107.1,67.0Z M106.9,66.7L106.9,67.0L107.2,66.9L106.9,66.7Z" fill="#DF8663" stroke="#F6F2E9" stroke-width="0.55"/><path d="M516.3,160.0L516.2,160.0L514.1,160.5L513.7,160.4L513.7,160.7L515.8,160.3L516.3,160.0Z M520.2,157.9L518.5,158.2L517.2,160.0L521.1,160.4L521.2,159.5L520.5,159.1L520.2,157.9Z M506.5,160.7L515.8,160.1L518.6,157.9L520.4,157.2L521.2,157.2L521.0,156.7L521.1,155.4L522.2,154.9L522.3,153.7L523.2,152.0L521.6,151.8L519.2,150.0L513.2,151.0L509.1,154.9L506.8,159.5L506.5,160.7Z M518.3,143.7L518.5,144.9L519.9,144.6L519.2,143.8L518.3,143.7Z M518.9,142.5L518.5,143.5L519.6,143.9L520.5,144.5L521.6,144.3L520.5,144.2L520.2,144.0L520.1,143.2L518.9,142.5Z M521.9,159.8L521.5,159.5L521.6,159.7L521.9,159.8Z M522.2,158.8L521.9,158.9L521.8,159.1L521.4,159.3L521.5,159.5L522.2,158.8Z M520.9,158.9L520.5,159.0L521.0,159.1L520.9,158.9Z M507.0,128.1L507.6,129.7L509.1,129.5L512.1,131.4L511.2,132.0L511.4,133.3L513.9,134.5L515.6,139.6L520.2,143.2L520.3,144.0L521.7,144.2L521.6,144.7L517.2,145.6L518.8,147.0L518.6,148.6L520.7,149.5L521.9,151.6L523.5,152.1L522.4,155.0L521.2,155.8L521.4,157.1L521.2,157.3L520.6,157.4L520.3,157.7L521.2,159.1L524.6,157.4L526.2,158.5L533.2,157.5L544.1,167.4L545.6,167.9L545.6,145.2L544.4,144.9L543.6,143.1L545.4,139.4L545.4,129.4L542.2,128.3L538.3,128.1L536.5,126.4L534.5,126.4L535.2,127.5L534.3,127.7L533.6,126.9L533.2,128.2L531.7,127.6L532.9,128.0L533.7,126.5L523.1,125.8L524.2,123.3L522.8,124.4L521.6,124.3L522.0,123.5L520.6,122.9L517.5,122.9L517.3,123.8L515.3,124.0L514.5,122.6L512.9,123.0L511.5,121.5L508.0,122.3L509.5,123.7L507.0,128.1Z" fill="#E5D5BF" stroke="#F6F2E9" stroke-width="0.55"/><path d="M187.0,155.3L192.3,157.6L196.6,158.5L195.7,156.7L196.0,154.6L192.6,154.1L192.1,151.8L190.1,153.4L190.0,152.8L188.3,153.1L187.0,155.3Z" fill="#8F1D14" stroke="#FDFBF6" stroke-width="0.9"/><path d="M62.9,92.8L58.7,84.3L56.1,84.8L55.1,87.3L57.7,91.5L61.2,93.5L62.5,93.3L62.2,91.8L62.9,92.8Z M63.1,93.7L62.7,93.7L62.7,93.8L63.1,93.7Z M71.4,104.0L73.8,103.1L71.0,100.6L71.4,104.0Z M69.7,99.4L67.7,96.2L66.2,95.9L66.7,98.3L69.7,99.4Z M73.5,105.5L75.7,108.5L76.7,109.1L75.7,107.3L76.7,107.1L76.6,105.7L73.5,103.5L73.5,105.5Z M75.8,87.2L75.6,87.5L75.9,87.5L75.8,87.2Z M79.1,110.5L78.7,110.3L79.0,110.6L79.1,110.5Z M77.2,107.6L76.9,107.3L77.1,107.6L77.2,107.6Z M74.6,68.1L69.4,66.0L69.3,68.0L70.9,69.5L70.2,70.3L68.0,70.5L67.2,69.6L65.6,69.6L61.7,72.8L63.9,72.8L68.2,75.3L69.2,78.1L75.1,83.8L76.1,85.9L75.9,88.0L77.8,88.7L78.7,91.4L81.3,94.9L80.8,97.2L83.1,100.3L86.2,98.4L84.4,94.4L84.4,92.2L88.4,92.1L90.7,90.3L90.9,88.0L93.1,86.4L92.4,85.0L90.9,84.6L91.3,83.9L88.7,83.3L83.6,80.2L82.8,78.3L81.1,78.6L79.9,75.6L81.3,74.6L80.3,74.2L81.0,72.8L79.2,73.2L76.7,71.9L76.6,70.9L74.5,70.9L73.6,68.7L74.6,68.1Z" fill="#C4482E" stroke="#FDFBF6" stroke-width="0.9"/><path d="M149.0,137.0L148.6,137.9L149.9,139.8L151.0,139.9L151.9,137.0L149.0,137.0Z" fill="#EBB99A" stroke="#F6F2E9" stroke-width="0.55"/><path d="M396.1,158.5L397.8,159.2L397.6,158.6L396.1,158.5Z M390.9,158.9L392.2,158.5L392.1,158.2L391.2,158.1L390.9,158.9Z M395.6,158.8L396.5,158.0L392.4,157.5L393.0,158.5L395.6,158.8Z M403.4,158.3L403.2,158.1L403.1,158.3L403.4,158.3Z M385.2,157.5L386.0,156.8L385.4,156.6L385.2,157.5Z M369.2,156.6L368.8,156.2L368.9,157.0L369.2,156.6Z M369.7,156.5L372.8,155.3L377.3,156.2L378.3,154.6L381.7,153.7L379.1,151.9L374.1,153.7L371.3,153.0L369.7,155.1L369.7,156.5Z M390.4,152.0L390.4,152.6L390.6,152.4L390.4,152.0Z M387.6,152.9L388.9,152.3L389.0,151.5L387.7,151.4L387.6,152.9Z M402.3,148.4L403.1,147.4L402.1,146.9L401.1,147.7L402.3,148.4Z M386.1,114.7L385.8,113.9L385.1,114.3L386.1,114.7Z M396.5,113.5L398.5,112.7L398.1,111.9L399.2,112.0L399.0,110.7L394.2,112.5L395.0,113.5L397.7,112.0L396.5,113.5Z M399.9,112.0L401.3,111.8L401.6,111.3L400.2,110.8L399.9,112.0Z M401.6,110.7L403.5,111.9L403.5,110.8L401.6,110.7Z M379.9,114.4L386.1,112.3L386.5,109.4L384.3,109.3L383.9,108.3L384.8,108.0L381.1,106.2L372.1,107.4L372.0,109.2L374.0,111.8L379.9,114.4Z M391.1,109.3L389.9,108.2L389.1,108.6L391.1,109.3Z M392.6,108.2L392.3,107.1L390.9,107.9L392.6,108.2Z M393.0,107.1L392.6,107.1L392.8,107.3L393.0,107.1Z M394.1,106.0L395.0,104.8L393.2,105.9L394.1,106.0Z M406.6,159.1L406.2,158.3L404.6,158.5L406.6,159.1Z M427.4,159.9L428.4,158.9L431.7,157.6L429.0,157.7L427.4,159.9Z M416.2,158.6L417.2,157.8L417.3,157.5L416.4,157.9L416.2,158.6Z M413.4,155.3L415.3,157.0L416.6,155.5L414.4,154.3L413.4,155.3Z M412.6,155.7L413.2,155.5L412.7,155.1L412.6,155.7Z M418.9,154.1L419.3,154.0L418.9,153.9L418.9,154.1Z M418.0,153.5L418.5,153.8L418.3,153.5L418.0,153.5Z M414.6,152.1L414.6,151.9L414.3,151.6L414.6,152.1Z M429.3,151.5L427.8,151.9L429.4,152.0L429.3,151.5Z M408.3,146.2L408.1,145.9L408.1,146.1L408.3,146.2Z M412.5,143.8L412.3,143.5L412.2,143.6L412.5,143.8Z M417.2,121.6L417.5,121.1L416.8,121.4L417.2,121.6Z M428.8,114.8L429.2,114.6L428.9,114.5L428.8,114.8Z M403.9,112.6L404.4,112.2L403.8,112.2L403.9,112.6Z M393.8,110.6L394.6,111.0L396.1,106.9L397.2,106.3L397.2,107.9L398.1,107.7L400.5,110.3L402.8,110.0L405.3,107.7L406.2,107.9L405.9,109.2L412.8,110.4L412.7,108.6L417.4,109.0L418.4,110.5L427.7,114.4L428.4,111.8L427.5,109.7L425.6,109.4L425.1,107.1L422.6,105.5L418.5,105.6L412.7,103.3L411.0,103.5L408.1,105.3L407.2,103.5L404.7,104.2L397.2,104.2L396.0,105.2L396.4,106.2L393.2,107.3L394.4,109.2L393.8,110.6Z M427.1,108.9L427.4,108.7L427.2,108.6L427.1,108.9Z M429.4,153.8L430.8,153.4L431.1,152.8L429.4,153.8Z M430.5,153.9L430.9,153.8L430.8,153.7L430.5,153.9Z M431.4,151.6L431.3,151.8L431.5,151.8L431.4,151.6Z M430.4,151.6L431.6,150.4L429.4,151.3L430.4,151.6Z M433.2,156.7L437.0,152.6L437.1,148.8L438.4,148.4L437.4,147.5L436.0,147.7L434.9,149.8L432.5,151.1L431.5,153.1L432.4,153.6L431.0,153.5L430.9,156.4L432.5,156.5L433.0,155.7L433.2,156.7Z M432.8,150.1L432.7,149.4L432.1,149.9L432.8,150.1Z M435.4,148.0L435.0,148.3L435.4,148.4L435.4,148.0Z M435.0,147.3L434.7,147.6L434.9,147.7L435.0,147.3Z M435.4,145.5L435.2,145.0L435.0,145.4L435.4,145.5Z M434.3,117.3L433.3,116.6L433.0,116.5L434.3,117.3Z M432.3,116.1L432.6,115.8L432.1,115.6L432.3,116.1Z M434.6,116.5L434.6,115.3L434.0,115.5L434.6,116.5Z M440.7,148.8L439.9,147.4L438.0,147.8L440.7,148.8Z M440.3,147.1L440.9,146.6L441.4,146.2L440.3,147.1Z M435.8,143.7L436.2,143.6L436.9,143.0L435.8,143.7Z M443.6,133.7L443.3,133.3L443.3,133.6L443.6,133.7Z M441.0,129.4L441.5,129.4L441.5,129.0L441.0,129.4Z M438.2,123.4L438.5,123.2L438.3,122.9L438.2,123.4Z M437.3,121.2L437.6,120.9L437.0,120.2L437.3,121.2Z M449.9,135.6L450.7,134.6L449.3,132.6L449.5,132.0L448.6,132.7L449.0,135.1L449.9,135.6Z M450.4,133.4L450.3,133.8L450.5,133.8L450.4,133.4Z M451.2,136.0L454.1,132.0L454.6,128.7L452.2,132.8L451.2,136.0Z M444.8,132.1L444.6,132.0L444.8,132.6L445.0,132.3L444.8,132.1Z M450.5,132.6L450.7,131.6L450.6,131.3L449.9,132.2L450.5,132.6Z M445.0,131.8L445.0,131.2L444.8,131.3L445.0,131.8Z M449.9,131.5L449.5,131.3L449.4,131.5L449.9,131.5Z M466.7,145.6L470.6,142.0L469.8,140.5L469.5,140.6L468.4,140.1L465.6,137.8L465.8,140.4L466.9,141.1L465.8,140.7L465.0,144.0L466.7,145.6Z M467.8,139.0L468.3,138.4L467.1,137.4L467.1,136.3L466.1,136.2L465.8,137.1L467.8,139.0Z M467.3,133.8L466.6,134.2L467.2,134.4L467.3,133.8Z M468.2,132.1L468.0,131.7L467.3,132.3L468.2,132.1Z M467.7,131.3L467.4,130.9L467.4,131.3L467.7,131.3Z M468.4,139.2L468.6,138.7L468.1,138.9L468.4,139.2Z M469.9,139.2L468.6,139.8L470.0,140.7L470.6,139.6L470.3,139.2L469.9,139.2Z M469.3,139.0L468.8,138.8L468.9,139.3L469.3,139.0Z M469.3,138.8L469.3,138.4L469.0,138.5L469.3,138.8Z M468.4,136.4L470.6,135.2L471.2,135.4L471.5,134.9L472.1,134.6L472.4,134.4L470.7,132.6L470.6,132.4L470.5,131.7L470.3,131.6L470.0,131.7L469.7,131.5L468.4,133.3L467.2,132.8L466.9,133.3L469.0,134.0L467.8,135.3L468.4,136.4Z M470.4,146.9L469.9,147.2L470.6,147.1L470.4,146.9Z M470.4,143.8L470.2,143.4L470.0,143.8L470.4,143.8Z M470.5,143.1L470.3,143.1L470.4,143.3L470.5,143.1Z M470.7,143.7L470.3,144.0L470.6,144.0L470.7,143.7Z M471.3,141.4L471.7,140.7L471.1,141.2L471.3,141.4Z M470.4,141.5L471.4,140.0L470.5,139.8L470.4,141.5Z M467.7,136.6L468.4,138.3L469.5,138.4L471.5,139.9L472.9,139.2L473.5,137.1L470.6,135.3L469.5,136.2L467.7,136.6Z M471.5,135.5L471.5,135.0L471.2,135.4L471.5,135.5Z M470.3,131.6L472.5,131.1L470.2,130.2L470.3,131.6Z M471.4,129.7L471.1,129.6L470.9,129.9L471.4,129.7Z M471.2,129.3L470.3,129.7L470.3,129.9L470.9,130.0L471.2,129.3Z M472.2,144.7L471.5,145.1L471.5,145.2L472.2,144.7Z M471.6,143.8L473.2,142.5L472.6,142.0L471.6,143.8Z M473.3,141.5L471.8,141.0L472.3,141.8L473.3,141.5Z M472.8,134.4L471.7,135.3L472.9,135.9L472.7,135.0L473.4,135.0L472.8,134.4Z M472.2,133.3L472.9,134.2L473.0,133.5L472.8,133.5L472.2,133.3Z M472.7,133.5L472.6,133.1L472.5,133.4L472.7,133.5Z M470.8,131.6L471.6,133.3L473.3,132.7L470.8,131.6Z M473.2,140.3L472.9,140.0L473.0,140.5L473.2,140.3Z M473.7,142.5L473.3,142.5L473.5,142.6L473.7,142.5Z M474.0,141.0L473.4,141.3L473.4,141.6L473.8,141.8L474.0,141.0Z M474.5,139.0L473.6,140.1L474.2,140.9L474.8,139.7L474.5,139.0Z M474.0,139.4L473.5,139.5L473.7,139.7L474.0,139.4Z M473.7,133.6L473.5,133.4L473.5,133.6L473.7,133.6Z" fill="#E5D5BF" stroke="#F6F2E9" stroke-width="0.55"/><path d="M95.4,129.4L97.3,130.8L98.8,130.9L98.8,129.9L96.0,128.9L95.4,129.4Z M83.1,100.3L86.6,102.9L90.0,108.1L97.2,112.5L97.6,115.4L104.9,120.8L112.5,125.2L115.1,123.7L113.8,123.1L113.1,121.2L111.6,121.6L110.7,120.9L111.1,119.1L106.8,118.4L105.0,116.7L105.9,116.0L101.7,113.8L103.3,112.8L103.8,111.0L104.9,111.9L105.9,110.9L105.8,109.3L100.1,108.3L99.5,106.2L97.5,106.0L95.1,103.2L92.8,102.9L90.7,100.8L89.1,101.2L89.3,100.0L86.3,98.4L83.1,100.3Z" fill="#EBB99A" stroke="#F6F2E9" stroke-width="0.55"/><path d="M127.0,134.3L127.4,134.1L126.7,133.7L127.0,134.3Z M112.9,125.1L116.5,127.2L116.5,128.3L124.3,135.5L126.0,135.4L124.0,131.2L125.7,131.2L130.8,134.2L131.5,133.8L131.0,132.1L132.5,130.5L137.4,135.1L138.7,131.8L139.7,120.2L138.6,119.3L138.5,117.0L137.2,117.0L135.1,114.1L132.8,113.0L129.4,117.5L126.7,118.5L124.7,118.1L122.0,119.3L120.9,122.4L121.4,124.6L116.0,125.1L115.1,123.7L112.9,125.1Z M132.4,134.5L132.0,134.3L131.9,134.4L132.4,134.5Z M131.8,132.7L131.5,132.9L131.7,132.9L131.8,132.7Z M134.5,137.6L134.0,137.6L134.1,137.8L134.5,137.6Z M135.1,135.5L134.5,135.7L134.7,135.8L135.1,135.5Z M135.2,135.0L134.8,134.9L135.0,135.1L135.2,135.0Z" fill="#EBB99A" stroke="#F6F2E9" stroke-width="0.55"/><path d="M473.6,85.6L475.4,86.6L475.8,85.4L475.1,86.0L475.3,84.9L474.2,84.6L473.6,85.6Z M477.8,90.5L479.4,90.1L477.4,90.0L477.8,90.5Z M482.0,83.8L482.3,83.6L482.0,83.5L482.0,83.8Z M481.7,83.4L482.0,83.3L481.8,83.1L481.7,83.4Z M485.4,93.5L485.3,93.2L485.2,93.5L485.4,93.5Z M481.4,82.6L483.4,84.1L483.7,83.9L484.5,82.7L484.6,82.6L480.2,81.5L481.6,83.3L481.4,82.6Z M491.5,94.9L491.7,94.7L491.4,94.4L491.5,94.9Z M481.8,92.2L490.5,94.4L497.9,93.3L481.2,91.4L481.8,92.2Z M489.9,87.6L490.2,87.7L490.1,87.6L489.9,87.6Z M484.3,83.2L485.9,86.9L489.1,87.3L492.0,86.1L489.4,85.6L485.4,82.1L484.3,83.2Z M516.5,108.6L517.0,108.4L516.6,108.3L516.5,108.6Z M487.7,102.6L489.9,103.6L491.5,105.9L494.2,106.1L494.1,108.2L495.3,107.9L495.3,107.0L496.4,107.6L496.2,108.3L497.4,108.2L497.9,109.7L498.7,109.6L498.0,107.2L499.6,107.7L498.6,108.5L499.2,108.8L500.4,107.0L506.3,106.0L509.2,106.4L511.2,105.4L510.8,107.5L511.6,108.0L511.7,105.9L512.6,105.3L513.5,106.1L515.8,104.8L517.6,105.2L517.4,107.9L518.3,108.7L519.3,107.4L521.2,108.2L520.8,109.9L523.0,108.4L523.9,109.9L527.7,110.3L529.1,112.9L531.0,110.8L533.8,112.7L536.9,112.4L537.5,113.2L541.8,113.7L541.9,114.6L543.4,114.4L542.8,115.4L540.1,115.4L540.1,114.0L538.6,113.5L538.8,115.1L540.6,116.9L541.8,116.2L541.5,115.6L545.4,116.0L545.4,101.6L542.0,101.8L541.8,100.3L538.3,99.5L537.8,100.1L535.1,98.7L531.1,99.1L520.8,95.1L518.6,93.4L511.5,91.4L509.9,89.9L500.6,93.1L500.1,93.9L501.6,95.3L501.8,96.0L501.0,96.4L496.2,98.0L492.1,97.7L490.2,101.6L487.7,102.6Z M500.2,94.0L500.1,94.3L500.4,94.2L500.2,94.0Z M498.6,93.8L499.5,93.7L498.6,93.7L498.6,93.8Z M519.0,91.5L519.2,91.3L519.0,91.2L519.0,91.5Z M494.2,87.3L494.6,87.5L494.5,87.2L494.2,87.3Z" fill="#DF8663" stroke="#F6F2E9" stroke-width="0.55"/><path d="M111.3,68.6L111.9,68.3L112.0,68.1L111.3,68.6Z M111.3,68.5L111.9,67.3L110.7,66.5L110.3,66.0L110.1,67.7L111.3,68.5Z M112.1,67.3L111.7,66.5L110.8,66.4L111.1,66.5L111.5,66.8L112.1,67.3Z M111.4,66.7L111.1,66.5L111.0,66.6L111.4,66.7Z M111.2,66.3L111.0,65.7L110.7,66.0L111.2,66.3Z M112.1,66.3L111.6,65.9L111.8,66.3L112.1,66.3Z M111.0,65.6L110.7,65.6L110.8,65.8L111.0,65.6Z M111.5,65.7L111.3,65.3L110.9,65.3L111.5,65.7Z M111.0,65.0L110.5,63.7L110.0,63.5L109.8,64.7L111.0,65.0Z M110.7,63.4L110.4,63.4L110.5,63.6L110.7,63.4Z M113.1,69.9L112.8,69.6L112.9,70.1L113.1,69.9Z M114.1,68.8L113.8,68.8L114.1,68.9L114.1,68.8Z M114.3,68.1L114.2,67.7L114.0,67.9L114.3,68.1Z M114.1,67.4L114.1,66.9L113.7,66.8L114.1,67.4Z M115.6,66.8L114.3,66.4L115.5,67.2L115.6,66.8Z M115.2,64.7L114.6,64.6L115.2,65.2L115.2,64.7Z M115.5,66.0L115.6,66.5L116.2,67.0L116.4,66.5L115.5,66.0Z M116.2,64.4L115.6,64.3L115.6,64.6L116.2,64.4Z M116.9,67.1L116.3,66.9L116.8,67.3L116.9,67.1Z M116.8,65.8L116.1,64.6L115.6,64.7L116.8,65.8Z M118.4,65.4L118.1,65.6L118.4,65.8L118.4,65.4Z M116.9,64.8L119.1,64.6L119.1,63.2L116.6,63.5L116.9,64.8Z M120.2,79.2L119.8,79.4L120.0,79.4L120.2,79.2Z M119.9,79.0L119.6,78.9L119.7,79.0L119.9,79.0Z M120.3,73.4L120.1,73.1L119.9,73.4L120.3,73.4Z M120.1,69.1L119.7,69.1L119.8,69.4L120.1,69.1Z M120.3,68.1L120.1,68.0L120.9,68.8L120.8,68.4L120.3,68.1Z M120.6,66.9L119.6,67.2L120.5,68.0L121.0,67.8L120.6,66.9Z M120.3,66.3L119.5,66.1L118.9,65.4L118.4,65.5L119.6,67.1L120.3,66.3Z M119.7,65.7L119.4,65.7L119.5,65.8L119.7,65.7Z M119.5,65.5L119.2,65.4L119.3,65.6L119.5,65.5Z M119.6,64.6L119.4,64.3L119.4,64.6L119.6,64.6Z M120.9,73.3L120.9,73.6L121.4,73.8L120.9,73.3Z M121.1,71.6L121.1,71.8L121.3,71.8L121.1,71.6Z M121.8,72.0L121.6,72.2L122.0,72.1L121.8,72.0Z M121.3,71.3L122.1,72.1L122.4,72.0L121.3,71.3Z M120.5,79.9L121.8,82.0L122.6,81.1L123.4,81.6L124.5,79.9L123.1,78.5L121.3,79.5L121.3,78.6L120.5,79.9Z M122.3,78.4L123.0,77.9L122.1,78.0L122.3,78.4Z M122.2,73.4L122.1,74.0L123.1,74.9L123.2,74.4L122.2,73.4Z M120.2,64.4L121.4,64.9L122.7,64.4L122.6,65.8L124.0,66.8L124.4,66.8L124.7,65.9L125.1,65.9L124.3,62.6L121.5,63.0L120.2,64.4Z M123.6,72.6L123.9,73.8L125.6,74.9L125.7,74.7L123.6,72.6Z M123.9,67.0L123.5,67.4L124.3,67.1L123.9,67.0Z M123.6,77.8L125.7,77.2L127.2,78.3L128.9,77.9L127.1,76.4L126.2,77.0L124.0,74.9L122.5,76.9L123.6,77.8Z M124.8,67.8L124.8,67.5L124.6,67.6L124.8,67.8Z M125.9,67.4L126.0,67.8L126.3,67.6L125.9,67.4Z M125.8,67.3L125.6,67.6L125.8,67.5L125.8,67.3Z M126.1,67.0L125.5,67.3L126.2,67.2L126.1,67.0Z M124.7,67.2L124.2,67.3L124.4,67.4L124.7,67.2Z M124.9,66.5L125.2,66.5L125.1,66.3L124.9,66.5Z M125.6,66.1L125.2,66.3L125.4,66.5L125.6,66.1Z M125.1,66.0L124.7,66.2L124.8,66.4L125.1,66.0Z M126.7,64.6L127.1,65.2L127.4,65.1L127.4,64.8L126.7,64.6Z M137.5,46.4L138.7,44.7L137.2,44.1L137.5,46.4Z M143.3,46.6L143.3,47.3L143.5,47.2L143.3,46.6Z M140.5,44.1L140.3,43.9L140.3,44.3L140.5,44.1Z M144.0,43.3L144.6,43.3L144.6,43.1L144.0,43.3Z M143.1,42.3L144.0,43.6L143.3,42.2L143.1,42.3Z M143.5,41.1L144.1,41.8L144.1,40.7L143.5,41.1Z M142.7,41.2L143.4,41.1L143.0,40.8L142.7,41.2Z M155.0,73.6L154.6,73.9L154.8,74.0L155.0,73.6Z M157.7,65.2L157.2,65.5L157.5,65.7L157.7,65.2Z M158.7,65.4L159.0,64.8L158.4,64.7L158.7,65.4Z M160.9,44.6L161.5,44.8L161.3,44.4L160.9,44.6Z M145.5,43.0L145.3,43.2L145.6,43.2L145.5,43.0Z M162.9,35.4L162.6,35.5L162.8,35.6L162.9,35.4Z M162.1,33.2L162.2,32.8L162.0,33.2L162.1,33.2Z M163.5,27.5L163.4,27.1L163.0,27.5L163.5,27.5Z M175.1,49.4L176.7,49.4L175.1,49.1L175.1,49.4Z M173.9,44.5L172.8,45.8L173.3,46.2L174.0,45.5L173.9,44.5Z M173.6,44.3L173.8,44.1L173.5,44.1L173.6,44.3Z M164.6,38.6L165.2,38.4L165.2,38.2L164.9,38.1L164.6,38.6Z M164.5,38.1L164.6,37.8L164.4,37.9L164.5,38.1Z M165.0,36.2L166.7,36.8L165.1,37.1L165.5,38.1L167.2,37.9L168.4,36.2L168.4,34.8L166.3,32.1L163.5,34.3L165.0,36.2Z" fill="#8F1D14" stroke="#FDFBF6" stroke-width="0.9"/><path d="M256.3,165.6L260.6,166.2L261.0,165.0L261.8,164.9L261.3,165.8L262.9,165.5L262.0,164.7L264.6,160.0L260.3,158.6L257.4,160.1L256.7,161.0L257.2,163.9L254.3,164.2L256.3,165.6Z M268.1,160.7L267.7,160.7L267.6,160.8L268.1,160.7Z M279.5,163.2L279.0,163.2L279.3,163.5L279.5,163.2Z M264.8,166.6L268.5,167.7L269.9,166.9L272.4,167.1L275.7,165.8L280.9,165.4L284.0,162.7L284.2,165.3L288.1,164.5L289.9,165.0L290.5,164.8L289.9,164.2L287.7,164.0L289.9,163.4L292.5,164.1L293.1,162.4L291.4,163.0L291.0,159.6L288.7,159.4L287.1,161.8L286.9,159.4L284.8,159.0L282.7,160.1L281.1,157.9L278.5,157.3L276.2,158.0L275.9,158.9L282.0,162.0L282.6,163.1L277.2,163.8L276.4,162.2L275.1,162.1L275.1,161.0L274.4,161.4L274.4,160.6L272.4,161.2L269.1,160.2L265.1,163.3L265.7,164.8L264.8,165.3L264.8,166.6Z M276.1,161.9L276.4,161.8L276.2,161.3L276.1,161.9Z M275.5,161.0L275.2,161.6L275.4,161.8L275.6,161.6L275.5,161.0Z M275.8,158.3L273.4,158.3L273.3,160.1L274.0,160.4L275.8,158.3Z M291.8,157.8L291.0,158.2L291.6,159.1L292.4,158.4L291.8,157.8Z M294.8,160.7L294.1,161.0L294.3,161.1L294.8,160.7Z" fill="#C4482E" stroke="#FDFBF6" stroke-width="0.9"/><path d="M92.4,85.0L93.1,86.6L90.9,88.0L90.7,90.3L88.4,92.1L84.4,92.2L84.4,93.3L86.2,98.4L89.3,100.0L89.1,101.2L90.7,100.8L92.8,102.9L95.5,103.2L97.5,101.8L101.1,102.3L103.4,101.1L104.6,99.7L104.3,98.8L108.4,98.7L107.9,97.8L108.6,96.8L111.2,99.1L111.3,97.2L112.5,95.9L111.8,95.0L112.8,94.0L122.2,91.7L123.2,92.0L121.7,85.4L119.9,86.0L115.3,85.4L111.4,82.6L110.1,83.2L106.0,82.8L101.7,86.5L98.7,85.6L97.6,84.4L94.3,84.0L92.4,85.0Z M120.4,85.6L120.0,85.6L120.1,85.8L120.4,85.6Z" fill="#E5D5BF" stroke="#F6F2E9" stroke-width="0.55"/><path d="M249.9,163.2L249.9,163.5L250.2,163.3L249.9,163.2Z M243.9,161.2L246.6,163.6L245.7,164.9L246.7,165.1L247.9,163.1L251.8,161.6L252.9,160.3L250.0,158.1L246.9,157.1L243.1,158.4L238.2,157.4L240.0,160.5L243.9,161.2Z M250.3,164.2L251.5,164.8L252.0,164.3L251.2,163.3L250.4,163.3L250.3,164.2Z" fill="#EBB99A" stroke="#F6F2E9" stroke-width="0.55"/><path d="M218.3,161.1L218.0,160.8L217.9,161.0L218.3,161.1Z M197.3,158.6L203.4,159.1L206.4,160.3L207.7,159.0L217.6,161.0L219.5,160.2L220.6,160.5L222.1,159.5L224.4,159.3L232.7,162.7L236.8,162.8L237.2,164.0L239.3,164.4L240.2,163.7L238.3,162.9L237.9,161.6L237.2,161.8L238.4,154.4L234.3,153.4L233.7,152.5L230.3,153.8L223.3,153.8L220.3,152.5L219.5,151.1L219.8,149.2L217.7,148.4L217.0,145.1L210.9,145.2L209.6,143.8L206.2,143.9L205.1,145.8L205.6,147.7L203.7,148.9L203.7,150.0L200.2,148.9L200.6,153.3L201.7,153.8L201.9,155.2L200.3,155.6L199.8,157.1L197.9,157.1L197.3,158.6Z M216.9,134.6L218.3,134.5L218.4,133.4L217.2,133.5L216.9,134.6Z M226.2,161.1L224.7,161.5L226.3,161.3L226.2,161.1Z M218.0,147.8L227.5,148.8L228.6,147.6L231.9,147.6L231.9,146.9L234.6,146.1L232.1,144.9L220.0,145.2L217.9,146.6L218.0,147.8Z M230.6,148.4L230.8,148.7L231.0,148.5L230.6,148.4Z M232.3,148.3L231.8,148.2L231.9,148.4L232.3,148.3Z M238.7,147.9L240.2,147.7L238.7,147.7L238.7,147.9Z M237.6,148.1L237.4,147.1L236.6,146.9L236.6,147.7L237.6,148.1Z M233.1,147.4L233.7,147.0L232.4,147.0L233.1,147.4Z M249.7,146.2L250.1,146.0L249.7,146.1L249.7,146.2Z M249.4,146.1L249.3,145.3L251.3,145.7L247.6,144.5L247.1,145.6L249.4,146.1Z M238.4,131.5L237.7,131.7L238.2,131.9L238.4,131.5Z M238.3,130.5L237.9,130.4L238.1,130.6L238.3,130.5Z M255.2,147.6L253.5,148.0L255.1,148.2L255.2,147.6Z M251.7,146.8L252.0,146.7L251.7,146.6L251.7,146.8Z M251.0,146.3L250.7,146.2L250.9,146.6L251.0,146.3Z M252.5,146.2L251.4,146.0L252.5,146.3L252.5,146.2Z" fill="#E5D5BF" stroke="#F6F2E9" stroke-width="0.55"/><path d="M414.9,87.3L414.8,86.9L414.7,87.4L414.9,87.3Z M410.8,86.9L410.7,87.2L410.9,87.1L410.8,86.9Z M415.1,87.2L416.6,87.7L417.9,87.0L415.1,87.2Z M417.3,79.3L416.4,79.7L416.7,80.1L417.3,79.3Z M422.2,92.1L415.1,94.4L419.8,96.0L421.3,96.0L422.0,95.1L423.3,95.2L422.3,94.6L423.3,93.7L422.2,92.1Z M420.0,75.7L419.4,75.0L419.7,76.1L420.0,75.7Z M421.1,90.1L420.8,90.0L420.8,90.2L421.1,90.1Z M420.8,78.3L420.8,77.9L420.5,78.0L420.8,78.3Z M421.0,97.3L421.0,97.5L421.6,97.4L421.0,97.3Z M422.8,95.3L422.1,95.3L422.8,95.5L422.8,95.3Z M423.6,96.1L423.0,96.2L423.0,96.2L423.6,96.1Z M424.6,83.2L424.2,83.5L424.5,83.4L424.6,83.2Z M423.9,78.1L423.8,78.3L424.2,78.4L423.9,78.1Z M423.6,80.4L426.2,79.6L424.0,79.5L423.6,80.4Z M426.2,84.1L428.8,83.0L424.3,83.6L423.8,83.1L423.3,84.0L426.2,84.1Z M425.7,84.8L428.1,88.7L429.6,88.7L430.7,85.6L430.1,84.4L425.7,84.8Z M420.9,77.1L422.1,77.8L424.2,77.5L424.8,79.2L424.9,78.3L426.2,78.1L426.9,79.6L428.9,78.4L426.8,78.0L425.5,76.0L429.6,78.7L430.9,78.2L432.6,78.9L433.7,78.0L433.3,77.0L431.3,75.8L427.4,75.1L421.4,76.2L423.3,77.0L422.7,77.4L420.9,77.1Z M431.0,86.1L430.9,85.3L430.6,86.1L431.0,86.1Z M428.5,74.7L428.3,74.9L428.6,74.9L428.5,74.7Z M437.4,90.8L438.0,89.6L436.5,90.2L437.4,90.8Z M433.6,88.9L433.3,88.9L433.4,89.1L433.1,89.2L433.9,89.3L433.6,88.9Z M458.5,82.6L449.5,78.8L444.4,79.0L439.5,82.3L432.5,83.5L433.1,84.2L432.3,86.6L429.0,89.5L432.1,90.6L433.6,90.0L432.9,89.2L433.8,88.5L434.9,90.4L438.0,89.6L438.3,89.8L438.4,89.9L438.4,90.3L438.0,91.1L439.6,91.0L440.4,92.6L441.6,92.5L440.4,93.5L441.0,95.1L442.3,95.7L441.8,96.1L445.0,98.3L448.2,97.4L449.2,96.4L448.6,94.5L449.8,93.9L451.9,88.2L453.1,88.8L455.8,87.1L457.9,87.1L458.5,82.6Z" fill="#DF8663" stroke="#F6F2E9" stroke-width="0.55"/><path d="M46.9,76.2L46.9,75.7L46.3,75.7L46.9,76.2Z M37.3,60.8L43.9,67.0L44.8,69.4L46.8,68.9L47.2,64.7L44.6,63.1L42.2,60.1L40.6,59.4L39.9,60.6L37.3,60.8Z M52.3,80.6L54.0,80.6L54.2,78.7L53.3,77.6L52.3,80.6Z M50.3,76.3L50.6,76.4L50.5,76.2L50.3,76.3Z M52.1,75.8L51.6,75.8L52.2,76.1L52.1,75.8Z M51.5,75.6L51.3,75.8L51.5,75.9L51.5,75.6Z M51.3,33.0L51.0,32.6L50.9,32.9L51.3,33.0Z M53.8,81.3L54.2,81.6L54.1,81.2L53.8,81.3Z M52.6,75.0L52.6,76.5L54.3,78.7L54.8,77.9L53.6,76.0L52.6,75.0Z M54.9,58.2L53.3,58.3L55.0,58.6L54.9,58.2Z M54.2,73.6L58.0,74.3L58.0,73.9L57.1,73.3L54.2,73.6Z M51.1,31.5L49.0,31.9L49.1,34.9L47.0,35.3L45.9,37.2L48.5,41.2L47.1,42.0L48.0,43.4L47.6,45.6L49.3,46.4L49.1,49.5L50.4,51.6L49.6,53.0L57.7,58.1L56.6,59.5L60.4,67.5L61.7,72.8L65.6,69.6L67.2,69.6L68.0,70.5L70.2,70.3L70.9,69.5L69.3,68.0L69.4,66.0L73.4,67.3L72.7,66.7L73.2,63.2L71.9,61.1L74.8,60.7L76.3,59.6L75.8,57.2L74.5,56.7L75.6,52.5L75.0,49.2L73.8,47.6L71.1,47.0L71.2,45.2L68.5,42.9L56.3,36.7L56.2,35.6L54.4,34.3L50.2,33.3L51.1,31.5Z" fill="#DF8663" stroke="#F6F2E9" stroke-width="0.55"/><path d="M326.0,131.2L326.2,130.9L325.9,131.1L326.0,131.2Z M323.8,129.3L325.1,130.9L326.2,130.6L326.4,128.0L325.2,126.5L323.8,127.0L323.8,129.3Z M319.2,117.5L318.7,117.0L318.7,117.4L319.2,117.5Z M314.2,104.2L315.1,104.8L314.8,107.5L312.5,110.0L312.7,111.0L318.1,115.6L321.2,116.4L319.5,121.8L320.5,123.6L325.9,124.8L326.8,124.1L326.0,123.1L326.7,121.3L332.5,119.8L334.2,120.9L333.5,119.1L335.8,120.0L335.6,116.5L334.5,116.3L335.2,117.2L333.5,117.4L333.3,115.8L331.9,115.4L333.4,114.7L331.8,114.7L330.8,113.2L327.9,111.8L328.9,111.2L328.9,109.3L329.9,110.3L330.2,109.7L329.1,109.3L328.7,106.6L321.4,104.5L318.6,105.7L315.1,103.3L314.2,104.2Z M329.9,122.5L329.9,122.8L330.1,122.6L329.9,122.5Z M329.8,111.4L329.2,111.0L328.9,111.4L329.8,111.4Z M331.1,133.0L331.8,133.0L332.0,132.3L331.5,132.3L331.1,133.0Z M331.1,131.4L331.5,131.6L331.6,131.0L331.1,131.4Z M329.5,130.0L330.1,129.2L331.0,130.0L331.7,128.7L331.7,130.4L333.1,129.6L332.5,127.6L334.5,124.9L333.7,122.0L329.4,124.2L330.1,126.8L328.8,129.3L329.5,130.0Z M330.4,110.5L331.1,110.3L330.4,109.7L330.4,110.5Z M334.1,138.2L333.7,138.1L333.7,138.3L334.1,138.2Z M332.3,131.4L333.0,133.0L333.8,132.3L334.7,133.1L336.0,131.7L335.8,130.6L338.8,130.0L339.8,129.0L337.7,127.4L336.3,127.7L337.6,123.5L338.4,123.8L338.8,123.1L339.7,124.5L339.6,121.9L337.8,120.1L338.2,119.5L335.7,121.1L335.3,125.1L334.4,126.3L335.0,126.3L334.3,128.1L335.1,128.2L333.3,129.2L332.3,131.4Z M333.8,121.5L334.0,121.0L333.6,121.3L333.8,121.5Z M342.8,129.6L342.9,129.3L342.6,129.3L342.8,129.6Z M344.1,129.9L344.7,128.9L343.4,128.5L343.4,129.2L344.1,129.9Z M338.6,124.4L338.0,123.9L337.7,124.2L338.6,124.4Z M336.6,116.8L338.6,118.4L340.2,116.7L337.4,115.5L336.6,116.8Z M346.3,131.9L346.6,131.6L345.4,130.7L346.3,131.9Z M344.3,130.0L344.1,130.2L344.7,130.2L344.3,130.0Z M348.5,135.4L349.8,136.2L348.6,134.9L348.5,135.4Z M347.6,133.5L348.8,133.8L347.7,133.3L347.6,133.5Z M347.0,131.5L346.9,131.9L347.4,131.9L347.0,131.5Z M347.3,131.3L347.0,131.5L347.2,131.6L347.3,131.3Z" fill="#C4482E" stroke="#FDFBF6" stroke-width="0.9"/><path d="M296.3,160.9L295.4,162.8L296.0,164.1L297.6,161.6L296.3,160.9Z M297.9,163.2L297.6,162.9L297.6,163.1L297.9,163.2Z M298.6,164.4L298.3,164.6L298.7,164.7L298.6,164.4Z M298.4,162.6L298.0,164.1L299.0,164.7L300.2,162.7L298.8,163.4L298.4,162.6Z M300.2,164.5L299.9,164.7L300.2,164.8L300.2,164.5Z M301.0,160.5L300.9,160.3L300.7,160.4L301.0,160.5Z M291.7,173.7L298.7,174.6L304.5,179.2L307.8,180.0L312.2,177.8L309.4,174.0L307.9,172.9L305.4,173.1L305.0,171.6L303.4,171.3L301.8,169.4L300.3,170.6L294.5,170.2L290.3,171.9L291.7,173.7Z M320.7,183.3L321.4,182.9L320.1,183.2L320.7,183.3Z M305.7,165.8L305.9,165.3L305.5,165.6L305.7,165.8Z M320.2,165.6L320.3,165.2L320.0,165.5L320.2,165.6Z M301.3,165.2L309.5,164.7L311.3,165.5L312.2,164.9L314.5,166.2L318.1,165.6L318.6,164.5L321.0,164.6L321.5,165.6L322.0,165.0L323.1,165.4L327.0,163.9L330.0,164.1L335.1,162.5L334.7,160.8L336.0,161.0L336.2,159.8L337.4,159.3L335.7,157.1L334.1,158.6L336.1,158.3L336.0,159.3L331.4,161.3L331.2,162.6L329.1,163.0L325.8,161.7L325.7,161.0L321.3,161.2L320.1,162.7L313.8,160.0L307.5,158.9L304.9,159.5L303.9,160.9L302.8,160.3L302.5,161.1L301.1,161.1L300.3,164.2L301.3,165.2Z M335.8,187.0L335.7,186.6L335.4,186.6L335.8,187.0Z M336.7,186.3L336.5,186.1L336.5,186.3L336.7,186.3Z M333.3,185.2L333.4,184.9L333.1,185.0L333.3,185.2Z M322.0,182.6L325.5,182.4L325.7,181.3L324.0,181.3L322.0,182.6Z M329.7,161.3L330.2,160.9L329.5,160.9L329.7,161.3Z M322.5,160.0L322.3,159.4L321.9,159.9L322.5,160.0Z M335.3,186.2L339.8,185.2L340.2,184.2L341.9,183.8L342.2,183.1L341.3,182.8L341.9,181.4L339.7,182.7L340.8,182.8L335.0,184.7L335.3,186.2Z M335.7,162.4L337.5,161.3L339.1,160.8L337.0,160.9L335.7,162.4Z M337.2,160.6L340.6,160.4L341.1,159.1L338.9,158.9L337.2,160.6Z M342.0,182.2L342.0,181.8L341.6,182.3L342.0,182.2Z M340.7,179.5L341.9,180.2L341.8,178.9L343.0,178.6L342.5,177.9L340.7,179.5Z M342.5,180.3L346.4,180.4L350.4,178.4L354.3,178.0L360.2,173.1L361.4,171.3L360.2,168.6L362.4,168.4L362.5,166.8L361.7,166.3L360.2,167.3L359.5,166.3L354.3,168.4L352.9,171.5L351.3,170.3L349.9,170.8L349.7,169.9L346.4,171.6L343.9,176.2L344.0,177.1L346.2,177.2L342.9,179.1L342.5,180.3Z M346.9,160.6L346.6,160.2L346.6,160.6L346.9,160.6Z M339.7,161.6L343.7,162.2L344.4,160.6L347.9,158.9L346.4,158.2L345.2,159.1L344.3,158.7L343.8,160.2L343.0,160.0L343.7,158.9L341.7,159.1L342.6,160.0L339.7,161.6Z M348.0,160.3L348.0,160.0L347.6,160.2L348.0,160.3Z M350.0,162.0L352.3,159.8L352.5,158.3L349.9,160.2L349.5,159.4L348.4,160.0L347.8,160.9L349.2,160.7L350.0,162.0Z M352.6,159.7L352.9,159.2L352.4,159.5L352.6,159.7Z M352.7,160.7L361.8,159.9L361.9,158.7L361.3,157.9L355.8,158.4L355.7,157.7L354.3,157.8L353.5,159.2L355.1,158.9L352.7,160.7Z" fill="#EBB99A" stroke="#F6F2E9" stroke-width="0.55"/><path d="M253.7,124.2L254.5,123.8L254.4,123.5L253.7,124.2Z M253.4,122.9L253.0,122.9L253.1,123.1L253.4,122.9Z M257.0,109.2L257.1,109.5L257.1,109.2L257.0,109.2Z M237.2,110.3L240.3,112.2L240.6,117.5L256.2,111.4L256.7,109.3L259.4,106.7L257.3,105.5L257.9,103.9L258.0,104.9L259.4,105.6L261.0,101.4L260.0,100.8L262.2,101.1L262.7,99.6L258.2,98.5L254.4,99.4L254.1,96.0L252.8,95.8L253.2,93.4L251.9,90.2L253.5,88.4L249.3,90.5L248.3,93.9L249.8,94.8L249.5,95.6L248.2,97.6L244.0,99.9L242.0,102.7L240.1,103.7L237.2,110.3Z M257.5,116.4L259.9,114.9L259.3,107.7L257.6,108.7L256.3,112.1L257.2,114.1L256.7,116.0L257.5,116.4Z M258.3,105.6L258.1,105.9L258.3,106.0L258.3,105.6Z M260.5,112.2L261.3,109.9L261.0,109.3L259.9,111.2L260.5,112.2Z" fill="#8F1D14" stroke="#FDFBF6" stroke-width="0.9"/><path d="M15.3,18.2L15.1,17.5L14.8,18.0L15.3,18.2Z M13.9,17.1L14.8,17.2L13.9,16.6L13.9,17.1Z M17.2,16.4L17.5,15.2L16.8,15.7L16.0,15.0L17.2,16.4Z M24.3,49.2L24.2,49.4L24.6,49.4L24.3,49.2Z M22.8,48.3L26.0,49.0L29.0,51.3L30.8,51.1L30.3,49.9L26.3,48.3L26.1,47.1L22.6,45.3L21.5,46.9L22.8,48.3Z M38.5,54.0L37.5,54.0L37.7,54.4L38.5,54.0Z M33.0,53.8L32.1,53.7L32.5,54.2L33.0,53.8Z M40.1,52.6L37.9,52.6L40.5,54.2L40.1,52.6Z M32.3,52.8L32.4,53.2L32.7,53.1L32.3,52.8Z M51.1,31.5L51.5,30.2L48.0,29.0L47.0,25.3L42.3,21.7L38.9,22.8L35.0,21.4L29.6,22.1L26.0,21.3L23.7,19.1L20.5,17.9L18.5,17.6L15.7,18.9L16.0,21.4L19.7,27.7L30.8,37.0L35.2,37.7L40.8,44.6L43.4,45.8L44.3,50.8L45.7,52.4L47.6,52.0L49.6,53.0L50.4,51.6L49.1,49.5L49.4,46.8L47.6,45.6L48.0,43.4L47.1,42.0L48.5,41.2L45.9,37.2L47.0,35.3L49.1,34.9L49.0,31.9L51.1,31.5Z M41.4,51.4L41.1,51.1L41.0,51.2L41.4,51.4Z" fill="#DF8663" stroke="#F6F2E9" stroke-width="0.55"/><path d="M195.4,105.6L198.2,106.3L203.2,104.6L204.9,105.7L206.8,104.0L208.0,106.1L207.4,110.8L208.2,111.1L213.0,108.8L216.6,110.1L221.7,107.2L221.0,106.6L222.1,105.3L225.5,108.4L226.8,107.5L228.5,107.3L228.9,110.3L233.7,108.8L237.2,110.3L240.1,103.7L242.0,102.7L244.0,99.9L248.2,97.6L249.5,95.6L249.8,94.8L248.3,93.9L249.3,90.5L253.5,88.4L254.6,87.0L254.5,86.2L253.6,86.7L252.0,85.4L251.1,83.8L249.1,84.0L248.1,83.2L249.1,80.9L248.1,80.7L247.4,78.8L248.0,75.5L244.5,77.9L243.5,75.3L241.4,74.3L243.6,71.9L245.2,72.0L246.2,71.3L244.6,67.6L240.8,68.0L239.2,69.4L237.4,69.7L235.5,69.6L234.6,68.0L231.3,68.4L228.0,71.7L224.9,72.6L226.4,73.9L226.7,75.7L224.2,78.5L224.7,79.4L224.1,80.2L223.1,79.7L216.5,82.2L213.6,82.4L212.5,81.3L212.1,82.5L211.0,82.2L205.9,84.9L204.8,87.4L200.8,90.1L200.3,89.7L197.2,91.4L197.0,91.9L198.7,92.5L198.1,94.5L199.7,95.3L198.8,97.7L199.8,98.8L200.5,102.4L195.4,105.6Z M226.3,108.3L225.8,108.4L225.9,108.7L226.3,108.3Z" fill="#C4482E" stroke="#FDFBF6" stroke-width="0.9"/><path d="M509.8,121.8L511.7,121.5L512.9,123.0L514.5,122.6L515.3,124.0L517.3,123.8L517.5,122.9L520.6,122.9L522.0,123.5L521.6,124.3L522.8,124.4L524.2,123.3L523.1,125.8L533.7,126.5L532.9,128.0L531.7,127.6L533.2,128.2L533.6,126.9L534.3,127.7L535.2,127.5L534.5,126.4L536.5,126.4L538.3,128.1L542.2,128.3L545.4,129.4L545.1,115.4L541.5,115.6L541.8,116.2L540.6,116.9L538.8,115.1L538.6,113.5L540.1,114.0L540.1,115.4L542.8,115.4L543.4,114.4L541.9,114.6L541.8,113.7L537.5,113.2L536.9,112.4L533.8,112.7L531.0,110.8L529.1,112.9L527.7,110.3L523.9,109.9L523.0,108.4L520.8,109.9L521.2,108.2L519.3,107.4L518.3,108.7L517.4,107.9L517.6,105.2L516.7,105.0L514.8,105.0L513.5,106.1L512.6,105.3L511.7,105.9L511.4,111.3L513.8,112.0L514.3,112.8L513.7,113.5L514.8,114.0L510.7,114.7L509.8,117.7L507.6,117.0L507.6,118.0L509.0,117.9L509.3,118.6L510.3,118.0L509.9,120.1L508.8,120.9L509.8,121.8Z" fill="#DDD7C9" stroke="#F6F2E9" stroke-width="0.55"/><path d="M132.6,97.0L135.3,96.2L138.2,97.1L138.4,99.2L139.9,100.3L139.4,101.9L140.1,103.7L145.6,105.3L146.6,106.7L149.2,106.5L149.2,105.6L147.5,104.8L148.9,102.0L150.4,101.2L144.1,99.7L141.2,91.4L139.4,90.4L137.4,90.8L138.5,93.5L136.7,92.8L137.4,91.9L136.1,90.6L133.7,91.4L133.6,93.4L130.4,95.7L132.6,97.0Z M151.2,105.1L150.0,104.4L149.0,105.3L150.9,105.9L151.2,105.1Z M149.2,104.3L149.0,104.6L149.3,104.4L149.2,104.3Z M157.6,105.3L157.1,105.1L157.3,105.4L157.6,105.3Z M156.6,104.1L157.7,104.6L157.6,103.8L156.6,104.1Z M153.3,104.2L152.5,104.3L153.2,104.7L153.3,104.2Z M157.2,103.8L156.9,103.5L156.9,103.9L157.2,103.8Z M158.6,107.7L158.2,108.0L158.5,107.9L158.6,107.7Z M159.1,107.9L161.9,107.2L162.0,106.2L163.6,108.4L164.7,108.1L167.2,104.4L166.9,103.1L163.7,101.2L159.8,101.1L158.3,104.8L159.2,104.9L159.1,107.9Z M166.8,106.1L166.5,106.2L166.7,106.4L166.8,106.1Z" fill="#EBB99A" stroke="#F6F2E9" stroke-width="0.55"/><path d="M103.8,111.0L103.3,112.8L101.7,113.8L105.9,116.0L105.0,116.7L106.8,118.4L111.1,119.1L110.7,120.9L111.6,121.6L113.1,121.2L113.8,123.1L116.0,124.5L115.7,125.0L118.9,125.2L121.6,124.4L120.9,122.9L122.0,119.3L124.7,118.1L126.7,118.5L129.4,117.5L132.8,113.0L135.1,114.1L137.2,117.0L138.9,117.4L140.2,114.0L138.7,112.8L138.8,111.2L141.8,108.0L141.2,105.5L138.9,105.1L138.1,102.4L136.3,101.8L136.3,99.4L131.5,98.7L129.6,99.3L128.0,98.3L126.6,99.3L125.6,99.1L127.8,97.6L127.9,96.5L127.1,95.5L124.2,95.5L123.6,95.2L123.4,95.1L123.0,94.0L123.4,92.6L123.6,92.5L122.2,91.7L112.0,94.5L112.5,95.9L111.3,97.2L111.2,99.1L108.6,96.8L107.9,97.8L108.4,98.7L104.3,98.8L104.6,99.7L103.4,101.1L101.1,102.3L97.5,101.8L95.1,103.2L97.5,106.0L99.9,106.5L100.1,108.3L105.8,109.3L105.9,110.9L104.9,111.9L103.8,111.0Z M124.0,94.0L123.3,94.9L124.5,95.4L124.9,94.6L124.0,94.0Z M123.3,93.2L123.7,92.7L123.6,92.5L123.3,93.2Z" fill="#E5D5BF" stroke="#F6F2E9" stroke-width="0.55"/><path d="M132.1,141.4L130.5,142.1L131.2,142.0L131.1,142.8L132.1,141.4Z M135.5,146.2L135.2,146.4L135.6,146.4L135.5,146.2Z M138.5,145.8L138.0,145.9L138.0,146.0L138.5,145.8Z M139.1,135.8L138.8,135.6L139.0,135.9L139.1,135.8Z M148.6,137.9L148.5,136.2L146.3,136.6L144.7,135.7L142.6,136.4L140.9,135.0L139.3,136.9L138.0,141.4L136.6,141.0L134.5,144.5L133.4,142.8L131.8,143.8L131.9,144.6L135.3,145.0L140.6,144.4L145.0,146.2L146.7,143.9L145.6,143.0L145.6,139.6L149.6,139.8L148.6,137.9Z" fill="#E5D5BF" stroke="#F6F2E9" stroke-width="0.55"/><path d="M342.7,71.8L346.2,71.9L354.7,70.3L356.2,67.0L359.0,65.2L361.3,61.2L363.0,60.2L362.3,57.9L360.1,57.3L358.1,59.1L358.2,60.3L355.0,61.3L355.9,62.3L355.5,63.0L353.2,63.1L352.2,64.8L348.1,66.6L338.6,65.7L340.4,66.9L340.4,68.0L343.4,69.2L342.7,71.8Z M356.9,58.6L356.8,58.3L356.7,58.6L356.9,58.6Z M357.7,57.9L357.7,57.3L357.3,57.5L357.7,57.9Z M361.7,56.6L362.5,57.0L361.9,56.3L361.7,56.6Z M361.1,56.2L361.4,56.4L361.4,56.1L361.1,56.2Z M362.4,60.8L363.4,60.6L363.5,59.8L362.4,60.8Z M364.4,54.0L364.7,53.5L364.2,53.9L364.4,54.0Z M364.6,51.8L364.8,51.4L364.3,51.7L364.6,51.8Z M364.6,51.1L365.5,51.5L365.7,51.2L365.2,50.9L364.6,51.1Z M364.7,46.6L365.4,48.1L365.4,46.6L364.7,46.6Z M366.4,43.0L366.6,42.8L366.2,42.7L366.4,43.0Z M366.1,39.8L367.4,40.8L368.2,40.2L366.8,37.8L365.3,37.1L366.1,39.8Z M380.6,36.6L381.8,36.9L380.6,35.9L380.6,36.6Z M379.8,36.3L380.2,35.2L379.1,34.2L379.8,36.3Z M379.9,34.4L381.1,34.2L382.5,31.7L381.8,29.5L380.5,28.9L379.8,31.0L381.1,32.2L379.9,34.4Z M384.3,27.1L384.5,26.9L384.2,26.9L384.3,27.1Z M384.8,26.8L385.1,26.9L385.0,26.5L384.8,26.8Z" fill="#E5D5BF" stroke="#F6F2E9" stroke-width="0.55"/><path d="M239.7,60.6L241.5,61.7L243.6,60.7L245.9,62.9L249.1,63.7L250.4,62.3L253.6,62.3L254.6,60.5L256.8,59.3L258.2,57.3L258.8,53.8L260.3,53.1L259.6,52.3L261.8,51.8L262.1,50.1L264.6,50.8L265.5,49.6L267.7,50.3L268.4,49.2L270.3,49.0L270.5,49.9L272.3,49.1L272.7,49.6L274.9,49.5L276.5,51.4L279.3,50.3L275.8,46.8L275.8,45.0L274.5,44.8L275.1,44.1L274.4,44.1L274.1,43.9L272.9,44.0L273.0,42.9L271.6,42.9L273.9,41.5L272.7,41.2L272.6,40.6L272.1,40.4L272.0,40.0L270.4,39.6L270.1,39.1L270.5,38.4L268.0,38.5L272.8,38.2L272.9,38.1L273.1,38.1L273.5,37.9L273.5,37.7L272.8,37.8L272.8,37.6L273.0,37.4L273.5,37.3L275.6,38.3L277.2,37.4L275.8,36.8L276.9,36.9L276.9,36.6L276.3,36.3L276.0,35.8L274.8,35.7L274.0,35.2L273.6,35.3L273.1,35.1L272.7,33.0L273.8,33.4L274.2,33.0L274.7,32.7L273.3,32.6L270.7,30.6L268.1,31.2L262.8,30.4L261.4,31.5L260.3,30.4L258.3,30.5L257.1,31.6L254.9,30.4L254.8,31.5L252.9,32.5L251.3,35.2L252.3,40.1L251.0,40.9L251.2,43.0L249.3,44.8L248.0,44.1L245.9,46.3L246.5,46.7L245.7,48.5L247.6,49.6L241.7,52.8L242.5,54.5L243.4,54.4L243.4,55.6L241.3,56.6L241.3,58.4L239.7,60.6Z M273.6,43.8L273.3,43.7L273.3,43.9L273.6,43.8Z M273.0,40.5L272.2,40.1L272.6,40.5L272.7,40.8L272.7,41.1L273.0,40.5Z M270.8,38.6L270.5,39.5L273.8,39.7L272.9,39.4L272.1,38.9L270.8,38.6Z M272.9,38.9L272.5,38.4L271.5,38.6L272.9,38.9Z M273.5,37.7L273.5,37.4L272.8,37.7L273.5,37.7Z M274.3,43.6L273.8,43.6L273.9,43.8L274.3,43.6Z M273.6,41.1L273.1,40.5L273.1,41.0L273.6,41.1Z M274.9,39.5L272.9,39.1L274.9,39.8L274.9,39.5Z M273.7,38.5L274.1,38.4L273.9,38.3L273.7,38.5Z M273.6,38.1L273.4,38.0L273.1,38.1L272.9,38.1L272.8,38.2L273.6,38.1Z M273.5,37.9L273.9,38.0L273.7,37.8L273.5,37.9Z M274.3,33.0L274.5,33.2L274.7,33.0L274.3,33.0Z M274.4,44.1L274.8,43.7L274.2,43.8L274.4,44.1Z M274.2,40.1L275.4,42.1L275.6,40.4L274.2,40.1Z M278.0,39.9L277.4,38.8L276.6,38.8L276.8,39.4L278.0,39.9Z M275.1,39.1L274.3,38.6L274.0,38.9L275.1,39.1Z M277.1,36.9L276.9,36.6L276.9,36.7L277.1,36.9Z M276.5,35.7L276.5,36.4L277.4,36.6L277.4,36.4L276.5,35.7Z M274.1,34.1L273.0,34.3L273.2,35.1L273.6,35.3L273.9,35.1L274.4,35.2L274.9,35.6L275.7,35.5L274.1,34.1Z M276.5,33.9L275.6,32.9L274.7,33.6L275.6,34.7L276.5,33.9Z M278.6,33.8L278.3,32.7L275.8,32.7L277.8,34.1L278.6,33.8Z" fill="#DF8663" stroke="#F6F2E9" stroke-width="0.55"/><path d="M262.3,96.8L260.8,96.7L260.9,97.0L260.8,97.3L262.3,96.8Z M272.2,83.6L271.9,83.5L271.5,83.8L271.7,84.3L272.2,83.6Z M271.4,83.7L271.1,83.8L271.3,84.0L271.4,83.7Z M271.4,82.2L271.2,83.1L271.4,83.6L271.8,83.5L271.4,82.2Z M231.3,68.4L234.6,68.0L235.5,69.6L237.4,69.7L239.2,69.4L240.8,68.0L244.6,67.6L246.2,71.3L245.2,72.0L243.6,71.9L241.4,74.3L243.5,75.3L244.5,77.9L248.0,75.5L247.4,78.8L248.1,80.7L249.1,80.9L248.1,83.2L249.1,84.0L251.1,83.8L253.6,86.7L254.5,86.2L251.9,90.2L253.2,93.4L252.8,95.8L254.1,96.0L254.4,99.4L258.2,98.5L262.7,99.6L263.1,97.2L260.9,97.6L260.7,97.4L260.8,96.6L260.5,96.5L261.6,96.1L261.5,93.1L259.1,93.2L262.7,91.4L262.7,89.8L265.1,88.9L264.4,86.5L264.6,85.6L265.7,88.1L266.5,88.1L270.7,84.3L271.0,81.0L273.1,79.8L272.8,79.1L272.9,78.9L273.2,79.0L273.2,78.8L273.1,78.7L272.7,77.6L272.7,77.3L273.8,75.4L273.3,74.4L274.3,70.8L276.6,67.4L278.4,66.6L279.7,67.2L278.2,63.7L279.2,64.3L280.2,65.9L283.7,66.9L287.3,66.4L288.6,66.9L290.9,64.7L289.1,64.4L287.7,62.4L284.5,61.1L284.1,60.0L278.4,56.6L277.5,55.6L277.3,55.2L277.3,54.9L277.4,54.6L276.8,54.6L276.4,54.3L276.2,54.5L276.0,54.4L275.8,52.9L278.3,52.6L279.7,52.7L280.6,51.9L279.3,50.3L276.5,51.4L274.9,49.5L272.7,49.6L272.3,49.1L270.5,49.9L269.8,49.0L268.4,49.2L267.7,50.3L266.1,49.5L264.6,50.8L262.0,50.2L261.8,51.8L260.1,51.9L260.3,53.1L258.8,53.8L257.8,58.1L254.6,60.5L253.6,62.3L250.4,62.3L248.9,63.7L245.9,62.9L243.6,60.7L241.5,61.7L238.0,59.7L235.9,60.4L235.0,61.1L234.6,63.3L231.9,64.4L232.3,66.5L231.3,68.4Z M272.1,83.8L272.4,84.0L272.2,83.7L272.1,83.8Z M272.4,82.6L272.3,83.0L272.4,83.0L272.8,83.5L272.4,82.6Z M273.0,83.0L272.6,82.7L272.6,83.0L273.0,83.0Z M273.4,83.2L273.2,82.7L272.9,82.7L273.4,83.2Z M272.2,82.4L272.2,82.1L271.7,81.9L271.6,81.6L271.3,81.5L271.7,82.8L272.9,83.9L272.9,83.7L272.6,83.6L272.2,82.7L272.2,82.4Z M272.4,82.2L272.9,82.7L272.8,82.4L272.4,82.2Z M273.0,82.5L272.9,81.8L272.3,82.1L272.7,82.3L273.0,82.5Z M271.7,81.5L271.6,81.7L272.1,82.1L272.3,82.1L271.7,81.5Z M272.2,81.9L272.9,81.8L272.4,81.5L272.3,81.5L272.1,81.7L272.2,81.9Z M273.8,81.6L273.2,81.5L273.8,81.8L273.8,81.6Z M272.7,81.5L271.4,81.0L271.2,81.0L271.6,81.5L272.5,81.5L273.4,81.9L273.1,81.5L272.7,81.5Z M273.0,81.3L272.6,81.2L273.0,81.5L273.0,81.3Z M273.4,80.8L272.3,80.9L272.3,81.1L272.7,81.1L273.0,81.3L273.3,81.3L273.4,80.8Z M273.7,80.5L272.9,80.6L272.9,80.8L273.3,80.7L273.6,80.7L273.7,80.5Z M273.7,79.6L274.1,79.1L273.2,80.0L273.7,79.6Z M273.2,80.0L274.1,78.9L273.8,78.6L273.2,80.0Z M273.1,79.4L273.6,78.6L273.4,78.4L273.3,78.9L273.0,79.0L272.8,79.1L273.1,79.4Z M273.3,82.7L273.7,83.2L274.2,83.3L274.2,83.1L273.8,83.0L273.6,82.7L273.3,82.7Z M275.0,82.8L273.0,82.6L273.6,82.7L273.8,82.9L275.0,82.8Z M274.0,82.1L273.5,81.8L273.3,82.1L274.0,82.1Z M273.8,81.3L273.9,81.7L274.4,81.5L273.8,81.3Z M274.2,80.2L274.2,81.2L274.6,80.4L274.2,80.2Z M274.5,80.0L274.7,79.3L272.7,80.5L274.5,80.0Z M276.6,54.0L276.7,53.7L276.1,53.9L276.1,54.4L276.3,54.2L277.1,54.4L276.6,54.2L276.6,54.0Z M277.1,53.5L276.3,53.0L276.3,53.8L277.1,53.5Z M276.7,52.9L276.3,52.9L276.7,53.1L276.7,52.9Z M279.0,65.0L279.2,64.7L278.8,64.3L279.0,65.0Z M277.9,55.7L277.4,55.4L277.8,55.8L277.9,55.7Z M277.6,55.2L277.6,54.7L277.3,55.0L277.6,55.2Z M278.4,54.3L277.5,53.8L277.2,54.5L278.4,54.3Z M277.2,54.3L277.1,53.6L276.9,54.0L276.6,54.2L277.2,54.3Z M277.5,53.6L278.3,53.5L278.0,53.3L277.8,53.3L277.5,53.6Z M278.8,53.6L277.8,53.1L277.6,53.0L277.4,52.8L277.1,52.9L277.2,53.5L277.9,53.2L278.8,53.6Z M277.6,53.0L278.0,52.9L277.6,52.8L277.6,53.0Z M278.2,52.9L278.6,53.0L278.3,52.6L278.2,52.9Z M279.7,67.7L279.4,67.6L279.5,67.8L279.7,67.7Z M285.2,60.4L285.0,60.9L285.4,61.0L285.2,60.4Z M285.7,53.3L285.4,53.1L285.4,53.3L285.7,53.3Z" fill="#C4482E" stroke="#FDFBF6" stroke-width="0.9"/><path d="M174.6,153.6L173.0,153.3L175.9,154.2L175.9,154.0L175.6,154.0L174.9,153.6L174.6,153.6Z M173.1,153.1L173.7,153.0L174.2,153.5L175.0,153.5L175.4,153.8L178.7,153.4L187.0,155.3L188.3,153.1L190.0,152.8L190.1,153.4L192.1,151.8L192.6,154.1L196.0,154.6L196.0,158.0L197.3,158.6L197.9,157.1L199.8,157.1L200.3,155.6L201.9,155.2L201.7,153.8L200.6,153.3L200.2,148.9L203.7,150.0L203.7,148.9L205.6,147.7L205.2,145.4L206.5,143.8L204.2,142.4L202.9,143.2L200.3,142.8L199.0,140.4L197.3,140.2L195.2,140.8L193.2,143.8L193.0,145.6L192.2,145.8L190.6,145.9L189.0,144.7L186.6,145.5L181.2,144.1L178.9,145.0L176.5,144.6L176.1,143.8L174.7,144.5L173.4,144.1L172.7,147.4L170.3,148.0L170.2,149.2L171.6,149.9L173.1,153.1Z M192.4,134.6L191.7,134.5L191.9,134.9L192.4,134.6Z M192.5,133.8L192.1,134.1L192.4,134.3L192.5,133.8Z" fill="#E5D5BF" stroke="#F6F2E9" stroke-width="0.55"/><path d="M372.8,99.8L371.5,97.3L371.8,95.7L370.9,95.2L370.5,97.6L371.8,99.9L372.8,99.8Z M353.5,95.9L353.1,96.0L353.3,96.1L353.5,95.9Z M353.0,95.1L352.3,95.4L353.0,95.8L353.0,95.1Z M365.3,94.9L371.0,94.8L375.7,93.8L365.1,93.2L364.2,93.7L365.3,94.9Z M353.9,95.7L358.8,94.3L363.9,94.3L364.1,93.2L363.2,92.6L362.5,93.2L361.9,92.2L361.2,93.1L356.6,91.8L353.4,92.0L352.7,94.3L353.9,95.7Z M352.2,92.8L352.3,93.2L352.4,93.2L352.2,92.8Z M377.2,93.4L376.2,93.6L377.2,93.8L377.2,93.4Z M384.2,77.4L383.9,78.0L384.5,77.7L384.2,77.4Z M384.5,77.4L384.9,77.5L385.3,77.0L384.5,77.4Z M376.1,61.6L376.7,61.6L376.3,61.3L376.1,61.6Z M385.4,82.7L387.4,83.1L386.1,81.2L385.4,82.7Z M386.1,80.3L386.8,78.1L385.2,77.7L384.9,80.0L386.1,80.3Z M386.3,75.9L386.5,76.4L386.7,75.9L386.3,75.9Z M388.1,90.6L387.9,90.3L387.9,90.6L388.1,90.6Z M387.3,89.8L387.9,89.0L386.7,89.5L387.3,89.8Z M388.4,87.5L388.5,86.9L388.2,86.9L388.4,87.5Z M387.3,81.4L387.7,81.8L388.3,81.6L387.3,81.4Z M387.9,71.4L388.3,72.2L388.6,71.5L387.9,71.4Z M388.1,70.7L388.4,70.3L388.0,70.3L388.1,70.7Z M388.2,68.8L388.8,67.8L388.2,67.4L387.7,68.2L388.2,68.8Z M387.2,67.4L388.0,67.0L387.2,66.3L386.9,66.8L387.2,67.4Z M387.0,66.0L387.3,65.9L387.1,65.8L387.0,66.0Z M388.6,75.3L388.9,74.3L388.4,73.7L388.2,74.9L388.6,75.3Z M389.6,57.6L389.4,57.9L389.7,57.9L389.6,57.6Z M390.1,94.0L390.8,93.9L390.8,93.6L390.1,94.0Z M389.3,88.0L391.2,88.2L391.5,87.6L389.4,87.1L389.3,88.0Z M386.9,79.9L389.0,81.5L389.0,83.5L390.8,82.6L392.3,83.9L393.9,82.9L390.4,81.4L391.5,79.8L390.1,78.3L388.8,79.3L387.3,78.6L386.9,79.9Z M392.1,78.4L392.0,78.8L392.2,78.9L392.1,78.4Z M388.9,92.3L395.3,92.6L397.0,91.7L390.9,88.6L388.5,89.7L388.1,91.6L388.9,92.3Z M392.9,52.4L392.3,52.0L392.4,52.5L392.9,52.4Z M388.4,64.5L389.3,64.5L389.2,66.0L390.9,66.8L389.6,69.5L390.7,71.4L392.0,71.9L391.4,77.8L393.5,78.8L395.2,82.0L399.9,84.2L395.6,79.3L393.8,75.1L393.6,71.9L394.1,70.5L396.0,70.2L405.1,72.6L402.9,71.7L402.9,69.5L398.7,68.4L397.3,67.1L403.0,64.2L403.4,59.1L400.5,59.3L397.0,61.2L396.1,62.3L397.3,63.2L394.9,64.0L393.7,66.7L391.2,66.2L391.0,64.7L393.9,63.4L395.2,61.7L395.2,57.4L393.2,56.3L395.8,53.0L394.8,52.6L390.1,57.2L388.2,62.5L388.4,64.5Z M397.0,51.8L397.2,51.0L397.0,50.5L396.5,51.4L397.0,51.8Z M399.2,91.8L398.7,91.5L398.5,91.8L399.2,91.8Z M398.8,84.6L398.9,85.4L399.7,85.6L399.9,85.4L398.8,84.6Z M399.2,86.5L399.9,86.2L399.1,86.1L399.2,86.5Z M397.3,51.9L398.5,54.4L401.1,54.1L403.0,49.6L401.6,48.2L397.3,51.9Z M413.2,76.8L411.3,75.3L409.9,74.6L412.8,77.3L413.2,76.8Z M413.6,75.7L413.6,75.1L413.4,75.2L413.6,75.7Z M417.1,71.8L416.9,72.3L417.3,72.2L417.1,71.8Z M404.8,69.7L404.4,69.4L405.0,70.1L404.8,69.7Z" fill="#DDD7C9" stroke="#F6F2E9" stroke-width="0.55"/><path d="M172.5,92.4L171.9,92.4L172.1,92.6L172.5,92.4Z M174.8,91.0L173.0,91.1L173.4,92.0L174.9,91.8L174.8,91.0Z M172.2,67.5L171.8,67.0L172.0,67.5L172.2,67.5Z M178.5,87.4L178.0,87.3L178.0,87.7L178.5,87.4Z M177.2,77.2L176.0,77.4L176.4,78.5L176.3,77.8L176.9,77.5L177.3,77.4L177.6,77.3L177.3,77.2L177.2,77.2Z M177.2,77.0L176.4,77.0L177.2,77.2L177.2,77.0Z M177.2,77.0L176.9,76.6L176.8,76.8L177.2,77.0Z M176.7,76.8L176.7,76.3L176.4,76.4L176.7,76.8Z M177.5,76.5L177.3,75.7L177.4,77.1L177.5,76.5Z M180.0,84.6L179.2,84.0L179.1,84.2L178.9,84.3L180.0,84.6Z M180.3,84.2L179.8,84.1L180.2,84.4L180.3,84.2Z M178.2,81.8L178.8,84.2L179.2,84.0L180.3,83.8L181.8,84.1L183.3,85.4L183.4,85.1L183.7,85.0L183.7,84.4L184.0,84.3L183.7,84.0L183.6,83.6L183.2,83.5L181.8,82.8L181.8,82.7L180.7,82.8L178.2,81.8Z M181.6,82.5L181.0,82.2L180.9,82.5L181.6,82.5Z M181.0,82.2L180.3,82.0L180.9,82.4L181.0,82.2Z M181.3,81.6L181.2,82.2L182.1,82.0L182.1,81.7L181.7,81.7L181.3,81.6Z M179.8,81.4L180.0,81.9L180.5,81.8L179.8,81.4Z M180.9,81.7L180.3,81.6L180.8,81.9L180.9,81.7Z M188.3,103.0L188.1,102.3L187.4,103.0L188.3,103.0Z M181.2,88.4L184.4,86.7L184.1,85.4L183.7,85.1L183.3,85.4L181.0,85.0L179.7,87.9L181.2,88.4Z M182.3,82.7L181.9,82.8L182.3,82.9L182.3,83.0L182.7,83.1L182.6,82.7L182.3,82.7Z M183.4,82.4L182.9,82.4L182.6,82.5L182.4,82.7L183.4,82.4Z M182.1,82.4L182.3,82.6L182.4,82.5L182.1,82.4Z M183.0,82.2L182.3,82.2L182.4,82.5L182.8,82.5L183.0,82.4L183.0,82.2Z M183.1,82.1L183.0,82.0L182.4,82.1L182.3,82.2L182.0,82.1L181.9,82.3L183.1,82.1Z M189.2,104.5L188.6,104.6L188.9,104.7L189.2,104.5Z M235.5,60.7L232.9,60.3L228.9,62.7L227.8,61.6L226.6,62.0L222.7,60.4L221.4,60.8L222.0,59.2L215.7,59.0L212.5,60.3L211.7,63.5L209.3,63.7L207.9,65.1L206.2,64.5L204.5,65.3L204.1,64.6L201.2,64.0L193.3,66.3L191.5,64.9L190.1,64.9L189.1,63.1L187.7,62.8L186.5,60.8L185.0,60.6L183.0,58.6L183.3,57.0L182.1,56.9L181.6,55.5L182.5,54.9L182.6,54.1L182.2,54.8L179.3,55.3L178.3,58.2L176.1,59.6L175.1,63.0L174.2,63.3L175.1,65.1L173.5,66.8L174.5,68.7L174.4,71.6L176.4,72.5L177.6,74.5L177.6,77.3L176.4,77.9L176.9,80.6L178.3,81.2L179.7,81.0L182.1,81.7L182.2,82.1L182.8,82.0L183.1,82.0L183.4,82.4L182.7,83.2L183.6,83.5L184.1,84.3L183.8,85.1L186.2,86.5L185.8,87.3L187.7,89.1L187.3,92.0L185.8,93.7L188.1,95.3L187.9,97.9L189.9,105.1L190.4,105.5L193.4,104.0L194.4,106.0L200.2,103.0L199.8,98.8L198.8,97.7L199.7,95.3L197.9,94.1L198.8,92.9L198.4,91.9L197.5,92.3L197.0,91.6L204.8,87.4L205.9,84.9L211.0,82.2L212.1,82.5L212.5,81.3L213.6,82.4L216.5,82.2L223.1,79.7L224.1,80.2L224.7,79.4L224.2,78.5L226.7,75.7L226.4,73.9L224.9,72.6L226.8,72.4L231.2,69.1L232.3,66.5L231.9,64.4L234.6,63.3L235.5,60.7Z" fill="#E5D5BF" stroke="#F6F2E9" stroke-width="0.55"/><path d="M145.3,146.1L146.9,146.1L144.9,149.1L146.7,150.4L157.3,151.4L162.0,153.8L167.8,154.6L169.5,154.3L169.8,153.4L173.1,153.1L171.6,149.9L170.2,149.2L170.3,148.0L172.7,147.4L173.5,143.6L172.5,144.4L170.7,143.8L170.0,141.0L168.0,138.8L166.2,138.5L164.9,139.4L162.6,138.0L160.1,138.5L157.7,137.6L156.2,135.8L152.3,135.3L151.0,139.9L150.0,139.3L145.6,139.6L145.6,143.0L146.7,143.9L145.3,146.1Z" fill="#DF8663" stroke="#F6F2E9" stroke-width="0.55"/>
+  <line x1="191.8" y1="155.2" x2="177.8" y2="173.2" stroke="#A2341E" stroke-width="1.3"/><circle cx="191.8" cy="155.2" r="2.6" fill="#FDFBF6" stroke="#A2341E" stroke-width="1.4"/><circle cx="177.8" cy="173.2" r="9.5" fill="#A2341E" stroke="#FDFBF6" stroke-width="1.6"/><text x="177.8" y="176.9" text-anchor="middle" fill="#FDFBF6" font-size="10.5" font-weight="900">1</text><line x1="123.9" y1="64.4" x2="121.9" y2="40.4" stroke="#0F213B" stroke-width="1.3"/><circle cx="123.9" cy="64.4" r="2.6" fill="#FDFBF6" stroke="#0F213B" stroke-width="1.4"/><circle cx="121.9" cy="40.4" r="9.5" fill="#0F213B" stroke="#FDFBF6" stroke-width="1.6"/><text x="121.9" y="44.1" text-anchor="middle" fill="#FDFBF6" font-size="10.5" font-weight="900">2</text><line x1="249.9" y1="104.1" x2="263.9" y2="125.1" stroke="#A2341E" stroke-width="1.3"/><circle cx="249.9" cy="104.1" r="2.6" fill="#FDFBF6" stroke="#A2341E" stroke-width="1.4"/><circle cx="263.9" cy="125.1" r="9.5" fill="#A2341E" stroke="#FDFBF6" stroke-width="1.6"/><text x="263.9" y="128.8" text-anchor="middle" fill="#FDFBF6" font-size="10.5" font-weight="900">3</text><line x1="262.1" y1="70.0" x2="284.1" y2="54.0" stroke="#0F213B" stroke-width="1.3"/><circle cx="262.1" cy="70.0" r="2.6" fill="#FDFBF6" stroke="#0F213B" stroke-width="1.4"/><circle cx="284.1" cy="54.0" r="9.5" fill="#0F213B" stroke="#FDFBF6" stroke-width="1.6"/><text x="284.1" y="57.7" text-anchor="middle" fill="#FDFBF6" font-size="10.5" font-weight="900">4</text><line x1="326.8" y1="116.3" x2="348.8" y2="128.3" stroke="#0F213B" stroke-width="1.3"/><circle cx="326.8" cy="116.3" r="2.6" fill="#FDFBF6" stroke="#0F213B" stroke-width="1.4"/><circle cx="348.8" cy="128.3" r="9.5" fill="#0F213B" stroke="#FDFBF6" stroke-width="1.6"/><text x="348.8" y="132.0" text-anchor="middle" fill="#FDFBF6" font-size="10.5" font-weight="900">5</text><line x1="75.9" y1="83.2" x2="51.9" y2="97.2" stroke="#0F213B" stroke-width="1.3"/><circle cx="75.9" cy="83.2" r="2.6" fill="#FDFBF6" stroke="#0F213B" stroke-width="1.4"/><circle cx="51.9" cy="97.2" r="9.5" fill="#0F213B" stroke="#FDFBF6" stroke-width="1.6"/><text x="51.9" y="100.9" text-anchor="middle" fill="#FDFBF6" font-size="10.5" font-weight="900">6</text><line x1="269.6" y1="163.1" x2="283.6" y2="145.1" stroke="#A2341E" stroke-width="1.3"/><circle cx="269.6" cy="163.1" r="2.6" fill="#FDFBF6" stroke="#A2341E" stroke-width="1.4"/><circle cx="283.6" cy="145.1" r="9.5" fill="#A2341E" stroke="#FDFBF6" stroke-width="1.6"/><text x="283.6" y="148.8" text-anchor="middle" fill="#FDFBF6" font-size="10.5" font-weight="900">7</text><line x1="226.2" y1="90.8" x2="202.2" y2="72.8" stroke="#0F213B" stroke-width="1.3"/><circle cx="226.2" cy="90.8" r="2.6" fill="#FDFBF6" stroke="#0F213B" stroke-width="1.4"/><circle cx="202.2" cy="72.8" r="9.5" fill="#0F213B" stroke="#FDFBF6" stroke-width="1.6"/><text x="202.2" y="76.5" text-anchor="middle" fill="#FDFBF6" font-size="10.5" font-weight="900">8</text>
+  
+    <line x1="12" y1="196" x2="548" y2="196" stroke="#DDD5C5" stroke-width="1"/>
+    <g transform="translate(12, 204)">
+      <text x="0" y="9" fill="#4A5568" font-size="9.2" font-weight="700">Indeks IKDL:</text>
+      <rect x="64" y="0" width="16" height="10" rx="2" fill="#DDD7C9"/><text x="83" y="9" fill="#5A6678" font-size="8.6">Rendah</text>
+      <rect x="120" y="0" width="16" height="10" rx="2" fill="#EBB99A"/>
+      <rect x="138" y="0" width="16" height="10" rx="2" fill="#DF8663"/>
+      <rect x="156" y="0" width="16" height="10" rx="2" fill="#C4482E"/>
+      <rect x="174" y="0" width="16" height="10" rx="2" fill="#8F1D14"/><text x="194" y="9" fill="#8F1D14" font-size="8.6" font-weight="800">Tinggi (0,60)</text>
+
+      <circle cx="290" cy="5" r="5" fill="#A2341E"/><text x="299" y="9" fill="#A2341E" font-size="8.8" font-weight="800">Kerentanan tinggi (T3)</text>
+      <circle cx="422" cy="5" r="5" fill="#0F213B"/><text x="431" y="9" fill="#0F213B" font-size="8.8" font-weight="800">Paparan tinggi (T2)</text>
+    </g>
+</svg></div>
+
+        <div class="p2-grid">
+          
+        <div class="p2-row">
+          <span class="p2-rank" style="background:#A2341E">1</span>
+          <span class="p2-name">DI Yogyakarta</span>
+          <div class="p2-bar-bg"><div class="p2-bar-fill" style="width:100.0%;background:#C4482E"></div></div>
+          <span class="p2-val" style="color:#C4482E">0,60</span>
+        </div>
+        <div class="p2-row">
+          <span class="p2-rank" style="background:#0F213B">2</span>
+          <span class="p2-name">Kepulauan Riau</span>
+          <div class="p2-bar-bg"><div class="p2-bar-fill" style="width:98.6%;background:#0F213B"></div></div>
+          <span class="p2-val" style="color:#0F213B">0,59</span>
+        </div>
+        <div class="p2-row">
+          <span class="p2-rank" style="background:#A2341E">3</span>
+          <span class="p2-name">Kalimantan Selatan</span>
+          <div class="p2-bar-bg"><div class="p2-bar-fill" style="width:92.3%;background:#C4482E"></div></div>
+          <span class="p2-val" style="color:#C4482E">0,55</span>
+        </div>
+        <div class="p2-row">
+          <span class="p2-rank" style="background:#0F213B">4</span>
+          <span class="p2-name">Kalimantan Timur</span>
+          <div class="p2-bar-bg"><div class="p2-bar-fill" style="width:89.8%;background:#0F213B"></div></div>
+          <span class="p2-val" style="color:#0F213B">0,54</span>
+        </div>
+        <div class="p2-row">
+          <span class="p2-rank" style="background:#0F213B">5</span>
+          <span class="p2-name">Sulawesi Tenggara</span>
+          <div class="p2-bar-bg"><div class="p2-bar-fill" style="width:86.9%;background:#0F213B"></div></div>
+          <span class="p2-val" style="color:#0F213B">0,52</span>
+        </div>
+        <div class="p2-row">
+          <span class="p2-rank" style="background:#0F213B">6</span>
+          <span class="p2-name">Sumatera Barat</span>
+          <div class="p2-bar-bg"><div class="p2-bar-fill" style="width:85.4%;background:#0F213B"></div></div>
+          <span class="p2-val" style="color:#0F213B">0,51</span>
+        </div>
+        <div class="p2-row">
+          <span class="p2-rank" style="background:#A2341E">7</span>
+          <span class="p2-name">Nusa Tenggara Barat</span>
+          <div class="p2-bar-bg"><div class="p2-bar-fill" style="width:84.4%;background:#C4482E"></div></div>
+          <span class="p2-val" style="color:#C4482E">0,51</span>
+        </div>
+        <div class="p2-row">
+          <span class="p2-rank" style="background:#0F213B">8</span>
+          <span class="p2-name">Kalimantan Tengah</span>
+          <div class="p2-bar-bg"><div class="p2-bar-fill" style="width:84.3%;background:#0F213B"></div></div>
+          <span class="p2-val" style="color:#0F213B">0,51</span>
+        </div>
+        </div>
+
+        <div class="p2-tip-note">
+          Tiga provinsi bertanda terakota (DIY, Kalsel, NTB) masuk tipologi kerentanan tinggi (rata-rata lansia tinggal sendiri 7,8%). Autokorelasi spasial lemah (Moran's I = 0,10; p = 0,07).
+        </div>
+
+        <div class="card-foot">Indeks = √(paparan × kerentanan) · Simulasi Monte Carlo 5.000× · K-Means k = 3 · BPS Susenas 2025.</div>
+      </article>
+
+      <!-- P3 -->
+      <article class="card">
+        <div>
+          <h2 class="card-title">Mereka sendiri minta dilindungi</h2>
+          <p class="card-copy" style="margin-top:6px">Lansia tahu apa yang mereka butuhkan. Soal fitur keamanan terpenting, generasi yang lebih tua cenderung memilih fitur anti-penipuan: 23,2% pada Gen Z dan 28,9% pada generasi tertua.</p>
+        </div>
+
+        <div class="chart-wrap"><svg viewBox="0 0 310 268" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Avenir Next, Helvetica Neue, sans-serif">
+  <line x1="32" y1="228.0" x2="298" y2="228.0" stroke="#0F213B" stroke-width="1.2" /><text x="26" y="231.5" text-anchor="end" fill="#5A6678" font-size="10" font-weight="600">0%</text><line x1="32" y1="172.6" x2="298" y2="172.6" stroke="#DED7C8" stroke-width="0.9" stroke-dasharray="3 3"/><text x="26" y="176.1" text-anchor="end" fill="#5A6678" font-size="10" font-weight="600">10%</text><line x1="32" y1="117.1" x2="298" y2="117.1" stroke="#DED7C8" stroke-width="0.9" stroke-dasharray="3 3"/><text x="26" y="120.6" text-anchor="end" fill="#5A6678" font-size="10" font-weight="600">20%</text><line x1="32" y1="61.7" x2="298" y2="61.7" stroke="#DED7C8" stroke-width="0.9" stroke-dasharray="3 3"/><text x="26" y="65.2" text-anchor="end" fill="#5A6678" font-size="10" font-weight="600">30%</text><rect x="42.1" y="99.4" width="33.0" height="128.6" rx="5" fill="#A7B0BC"/><text x="58.6" y="91.4" text-anchor="middle" fill="#374458" font-size="12" font-weight="700">23,2%</text><text x="58.6" y="244.0" text-anchor="middle" fill="#374458" font-size="10.8" font-weight="700">Gen Z</text><rect x="95.3" y="97.2" width="33.0" height="130.8" rx="5" fill="#A7B0BC"/><text x="111.8" y="89.2" text-anchor="middle" fill="#374458" font-size="12" font-weight="700">23,6%</text><text x="111.8" y="244.0" text-anchor="middle" fill="#374458" font-size="10.8" font-weight="700">Milenial</text><rect x="148.5" y="91.1" width="33.0" height="136.9" rx="5" fill="#A7B0BC"/><text x="165.0" y="83.1" text-anchor="middle" fill="#374458" font-size="12" font-weight="700">24,7%</text><text x="165.0" y="244.0" text-anchor="middle" fill="#374458" font-size="10.8" font-weight="700">Gen X</text><rect x="201.7" y="83.3" width="33.0" height="144.7" rx="5" fill="#C4482E"/><text x="218.2" y="75.3" text-anchor="middle" fill="#A2341E" font-size="12" font-weight="900">26,1%</text><text x="218.2" y="244.0" text-anchor="middle" fill="#A2341E" font-size="10.8" font-weight="800">Boomer</text><rect x="254.9" y="67.8" width="33.0" height="160.2" rx="5" fill="#C4482E"/><text x="271.4" y="59.8" text-anchor="middle" fill="#A2341E" font-size="12" font-weight="900">28,9%</text><text x="271.4" y="244.0" text-anchor="middle" fill="#A2341E" font-size="10.8" font-weight="800">Pre-</text><text x="271.4" y="257.0" text-anchor="middle" fill="#A2341E" font-size="10.8" font-weight="800">Boomer</text><line x1="58.6" y1="73.4" x2="265.4" y2="43.8" stroke="#C4482E" stroke-width="1.6" stroke-dasharray="4 3"/><polygon points="271.4,41.8 261.4,39.8 264.4,47.8" fill="#C4482E"/><rect x="117.0" y="36.6" width="72" height="18" rx="9" fill="#F8E5DF" stroke="#C4482E" stroke-width="0.9"/><text x="153.0" y="49.1" text-anchor="middle" fill="#A2341E" font-size="10" font-weight="800">+5,7 poin</text>
+</svg></div>
+
+        <div class="p3-note">
+          Persentase responden yang memilih fitur anti-penipuan sebagai yang terpenting. Uji tren Cochran–Armitage (p = 0,08): kecenderungan naik, belum signifikan pada 5%.
+        </div>
+
+        <div class="card-foot">APJII, Survei Penetrasi Internet 2026.</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ==================== ZONE 4: SOLUSI & KESIMPULAN (37%) ==================== -->
+  <section class="solusi-zone">
+    <div class="zone-head">
+      <span class="zone-pill solusi">03 · Solusi dan Kesimpulan</span>
+      <span class="zone-bridge">Perlindungan paling dekat dimulai dari rumah, lalu diperkuat komunitas, perbankan, platform, dan negara.</span>
+    </div>
+
+    <div class="solusi-split">
+      <!-- S-A: Kartu Keluarga -->
+      <div class="family-card">
+        <div class="family-inner">
+          <div class="family-head">
+            <h2 class="family-title">Kartu keluarga</h2>
+            <span class="save-pill">Simpan, lalu kirim ke grup keluarga</span>
+          </div>
+
+          <div class="steps-grid">
+            <div class="step-box">
+              <div class="step-top">
+                <span class="step-circle">1</span>
+                <span class="step-label">Stop dulu.</span>
+              </div>
+              <p class="step-text">Ada telepon atau video keluarga minta uang? Tahan lima menit, jangan langsung transfer.</p>
+            </div>
+            <div class="step-box">
+              <div class="step-top">
+                <span class="step-circle">2</span>
+                <span class="step-label">Telepon balik.</span>
+              </div>
+              <p class="step-text">Tutup panggilan itu, hubungi nomor asli di kontak.</p>
+            </div>
+            <div class="step-box">
+              <div class="step-top">
+                <span class="step-circle">3</span>
+                <span class="step-label">Tanya keluarga lain.</span>
+              </div>
+              <p class="step-text">Pastikan kabar itu ke anak atau saudara.</p>
+            </div>
+          </div>
+
+          <div class="setup-grid">
+            <div class="setup-box">
+              <div class="setup-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F6F2E9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M10.85 12.15L19 4"/><path d="M18 5l2 2"/><path d="M15 8l2 2"/></svg>
+              </div>
+              <p class="setup-body"><b>Kata sandi keluarga:</b> sepakati satu kata yang hanya keluarga tahu, tanyakan saat ada telepon darurat.</p>
+            </div>
+            <div class="setup-box">
+              <div class="setup-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F6F2E9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+              </div>
+              <p class="setup-body"><b>Setelan HP aman:</b> matikan unduh otomatis WhatsApp dari nomor asing, aktifkan pemblokir spam, dan pasang batas transfer harian.</p>
+            </div>
+          </div>
+
+          <div class="lansia-banner">
+            <span class="lansia-kicker">Pesan untuk lansia · Baca dan ingat</span>
+            <p class="lansia-quote">Ada yang minta uang lewat telepon atau video? Tutup dulu, lalu telepon anak atau cucu.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- S-B: Peran Sistem -->
+      <div class="system-panel">
+        <div class="system-head">
+          <h2 class="system-title">Keluarga tidak bisa sendirian</h2>
+          <p class="system-sub">Empat lapis dukungan sistem untuk mengejar laju adopsi digital lansia</p>
+        </div>
+
+        <div class="actor-list">
+          <div class="actor-card" style="border-left-color:#C4482E">
+            <div class="actor-icon" style="background:#F8E5DF">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A2341E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div class="actor-content">
+              <span class="actor-name">Posyandu Lansia &amp; PKK</span>
+              <p class="actor-desc">Gelar simulasi 10–15 menit di 8 provinsi prioritas, utamakan lansia yang tinggal sendiri.</p>
+            </div>
+          </div>
+
+          <div class="actor-card" style="border-left-color:#0F213B">
+            <div class="actor-icon" style="background:#E6ECF4">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F213B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M3 10h18"/><path d="M5 6l7-3 7 3"/><path d="M6 10v11"/><path d="M10 10v11"/><path d="M14 10v11"/><path d="M18 10v11"/></svg>
+            </div>
+            <div class="actor-content">
+              <span class="actor-name">OJK &amp; bank</span>
+              <p class="actor-desc">Beri edukasi risiko saat lansia membuka rekening, sediakan kontak tepercaya, dan terapkan jeda transfer pertama.</p>
+            </div>
+          </div>
+
+          <div class="actor-card" style="border-left-color:#C98A2B">
+            <div class="actor-icon" style="background:#F6ECD9">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A6312" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <div class="actor-content">
+              <span class="actor-name">Platform &amp; Komdigi</span>
+              <p class="actor-desc">Percepat label konten AI berbahasa Indonesia dan perketat verifikasi pengiklan layanan keuangan.</p>
+            </div>
+          </div>
+
+          <div class="actor-card" style="border-left-color:#0E6359">
+            <div class="actor-icon" style="background:#E3F1EE">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E6359" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="actor-content">
+              <span class="actor-name">IASC &amp; Polri</span>
+              <p class="actor-desc">Buka layanan lapor telepon dengan operator manusia dan percepat blokir; baru 22,2% dana yang diblokir dikembalikan†.</p>
+              <div class="mini-gauge">
+                <div class="mini-gauge-bg"><div class="mini-gauge-fill"></div></div>
+                <span class="mini-gauge-lbl">22,2% dana blokir kembali</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- S-C: Penutup -->
+    <div class="closing-band">
+      <p class="closing-text">Lansia sudah melangkah ke dunia digital. <span class="hi">Sekarang giliran kita hadir dan menjaga mereka tetap aman.</span></p>
+      <div class="closing-mark">Yang terlambat<br>bukan mereka.</div>
+    </div>
+
+    <!-- S-D: Footer -->
+    <footer class="footer">
+      <div class="sdg-group">
+        <div class="sdg-pill sdg-10"><span class="s-top">SDG</span><span class="s-num">10</span></div>
+        <div class="sdg-pill sdg-16"><span class="s-top">SDG</span><span class="s-num">16</span></div>
+        <div class="sdg-pill sdg-4"><span class="s-top">SDG</span><span class="s-num">4</span></div>
+      </div>
+      <div class="footer-sources">
+        <b>Sumber data:</b> BPS (Statistik Penduduk Lanjut Usia 2021–2025; Statistik Telekomunikasi 2025) · OJK–LPS–BPS (SNLIK 2024–2026) · APJII (Survei Penetrasi Internet 2026) · Google Trends Indonesia (diakses 18 Des 2026) · †OJK-IASC dan GASA 2026 via rilis media. Catatan: belum ada data terbuka yang menyilangkan usia korban dengan modus deepfake, sehingga poster ini tidak mengklaim lansia sebagai mayoritas korban.
+      </div>
+      <div class="footer-id">
+        <span class="tid">[NOMOR TIM]</span>
+        <span class="evt">KIS ANAVA #21 UGM</span>
+      </div>
+    </footer>
+  </section>
+
+</div>
+</body>
+</html>

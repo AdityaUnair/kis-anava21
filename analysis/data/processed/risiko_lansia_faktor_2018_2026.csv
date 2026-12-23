@@ -1,0 +1,10 @@
+,target,paparan_lansia,paparan_penduduk,ancaman_AI,sumber_paparan_lansia,sumber_paparan_penduduk
+2018,1.31,7.0327,46.5921,0.0212,backcast,backcast
+2019,1.1,9.0347,51.5806,0.0814,backcast,backcast
+2020,0.97,11.5327,56.4926,0.1071,backcast,backcast
+2021,0.79,14.1,61.2276,0.1583,BPS,backcast
+2022,0.48,19.42,66.48,0.1415,BPS,BPS Telekom
+2023,0.47,22.87,69.21,0.3595,BPS,BPS Telekom
+2024,0.47,26.42,72.78,0.6477,BPS,BPS Telekom
+2025,0.79,34.13,77.63,1.0,BPS,BPS Telekom
+2026,,38.86,79.86,1.1352,forecast,forecast

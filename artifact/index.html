@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Briefing tim KIS ANAVA 21</title>
+<meta name="claude:search" content="Briefing tim untuk Kompetisi Infografis Statistika ANAVA #21, dibuka dengan perbandingan bagian konsep 2–2.4 (subtema, judul, SDGs, solusi) terhadap guideline dan data, lalu ringkasan guideline penyisihan, hasil cek kesesuaian konsep, diagram konsep dan layout poster A3, perbandingan contoh analisis, serta data resmi dan usulan analisis tentang penipuan video AI terhadap lansia. Halaman laporan bergaya buletin dengan grafik garis, dumbbell, batang, dan daftar periksa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mut:light-dark(#5b6168,#9aa7a9);
+  --teal:light-dark(#0b5d63,#5cc0c5);--teal-l:light-dark(#e3f0f0,#12282b);--rule:light-dark(#d9dcdf,#26343a);
+  --warn:light-dark(#b13d1c,#ff8f6b);--warn-l:light-dark(#fbe9e3,#2c1a14);--soft:light-dark(#f4f6f7,#131d20)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));border-bottom:1px solid var(--rule)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2{font-family:"Libre Caslon Text",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,4.6vw,52px);max-width:22ch}
+h2{font-size:clamp(26px,3vw,36px);margin-bottom:8px}
+h3{font-size:17px;margin:22px 0 8px}
+p{margin:0 0 12px;max-width:70ch}
+.lead{font-size:18px;color:var(--mut);margin-top:14px}
+.mut{color:var(--mut)}.sm{font-size:13.5px}
+a{color:var(--teal)}
+.scroll{overflow-x:auto}
+nav.scroll{display:flex;gap:6px;padding:12px max(5vw,16px);border-bottom:1px solid var(--rule);background:var(--bg);white-space:nowrap}
+nav a{flex:none;text-decoration:none;font-size:14px;color:var(--ink);padding:8px 12px;border-radius:999px;border:1px solid var(--rule)}
+nav a:hover,nav a:focus-visible{border-color:var(--teal);color:var(--teal);outline:none}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+.hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+.figs{border-top:2px solid var(--ink)}
+.fig{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:12px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+.fig b{font-family:"Libre Caslon Text",Georgia,serif;font-size:26px;font-weight:700}
+.fig.w b{color:var(--warn)}
+.todo{margin:22px 0 0;padding:0;list-style:none;counter-reset:t}
+.todo li{position:relative;padding:10px 0 10px 40px;border-top:1px solid var(--rule)}
+.todo li::before{counter-increment:t;content:counter(t);position:absolute;left:0;top:9px;width:28px;height:28px;border-radius:50%;background:var(--teal);color:var(--bg);font-weight:700;font-size:14px;display:grid;place-items:center}
+.todo li.w::before{background:var(--warn)}
+/* timeline strip */
+.tl{margin-top:28px;position:relative}
+.tl .bar{position:relative;height:10px;background:var(--soft);border-radius:5px;margin:46px 0 54px}
+.tl .seg{position:absolute;top:0;height:100%;border-radius:5px}
+.tl .mk{position:absolute;top:-6px;width:2px;height:22px;background:var(--ink)}
+.tl .mk span{position:absolute;white-space:nowrap;font-size:13px;transform:translateX(-50%)}
+.tl .mk.up span{bottom:26px}.tl .mk.dn span{top:26px}
+.tl .mk.now{background:var(--warn);width:3px}.tl .mk.now span{color:var(--warn);font-weight:700}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.5vw,32px)}
+@media(max-width:820px){.grid2,.grid3{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--soft);border-radius:10px;padding:18px}
+.card h3{margin-top:0}
+.tag{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--teal-l);color:var(--teal);margin:0 4px 4px 0}
+.tag.w{background:var(--warn-l);color:var(--warn)}
+/* bars */
+.rows{display:grid;gap:8px;margin-top:10px}
+.row{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 3.6em;gap:10px;align-items:center;font-size:14.5px}
+.row .t{height:16px;background:var(--soft);border-radius:4px;overflow:hidden}
+.row .f{height:100%;background:var(--teal);border-radius:4px}
+.row .f.w{background:var(--warn)}
+.row .v{text-align:right;font-weight:600}
+@media(max-width:520px){.row{grid-template-columns:minmax(0,1fr) 3.4em}.row .t{grid-column:1/-1;grid-row:2}}
+/* table */
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;border-bottom:2px solid var(--ink)}
+td.ok{color:var(--teal);font-weight:600}td.no{color:var(--warn);font-weight:600}
+/* concept steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:14px 0}
+.steps div{background:var(--warn-l);padding:12px 14px 12px 22px;font-size:14px;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%)}
+.steps div:first-child{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%);padding-left:14px}
+.steps b{display:block;color:var(--warn)}
+@media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px}.steps div{clip-path:none!important;padding-left:14px;border-radius:6px}}
+.layers{display:grid;gap:6px;justify-items:center;margin-top:12px}
+.layers div{width:var(--w);padding:10px 14px;border-radius:8px;text-align:center;font-size:14px;background:var(--teal-l)}
+.layers div b{display:block}
+.layers div.c{background:var(--teal);color:var(--bg)}
+.layers div.c b{color:var(--bg)}
+@media(max-width:600px){.layers div{width:100%!important}}
+/* A3 mock */
+.a3box{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:700px){.a3box{grid-template-columns:minmax(0,1fr)}}
+.a3{aspect-ratio:29.7/42;max-width:300px;width:100%;border:2px solid var(--ink);display:flex;flex-direction:column;font-size:12.5px}
+.a3>div{padding:8px 10px;border-bottom:1px dashed var(--rule)}
+.a3 b{display:block;font-size:13px}
+.z4{display:flex;padding:0!important;flex-direction:column}
+.z4 .s{display:flex;flex:1}.z4 .s>div{padding:8px 10px}.z4 .s>div:first-child{flex:6;border-right:1px dashed var(--rule)}.z4 .s>div:last-child{flex:4}
+.z4 .ft{background:var(--ink);color:var(--bg);padding:4px 10px;font-size:12px}
+/* charts */
+.chart{width:100%;height:280px;display:block;color:var(--ink)}
+.db{display:grid;gap:12px;margin-top:12px}
+.dbr{display:grid;grid-template-columns:4.5em minmax(0,1fr) 4.2em;gap:10px;align-items:center;font-size:14px}
+.dbr .tr{position:relative;height:22px}
+.dbr .ln{position:absolute;top:10px;height:3px;background:var(--rule)}
+.dbr .dt{position:absolute;top:4px;width:14px;height:14px;border-radius:50%;margin-left:-7px}
+.dbr .a{background:var(--warn)}.dbr .b{background:var(--teal)}
+.dbr.hl{font-weight:700}.dbr.hl .ln{background:var(--warn);opacity:.5}
+.dbr .g{text-align:right;font-weight:600}
+.key{display:flex;gap:16px;flex-wrap:wrap;font-size:13.5px;margin-top:8px}
+.key i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.tiers{display:grid;gap:6px;margin-top:12px}
+.tier{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 14px;border-radius:6px;background:var(--teal-l);margin-inline:auto;width:var(--w)}
+.tier b{font-family:"Libre Caslon Text",Georgia,serif;font-size:22px}
+.tier.w{background:var(--warn-l)}.tier.w b{color:var(--warn)}
+@media(max-width:600px){.tier{width:100%!important}}
+.big{font-family:"Libre Caslon Text",Georgia,serif;font-size:clamp(40px,6vw,64px);line-height:1;color:var(--teal)}
+.big.w{color:var(--warn)}
+.vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+@media(max-width:820px){.vs{grid-template-columns:minmax(0,1fr)}}
+.vc{background:var(--bg);border-radius:10px;padding:18px 20px}
+.vc h3{margin:0 0 4px;font-size:18px}
+.vc .doc{font-size:14.5px;color:var(--mut);margin-bottom:10px}
+.vc dl{margin:0;display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px 12px;font-size:14.5px}
+.vc dt{font-weight:600}.vc dd{margin:0}
+.vc dd.w{color:var(--warn)}
+.vc .fix{margin-top:12px;padding-top:10px;border-top:1px solid var(--rule);font-size:14.5px}
+@media(max-width:460px){.vc dl{grid-template-columns:minmax(0,1fr)}.vc dt{margin-top:4px}}
+ul.clean{padding-left:18px;margin:6px 0}ul.clean li{margin:4px 0}
+details{margin-top:10px}summary{cursor:pointer;color:var(--teal);font-weight:600;min-height:44px;display:flex;align-items:center}
+.src{font-size:13.5px;color:var(--mut);columns:2 320px;column-gap:32px}
+.src li{break-inside:avoid;margin-bottom:6px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut);font-weight:400}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<section class="band" id="konsep24" style="background:var(--teal-l)">
+ <div class="in">
+  <p class="mut sm" style="margin-bottom:14px">Perbandingan bagian 2–2.4 Rangkuman Final Konsep dengan Guideline KIS dan data resmi</p>
+  <h1>Dua bagian konsep sudah kuat, dua perlu disesuaikan sebelum desain</h1>
+  <p class="lead">Setiap bagian dicek terhadap tiga hal: kriteria guideline mana yang dipengaruhinya, data apa yang mendukungnya, dan apa yang masih lemah. Kesimpulannya: subtema, angle, dan solusi didukung data. Subjudul belum mencakup modus suara, dan SDG 9 paling lemah kaitannya.</p>
+  <div class="vs" id="vs"></div>
+  <h3 style="margin-top:28px">Kaitan SDG di poster dengan data (bagian 2.3)</h3>
+  <div class="scroll"><table class="stack">
+   <thead><tr><th>SDG</th><th>Target di Doc</th><th>Data yang bisa jadi jangkar</th><th>Kekuatan kaitan</th></tr></thead>
+   <tbody id="sdg"></tbody></table></div>
+  <p class="sm mut" style="margin-top:10px">Guideline tidak mewajibkan SDG. SDG membantu kriteria Kesesuaian tema (15%) karena tema karya menyebut <i>sustainable national development</i>, asalkan setiap ikon punya angka yang menopangnya.</p>
+ </div>
+</section>
+
+<header class="band">
+ <div class="in hero">
+  <div>
+   <p class="mut sm" style="margin-bottom:14px">KIS ANAVA #21 · subtema Digital Transformation · status 18 Desember 2026</p>
+   <h2 style="font-size:clamp(30px,4vw,44px);max-width:22ch">Konsep kita sudah sesuai guideline, tapi analisis datanya masih perlu dihitung sendiri</h2>
+   <p class="lead">Aturan lomba di rangkuman tim hampir semuanya akurat (±90%), dan topik penipuan video AI terhadap lansia cocok dengan tema. Ada empat hal teknis yang harus beres sebelum desain final, dan Zona 2 butuh analisis yang kita kerjakan sendiri, bukan hanya kutipan angka.</p>
+   <ol class="todo">
+    <li class="w"><b>Daftar dan bayar Batch 1 sebelum 21 Des</b> (Rp 90.000). Nomor tim baru keluar setelah konfirmasi, dan semua nama file butuh nomor itu.</li>
+    <li class="w"><b>Tes ukuran file sejak draft pertama.</b> PNG A3 300 ppi (3508 × 4961 px) mudah melebihi batas ZIP 15 MB.</li>
+    <li><b>Unduh template panitia dulu</b>, lalu ukur area aman sebelum mengunci proporsi 4 zona.</li>
+    <li><b>Ganti Zona 2 jadi 4 analisis hitungan sendiri</b> (bagian Data di bawah), dan cek ulang angka Mafindo dan IMDI.</li>
+    <li><b>Tambah deskripsi ke 150–300 kata.</b> Draf sekarang sekitar 114 kata.</li>
+   </ol>
+  </div>
+  <aside>
+   <div class="figs">
+    <div class="fig w"><span>Batch 1 tutup</span><b>21 Des</b></div>
+    <div class="fig w"><span>Batas upload karya</span><b>6 Jan, 22.00</b></div>
+    <div class="fig"><span>Pengumuman 6 finalis</span><b>24 Jan</b></div>
+    <div class="fig"><span>Final luring FMIPA UGM</span><b>31 Jan</b></div>
+    <div class="fig"><span>Bobot visual + manfaat</span><b>50%</b></div>
+   </div>
+   <div class="tl" aria-label="Linimasa 5 Desember 2026 sampai 31 Januari 2027">
+    <div class="bar" id="tlbar"></div>
+   </div>
+  </aside>
+ </div>
+</header>
+
+<nav class="scroll" aria-label="Bagian">
+ <a href="#konsep24">Konsep 2–2.4</a><a href="#aturan">Aturan lomba</a><a href="#cek">Cek kesesuaian</a><a href="#konsep">Konsep &amp; layout</a><a href="#contoh">Contoh analisis</a><a href="#data">Data &amp; analisis</a><a href="#angka">Cek angka</a><a href="#sumber">Sumber</a>
+</nav>
+
+<!-- ATURAN -->
+<section class="band" id="aturan">
+ <div class="in">
+  <h2>Aturan inti: tiga berkas, satu ZIP, dinilai enam kriteria</h2>
+  <p class="mut">Tema karya: <i>Indonesia in Data: Towards Inclusive and Sustainable National Development</i>. Tema cabang ATLAS, tema besar SEAQUEST. Tim 2–3 mahasiswa D3/D4/S1 dari kampus yang sama.</p>
+  <div class="grid2" style="margin-top:20px">
+   <div>
+    <h3>Berkas penyisihan</h3>
+    <div class="scroll"><table class="stack">
+     <thead><tr><th>Berkas</th><th>Spesifikasi</th><th>Nama file</th></tr></thead>
+     <tbody>
+      <tr><td>Infografis</td><td>.png · A3 portrait 42 × 29,7 cm · 300 ppi · template panitia · wajib judul, nomor tim, sumber data</td><td>KIS_Karya_NomorTim_NamaTim</td></tr>
+      <tr><td>Deskripsi</td><td>.pdf · A4 · Times New Roman 12 · spasi 1,15 · justify · EYD · 150–300 kata (judul tidak dihitung)</td><td>KIS_Deskripsi_NomorTim_NamaTim</td></tr>
+      <tr><td>Orisinalitas</td><td>.pdf · template panitia · TTD ketua + meterai/e-meterai</td><td>KIS_Orisinalitas_NomorTim_NamaTim</td></tr>
+      <tr><td>Arsip</td><td>.zip/.rar · <b>maks. 15 MB</b> · upload oleh ketua via website atau formulir</td><td>KIS_NomorTim_NamaTim</td></tr>
+     </tbody></table></div>
+    <p class="sm mut" style="margin-top:10px">Setelah upload: unduh ulang untuk memastikan file tidak rusak, lalu konfirmasi WA ke narahubung teknis dengan format <b>Konfirmasi_KIS_NomorTim_NamaTim</b> + bukti. File rusak, terlambat, plagiat, atau mengandung SARA berarti diskualifikasi. Tidak sesuai ketentuan berarti pengurangan poin.</p>
+   </div>
+   <div>
+    <h3>Bobot penilaian penyisihan</h3>
+    <div class="rows" id="weights"></div>
+    <p class="sm mut" style="margin-top:12px">Top 15 diumumkan 18 Jan, lalu open like 18–21 Jan. Likes hanya untuk Favorite Infographic dan tidak memengaruhi kelolosan final. Enam skor juri tertinggi masuk final (presentasi 10 menit + tanya jawab 15 menit).</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- CEK -->
+<section class="band" id="cek">
+ <div class="in">
+  <h2>Hasil cek: tidak ada pelanggaran, tapi ada risiko nilai</h2>
+  <p class="mut">Rangkuman tim dicocokkan dengan Guideline Penyisihan (13 halaman). Typo guideline yang ditemukan tim ("18 Januari 2026" di hlm 11 dan "#20" di FAQ) memang benar ada.</p>
+  <div class="grid3" style="margin-top:20px">
+   <div class="card">
+    <h3><span class="tag w">Segera</span></h3>
+    <ul class="clean">
+     <li>Batch 1 tutup 21 Des (sisa 3 hari)</li>
+     <li>ZIP maks. 15 MB vs PNG A3 300 ppi yang besar</li>
+     <li>Draf deskripsi ±114 kata, minimal 150</li>
+     <li>Template panitia belum dihitung. Total zona sudah 95–102% kanvas</li>
+    </ul>
+   </div>
+   <div class="card">
+    <h3><span class="tag w">Risiko nilai</span></h3>
+    <ul class="clean">
+     <li><b>Analisis data 15%:</b> metode belum terlihat, semuanya masih kutipan</li>
+     <li><b>Visual 25%:</b> 5 grafik di Zona 2 terlalu padat untuk A3</li>
+     <li><b>Tema 15%:</b> sisi "sustainable/national development" belum tampak</li>
+     <li><b>Orisinalitas:</b> jangan pakai ilustrasi AI di poster anti-deepfake</li>
+     <li><b>Deskripsi:</b> belum menjelaskan "proses" pengolahan data</li>
+    </ul>
+   </div>
+   <div class="card">
+    <h3><span class="tag">Koreksi kecil di Doc</span></h3>
+    <ul class="clean">
+     <li>Upload bisa juga lewat <b>formulir pengiriman</b></li>
+     <li>TM tidak disebut "daring" di guideline</li>
+     <li>"Minimal 300 ppi" cukup ditulis 300 ppi</li>
+     <li>Tambahkan sanksi "pengurangan poin"</li>
+     <li>Akun IG harus <b>publik</b> (kalimat di Doc ambigu)</li>
+     <li>Kolom "fokus juri" diberi label tafsiran tim</li>
+    </ul>
+   </div>
+  </div>
+  <p class="sm" style="margin-top:16px"><span class="tag">Sudah sesuai</span> persyaratan peserta, biaya dan semua tanggal, format konfirmasi WA, spesifikasi dan penamaan berkas, bobot 6 kriteria, aturan likes, alur final, penghargaan, serta aturan anti-ecological-fallacy (nilai plus).</p>
+ </div>
+</section>
+
+<!-- KONSEP -->
+<section class="band" id="konsep">
+ <div class="in">
+  <h2>Konsep karya: lansia tidak tertinggal, perlindungannya yang terlambat</h2>
+  <p><b>Judul:</b> <i>Mereka Tidak Tertinggal, Kita yang Terlambat Melindungi</i>. Subjudul: <i>Melindungi Lansia dari Penipuan Video Palsu Buatan AI</i>. Angle <i>no victim blaming</i>: "hati di judul, otak di data". SDG di poster: 9, 10, 16.</p>
+
+  <h3>Rantai ancaman (isi Zona 3)</h3>
+  <div class="steps">
+   <div><b>1 · Akuisisi</b>Sampel wajah/suara diambil dari medsos dan voice note</div>
+   <div><b>2 · Distribusi</b>Dikirim lewat WhatsApp atau iklan medsos</div>
+   <div><b>3 · Tekanan emosi</b>Korban dibuat panik atau diiming-imingi, nalar dimatikan</div>
+   <div><b>4 · Eksekusi</b>Korban transfer dana, terjadi kerugian finansial</div>
+  </div>
+  <div class="grid2">
+   <p class="sm"><b>Modus A · Impersonasi tokoh otoritas</b> (pejabat, dokter, pemuka agama) untuk investasi bodong, bansos fiktif, obat palsu. Menurut OJK, ini modus AI terbanyak di IASC.</p>
+   <p class="sm"><b>Modus B · Kloning suara kerabat</b>: anak/cucu terdengar panik (kecelakaan, kasus hukum) lalu minta transfer darurat.</p>
+  </div>
+
+  <div class="grid2" style="margin-top:12px">
+   <div>
+    <h3>Solusi berlapis, dari sistem ke inti</h3>
+    <div class="layers">
+     <div style="--w:100%"><b>Regulator</b>Wajib label konten AI, blokir rekening lintas bank (IASC), call center manusia</div>
+     <div style="--w:90%"><b>Platform &amp; bank</b>Watermark AI, verifikasi iklan finansial, Trusted Contact, cooling-off 1–2 jam</div>
+     <div style="--w:80%"><b>Komunitas</b>Posyandu Lansia, PKK, RT/RW: simulasi 10–15 menit</div>
+     <div style="--w:70%" class="c"><b>Keluarga (sasaran primer)</b>Stop → Telepon balik → Tanya · Family Safe Word · Setelan "HP Aman"</div>
+     <div style="--w:58%"><b>Lansia</b>"Ada video/suara minta uang? Matikan, panggil anak/cucu."</div>
+    </div>
+   </div>
+   <div>
+    <h3>Cetak biru layout A3</h3>
+    <div class="a3box">
+     <div class="a3" aria-label="Sketsa poster A3 dengan empat zona">
+      <div style="flex:21;background:var(--soft)"><b>Zona 1 · Pembuka ~21%</b>Judul, ilustrasi, 2–3 angka makro</div>
+      <div style="flex:29;background:var(--teal-l)"><b>Zona 2 · Menyingkap jurang ~29%</b>4 grafik analisis (lihat bagian Data)</div>
+      <div style="flex:23;background:var(--warn-l)"><b>Zona 3 · Realita direkayasa ~23%</b>Rantai 4 tahap, 2 modus, 1–2 kasus cek fakta</div>
+      <div class="z4" style="flex:25"><div class="s"><div><b>Blok A 60%</b>Kartu keluarga</div><div><b>Blok B 40%</b>Aksi sistem</div></div><div class="ft">Nomor tim · SDG 9·10·16 · sumber data</div></div>
+     </div>
+     <p class="sm mut">Palet poster tim: latar krem, navy untuk data, terakota untuk risiko, hijau toska untuk solusi, font Inter. Template panitia bisa memakan ruang header/footer, jadi cek dulu sebelum proporsi dikunci.</p>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- CONTOH -->
+<section class="band" id="contoh">
+ <div class="in">
+  <h2>Contoh analisis: yang perlu kita pinjam adalah metode dan struktur pertanyaannya</h2>
+  <p class="mut">Rangkuman tim tidak memuat contoh analisis, jadi pembandingnya dua infografis kelas yang sudah ada. Teks PDF Contoh B hanya terbaca sebagian karena sebagian besar berupa gambar.</p>
+  <div class="scroll" style="margin-top:14px"><table class="stack">
+   <thead><tr><th>Aspek</th><th>Contoh A · Antrean kasir M/G/1</th><th>Contoh B · Sentimen 3 fase</th><th>Rencana kita</th></tr></thead>
+   <tbody>
+    <tr><td>Data</td><td>Primer, observasi n = 53 + 62</td><td>Primer, panel n = 97</td><td>Sekunder resmi (BPS, OJK, Komdigi, APJII, GASA)</td></tr>
+    <tr><td>Analisis</td><td>Model + validasi vs pengamatan + CI 95% + skenario what-if + biaya</td><td>Transisi antarfase (tetap vs pindah)</td><td>Masih deskriptif</td></tr>
+    <tr><td>Struktur</td><td>Pertanyaan bernomor 1–9</td><td>Kronologi fase</td><td>4 zona emosional</td></tr>
+    <tr><td>Skala</td><td>Lokal</td><td>Lokal</td><td>Nasional, cocok tema</td></tr>
+    <tr><td>Kelebihan</td><td>Metode bisa dipertanggungjawabkan, keterbatasan ditulis jujur</td><td>Orisinal, pesan inti cepat ditangkap</td><td>Sumber kredibel, aturan metodologi matang, solusi lengkap</td></tr>
+    <tr><td>Kekurangan</td><td>Terlalu teknis (λ, μ, ρ), padat angka</td><td>Bahasa kasual, isu sensitif, sampel kecil</td><td>Belum ada hitungan sendiri, mata rantai lansia ↔ deepfake tidak ada di data</td></tr>
+   </tbody></table></div>
+  <div class="grid3" style="margin-top:20px">
+   <div class="card"><h3>Pinjam dari A</h3>Judul seksi berupa pertanyaan, satu skenario what-if, dan kotak kecil "Keterbatasan" di footer.</div>
+   <div class="card"><h3>Pinjam dari B</h3>Mini-uji persepsi primer (uji buta video asli vs AI) jika sempat, dengan n dan disclaimer.</div>
+   <div class="card"><h3>Hindari</h3>Notasi teknis tanpa terjemahan, bahasa kasual, dan generalisasi dari sampel kecil.</div>
+  </div>
+ </div>
+</section>
+
+<!-- DATA -->
+<section class="band" id="data">
+ <div class="in">
+  <h2>Empat analisis untuk Zona 2, dihitung dari data resmi</h2>
+  <p class="mut">Usulan isi akhir Zona 2: empat grafik, bukan lima. Semua angka di bawah berasal dari liputan media atas rilis resmi, jadi cocokkan dulu ke publikasi aslinya sebelum masuk poster.</p>
+
+  <div class="grid2" style="margin-top:24px">
+   <div>
+    <h3>A1 · Lansia masuk dunia digital 2,4 kali lebih banyak dalam 4 tahun</h3>
+    <svg class="chart" id="a1" role="img" aria-label="Persentase lansia mengakses internet naik dari 14,10 persen pada 2021 menjadi 34,13 persen pada 2025"></svg>
+    <p class="sm">Persentase lansia (60+) yang mengakses internet. Kenaikan rata-rata <b>±24,7% per tahun (CAGR)</b>, dengan lonjakan terbesar <b>+7,71 poin</b> pada 2024–2025. Ini mendukung judul "Mereka Tidak Tertinggal". Sumber: BPS, Statistik Penduduk Lanjut Usia (via GoodStats). Pelengkap: 52,23% lansia memakai HP (2025).</p>
+   </div>
+   <div>
+    <h3>A2 · Sudah memakai produk keuangan, tapi belum paham risikonya</h3>
+    <div class="key"><span><i style="background:var(--warn)"></i>Literasi</span><span><i style="background:var(--teal)"></i>Inklusi</span><span class="mut">Angka di kanan = selisih (poin)</span></div>
+    <div class="db" id="a2"></div>
+    <p class="sm" style="margin-top:12px">Usia 51–79: <b>90,51%</b> memakai produk keuangan, tapi hanya <b>60,01%</b> yang paham. Selisihnya <b>30,5 poin</b>, hampir dua kali usia 26–35. Literasi nasional 69,57%. Ini analisis terkuat kita: akses lebih cepat daripada pemahaman, tanpa menyalahkan korban. Sumber: OJK/BPS, SNLIK 2026 (n = 75.000). Catatan kaki: SNLIK memakai 51–79 tahun, BPS memakai 60+.</p>
+   </div>
+  </div>
+
+  <div class="grid2" style="margin-top:28px">
+   <div>
+    <h3>A3 · Infrastruktur digital jalan duluan, pemberdayaan tertinggal</h3>
+    <div class="rows" id="a3"></div>
+    <p class="sm" style="margin-top:12px">IMDI 2025, skala 0–100. Selisih infrastruktur dan pemberdayaan <b>18,64 poin</b>. Ini mendukung "Kita yang Terlambat". Skor total naik melambat: 37,80 (2022), 43,18, 43,34, 44,53 (2025). Sumber: Komdigi, Bisnis.com. Skor pilar Keterampilan dan Pekerjaan belum terkonfirmasi, jadi ambil dari portal IMDI.</p>
+   </div>
+   <div>
+    <h3>A5 · Kasus AI yang tercatat hanyalah puncak gunung es</h3>
+    <div class="tiers">
+     <div class="tier" style="--w:100%"><span>Pernah jadi sasaran penipuan <span class="mut sm">survei GASA 2026</span></span><b>70%</b></div>
+     <div class="tier" style="--w:82%"><span>Mengalami kerugian <span class="mut sm">survei</span></span><b>10%</b></div>
+     <div class="tier w" style="--w:64%"><span>Melapor ke otoritas <span class="mut sm">survei</span></span><b>3%</b></div>
+    </div>
+    <div class="tiers" style="margin-top:14px">
+     <div class="tier" style="--w:100%"><span>Laporan penipuan di IASC <span class="mut sm">registrasi, s.d. 30 Nov 2026</span></span><b>780.706</b></div>
+     <div class="tier w" style="--w:64%"><span>Terindikasi memakai AI <span class="mut sm">registrasi, s.d. Jun 2026</span></span><b>1.379</b></div>
+    </div>
+    <p class="sm" style="margin-top:12px">Kasus AI tercatat kecil karena hanya 3% korban yang melapor dan deepfake sulit dikenali, jadi angka resmi adalah batas bawah. Survei (estimasi) dan registrasi (aktual) wajib diberi label berbeda dan tidak boleh digabung jadi satu corong. Sumber: GASA State of Scams in Indonesia 2026 (n = 1.160), OJK/IASC.</p>
+   </div>
+  </div>
+
+  <div class="grid3" style="margin-top:28px">
+   <div><div class="big w">22,2%</div><p class="sm">Porsi dana korban yang sudah dikembalikan: Rp210,89 miliar dari Rp950,98 miliar yang diblokir IASC. Pemulihan di hilir terbatas, jadi pencegahan di hulu (keluarga) lebih penting. Cocok jadi callout Zona 4.</p></div>
+   <div><div class="big">83%</div><p class="sm">Upaya penipuan datang lewat platform pesan langsung, dan 73% menyebut WhatsApp. Rata-rata kerugian Rp4,89 juta per korban. Sumber: GASA 2026.</p></div>
+   <div><div class="big">60,6%</div><p class="sm">Penetrasi internet generasi Baby Boomer (Pre-Boomer 22,1%, nasional 81,7%). Definisi usianya berbeda dari BPS, jadi pakai sebagai pelengkap A1. Sumber: APJII 2026.</p></div>
+  </div>
+
+  <details>
+   <summary>Opsi tambahan: mini-uji persepsi primer (A7)</summary>
+   <p class="sm">Tampilkan 6–10 klip pendek (campuran asli dan AI) ke sekitar 30 lansia dan 30 anak muda, lalu catat akurasi tebakan. Tampilkan dengan n, teknik sampling, dan disclaimer "ilustrasi lokal, bukan representasi nasional". Nilai plus besar untuk orisinalitas, tapi hanya jika waktu cukup.</p>
+  </details>
+ </div>
+</section>
+
+<!-- ANGKA -->
+<section class="band" id="angka">
+ <div class="in">
+  <h2>Dua angka di rangkuman tim harus diperbaiki</h2>
+  <div class="scroll" style="margin-top:14px"><table class="stack">
+   <thead><tr><th>Angka di Doc</th><th>Hasil pencarian</th><th>Status</th></tr></thead>
+   <tbody id="chk"></tbody></table></div>
+ </div>
+</section>
+
+<!-- SUMBER -->
+<section class="band" id="sumber">
+ <div class="in">
+  <h2>Sumber</h2>
+  <ul class="src" id="src"></ul>
+  <p class="sm mut" style="margin-top:16px">Disusun dari Guideline Penyisihan KIS ANAVA #21 dan rangkuman konsep tim, 18 Desember 2026. Angka statistik dikutip dari liputan media atas rilis resmi dan perlu dicocokkan ke dokumen asli.</p>
+ </div>
+</section>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+// comparison of Doc sections 2.1–2.4
+const V=[
+ {n:'2.1 Subtema, fokus masalah, angle, dua modus',s:['Kuat',''],
+  doc:'Digital Transformation · penipuan deepfake terhadap lansia · no victim blaming · Modus A tokoh otoritas, Modus B kloning suara kerabat',
+  g:'Kesesuaian tema (15%) dan orisinalitas (10%). Subtema valid. Sisi inclusive kuat, sisi sustainable belum tampak.',
+  d:'Lansia online naik dari 14,10% ke 34,13% (BPS 2021–2025). Modus A terkonfirmasi: menurut OJK, modus AI terbanyak di IASC adalah investasi dengan deepfake tokoh publik.',
+  p:'Angle no victim blaming dibuktikan langsung oleh data tren, bukan sekadar opini. Modus A punya dasar data resmi.',
+  k:'Modus B (kloning suara kerabat) hanya disebut OJK sebagai salah satu modus, tanpa jumlah. Tidak ada data usia korban × modus AI.',
+  f:'Tampilkan Modus B lewat studi kasus cek fakta, bukan angka. Tambah satu kalimat yang mengaitkan topik dengan pembangunan digital yang inklusif.'},
+ {n:'2.2 Judul dan subjudul',s:['Perlu disesuaikan','w'],
+  doc:'"Mereka Tidak Tertinggal, Kita yang Terlambat Melindungi" · subjudul "Melindungi Lansia dari Penipuan Video Palsu Buatan AI"',
+  g:'Judul wajib tercantum di infografis. Formulasi judul ikut dinilai di kesesuaian tema (15%).',
+  d:'"Tidak tertinggal" ditopang tren BPS (2,4 kali dalam 4 tahun). "Terlambat melindungi" ditopang IMDI (pemberdayaan 34,42 vs infrastruktur 53,06), tingkat lapor 3% (GASA), dan pemulihan dana 22,2% (IASC).',
+  p:'Kedua paruh judul punya jangkar data. Emosional tanpa menyalahkan korban.',
+  k:'Subjudul hanya menyebut "video", padahal Modus B berupa suara. Judul dan eyebrow belum menyinggung tema inklusif/berkelanjutan.',
+  f:'Ubah subjudul jadi "...dari Penipuan Video dan Suara Palsu Buatan AI". Eyebrow bisa ditambah "Menuju Transformasi Digital yang Inklusif".'},
+ {n:'2.3 Keterkaitan SDGs',s:['Perlu disesuaikan','w'],
+  doc:'Poster: SDG 9, 10, 16. Deskripsi: SDG 1, 4, 8, 17.',
+  g:'Tidak diwajibkan guideline, tapi membantu kesesuaian tema karena tema karya menyebut sustainable development.',
+  d:'SDG 10 dan 16 punya jangkar data kuat (lihat tabel di bawah). SDG 9 hanya terkait lewat skor infrastruktur IMDI, padahal masalah kita bukan akses infrastruktur.',
+  p:'Poster dibatasi 3 ikon, sisanya di deskripsi. Hemat ruang dan tetap fokus.',
+  k:'SDG 9 (9.1 infrastruktur) kaitannya paling lemah. Data literasi kita justru lebih cocok dengan SDG 4.4 (kecakapan digital).',
+  f:'Pertimbangkan menukar SDG 9 dengan SDG 4. Atau pertahankan SDG 9 dengan narasi "infrastruktur keamanan digital" dan jangkar skor IMDI.'},
+ {n:'2.4 Matriks sasaran dan solusi berlapis',s:['Kuat, perlu dipadatkan',''],
+  doc:'5 aktor: keluarga (primer), lansia, komunitas, platform & bank, regulator. Edukasi tidak bertumpu pada pengecekan glitch visual.',
+  g:'Kebermanfaatan & informasi (25%): relevan, jelas, memberi nilai tambah. Juga daya tarik visual (25%).',
+  d:'83% upaya penipuan lewat aplikasi chat (GASA), cocok dengan setelan "HP Aman" WhatsApp. Pemulihan dana baru 22,2%, jadi pencegahan di hulu (keluarga) memang paling penting. Hanya 3% korban melapor, mendukung usulan call center manusia.',
+  p:'Setiap aktor bisa diberi satu angka pendukung. Menghindari tips glitch yang cepat usang adalah keputusan yang tepat.',
+  k:'Isinya terlalu banyak untuk A3. Beberapa usulan regulator sudah berjalan: OJK sedang menyiapkan aplikasi Anti-Scam, Komdigi mengkaji aturan label konten AI. Angka "29% tahu dari keluarga vs 14% dari bank" di Doc belum terverifikasi.',
+  f:'Blok A cukup 3 kartu (Stop–Telepon–Tanya, safe word, 3 setelan HP terpenting). Tulis usulan regulator sebagai "percepat yang sudah dirintis", bukan ide baru.'}
+];
+$('#vs').innerHTML=V.map(v=>`<article class="vc"><span class="tag ${v.s[1]}">${v.s[0]}</span><h3>${v.n}</h3><p class="doc">${esc(v.doc)}</p><dl><dt>Guideline</dt><dd>${esc(v.g)}</dd><dt>Data</dt><dd>${esc(v.d)}</dd><dt>Kelebihan</dt><dd>${esc(v.p)}</dd><dt>Kekurangan</dt><dd class="w">${esc(v.k)}</dd></dl><p class="fix"><b>Saran:</b> ${esc(v.f)}</p></article>`).join('');
+const G=[
+ ['SDG 10','10.2 inklusi tanpa memandang usia','Literasi keuangan usia 51–79 = 60,01% vs nasional 69,57% (SNLIK 2026)','Kuat'],
+ ['SDG 16','16.4 aliran dana ilegal · 16.6 institusi efektif','792.397 rekening diblokir, pemulihan dana 22,2% (IASC)','Kuat'],
+ ['SDG 9','9.1 infrastruktur tangguh dan adil','Pilar Infrastruktur IMDI 53,06','Lemah'],
+ ['SDG 4 (usulan)','4.4 kecakapan digital sepanjang hayat','Lansia online 34,13% tapi literasi rendah; pilar pemberdayaan IMDI 34,42','Kuat']
+];
+$('#sdg').innerHTML=G.map(([a,b,c,d])=>`<tr><td><b>${a}</b></td><td>${b}</td><td>${c}</td><td class="${d==='Lemah'?'no':'ok'}">${d}</td></tr>`).join('');
+
+// timeline strip: 5 Dec 2026 to 31 Jan 2027
+const t0=new Date(2026,11,5),t1=new Date(2027,0,31),span=t1-t0;
+const pos=d=>((d-t0)/span*100).toFixed(2);
+const segs=[[new Date(2026,11,5),new Date(2027,0,2),'var(--teal-l)'],[new Date(2026,11,6),new Date(2027,0,6),'var(--teal)']];
+const mks=[[new Date(2026,11,21),'Batch 1 tutup','up'],[new Date(2027,0,6),'Upload 6 Jan','dn'],[new Date(2027,0,18),'Top 15','up'],[new Date(2027,0,24),'Finalis','dn'],[new Date(2027,0,31),'Final','up']];
+const now=new Date();now.setHours(0,0,0,0);
+let h=segs.map(([a,b,c],i)=>`<div class="seg" style="left:${pos(a)}%;width:${pos(b)-pos(a)}%;background:${c};${i?'height:4px;top:3px':''}"></div>`).join('');
+h+=mks.map(([d,l,p])=>`<div class="mk ${p}" style="left:${pos(d)}%"><span>${l}</span></div>`).join('');
+if(now>=t0&&now<=t1)h+=`<div class="mk now dn" style="left:${pos(now)}%"><span style="top:44px">Hari ini</span></div>`;
+$('#tlbar').innerHTML=h;
+$('#tlbar').insertAdjacentHTML('afterend','<p class="sm mut">Pita muda: periode pendaftaran. Garis teal: periode pengumpulan karya.</p>');
+
+// weights
+const W=[['Daya tarik & visualisasi data',25],['Kebermanfaatan & informasi',25],['Kesesuaian tema',15],['Analisis data',15],['Orisinalitas',10],['Deskripsi karya',10]];
+$('#weights').innerHTML=W.map(([n,v])=>`<div class="row"><span>${n}</span><div class="t"><div class="f${v>20?' w':''}" style="width:${v*4}%"></div></div><span class="v">${v}%</span></div>`).join('');
+
+// A2 dumbbell
+const S=[['15–17',56.04,89.13],['18–25',73.32,95.69],['26–35',78.70,96.27],['36–50',73.81,94.76],['51–79',60.01,90.51]];
+const lo=50,hi=100,px=v=>((v-lo)/(hi-lo)*100).toFixed(2);
+const fmt=v=>v.toFixed(2).replace('.',',');
+$('#a2').innerHTML=S.map(([k,l,i])=>`<div class="dbr${k==='51–79'?' hl':''}"><span>${k}</span><div class="tr"><div class="ln" style="left:${px(l)}%;width:${px(i)-px(l)}%"></div><div class="dt a" style="left:${px(l)}%" title="Literasi ${fmt(l)}%"></div><div class="dt b" style="left:${px(i)}%" title="Inklusi ${fmt(i)}%"></div></div><span class="g">${fmt(i-l)}</span></div>`).join('')+'<p class="sm mut" style="margin:0">Skala 50–100%. Titik merah = literasi, titik teal = inklusi.</p>';
+
+// A3 bars
+const I=[['Infrastruktur & Ekosistem',53.06],['Pemberdayaan',34.42]];
+$('#a3').innerHTML=I.map(([n,v],i)=>`<div class="row"><span>${n}</span><div class="t"><div class="f${i?' w':''}" style="width:${v}%"></div></div><span class="v">${fmt(v)}</span></div>`).join('');
+
+// A1 line chart
+const D=[[2021,14.10],[2022,19.42],[2023,22.87],[2024,26.42],[2025,34.13]];
+const svg=$('#a1');
+function draw(){
+ const w=svg.clientWidth||600,ht=280,m={l:40,r:18,t:28,b:34};
+ svg.setAttribute('viewBox',`0 0 ${w} ${ht}`);
+ const x=i=>m.l+i*(w-m.l-m.r)/(D.length-1),y=v=>m.t+(1-v/40)*(ht-m.t-m.b);
+ let g='';
+ [0,10,20,30,40].forEach(v=>{g+=`<line x1="${m.l}" x2="${w-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)"/><text x="${m.l-8}" y="${y(v)+4}" text-anchor="end" font-size="12" fill="var(--mut)">${v}%</text>`});
+ g+=`<polyline fill="none" stroke="var(--teal)" stroke-width="3" points="${D.map((d,i)=>x(i)+','+y(d[1])).join(' ')}"/>`;
+ g+=`<line x1="${x(3)}" y1="${y(D[3][1])}" x2="${x(4)}" y2="${y(D[4][1])}" stroke="var(--warn)" stroke-width="4"/>`;
+ D.forEach((d,i)=>{const last=i===D.length-1;g+=`<circle cx="${x(i)}" cy="${y(d[1])}" r="5" fill="${last?'var(--warn)':'var(--teal)'}"/><text x="${x(i)}" y="${y(d[1])-12}" text-anchor="${last?'end':'middle'}" font-size="13" font-weight="600" fill="currentColor">${fmt(d[1])}</text><text x="${x(i)}" y="${ht-10}" text-anchor="middle" font-size="12" fill="var(--mut)">${d[0]}</text>`});
+ const mx=(x(3)+x(4))/2,my=(y(D[3][1])+y(D[4][1]))/2;
+ g+=`<text x="${mx+10}" y="${my+34}" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--warn)">+7,71 poin</text>`;
+ svg.innerHTML=g;
+}
+const ro=new ResizeObserver(draw);ro.observe(svg);
+
+// cek angka
+const C=[
+ ['Lansia akses internet 14,10% → 34,13%','Cocok. Seri lengkap 14,10 · 19,42 · 22,87 · 26,42 · 34,13','Sesuai','ok'],
+ ['IMDI 2025 = 44,53; Infrastruktur 53,06','Cocok (Komdigi, Bisnis)','Sesuai','ok'],
+ ['IMDI Pemberdayaan 34,32','Bisnis.com menulis 34,42','Cek portal IMDI','no'],
+ ['IMDI Literasi Digital 58,25 → 49,28','Liputan menyebut literasi turun, angka pastinya belum terkonfirmasi. Cek perubahan metodologi','Cek metodologi','no'],
+ ['SNLIK: usia 51–79 terendah','Angka pasti: literasi 60,01%, inklusi 90,51% (nasional 69,57%)','Sesuai + angka baru','ok'],
+ ['APJII: Boomer 60,62%, Pre-Boomer 22,10%','Cocok, tapi baru dari satu sumber. Pembanding 2025: 59,40% dan 20,88%','Sesuai','ok'],
+ ['IASC: 780.706 laporan, 792.397 rekening diblokir','Cocok. Tambahan: dana diblokir Rp950,98 M, dikembalikan Rp210,89 M','Sesuai + angka baru','ok'],
+ ['GASA: 70% terpapar, 73% via WA, n = 1.160','Cocok. Tambahan: 83% via aplikasi chat, rata-rata kerugian Rp4,89 juta','Sesuai','ok'],
+ ['Mafindo: 343 dari 2.115 artikel (16,2%)','Tidak ditemukan. Yang ada: artikel cek fakta dengan detektor AI 81 (2024), 145 (2025), 112 (2026 s.d. Agustus)','Ganti / verifikasi','no'],
+ ['(belum ada)','IASC: 1.379 laporan terindikasi AI s.d. Juni 2026. Modus terbanyak: investasi dengan deepfake tokoh publik','Tambahkan','ok'],
+ ['(belum ada)','Komdigi mengutip Sensity AI: konten deepfake naik 550% sejak 2019','Footnote saja (data pihak ketiga)','no']
+];
+$('#chk').innerHTML=C.map(([a,b,c,k])=>`<tr><td>${esc(a)}</td><td>${esc(b)}</td><td class="${k}">${esc(c)}</td></tr>`).join('');
+
+// sources
+const R=[
+ ['BPS · Statistik Penduduk Lanjut Usia 2025','https://www.bps.go.id/id/publication/2025/12/12/868d335b088dcddc3ddee052/statistik-penduduk-lanjut-usia-2025.html'],
+ ['GoodStats · Akses internet lansia 2021–2025','https://data.goodstats.id/statistic/akses-internet-lansia-terus-meningkat-capai-34-pada-2025-FxJIB'],
+ ['BPS · Siaran SNLIK 2026','https://www.bps.go.id/id/news/2026/08/22/936/indeks-literasi-dan-inklusi-keuangan-masyarakat-meningkat--ojk--lps--dan-bps-umumkan--hasil-survei-nasional-literasi-dan-inklusi-keuangan--snlik--tahun-2026.html'],
+ ['OJK · Siaran pers SNLIK 2026','https://ojk.go.id/en/berita-dan-kegiatan/siaran-pers/Pages/Indonesias-Financial-Literacy-and-Inclusion-Indices-Continue-to-Rise-2026-SNLIK-Results-Announcement.aspx'],
+ ['Komdigi · Siaran pers IMDI 2025','https://infopublik.id/kategori/siaran-pers/940595/siaran-pers-imdi-2025-naik-ke-4453-indonesia-makin-cakap-digital'],
+ ['Bisnis · IMDI 2025 per pilar','https://teknologi.bisnis.com/read/20251006/101/1917721/skor-digital-ri-imdi-capai-4453-infrastruktur-tertinggi-pemberdayaan-terendah'],
+ ['GoodStats · APJII 2026 per generasi','https://data.goodstats.id/statistic/bukan-gen-z-tingkat-penetrasi-internet-milenial-tertinggi-di-indonesia-2026-waKAy'],
+ ['Kontan · IASC 780.706 laporan','https://keuangan.kontan.co.id/news/iasc-terima-780706-laporan-kasus-penipuan-hingga-november-2026'],
+ ['Bisnis · IASC rekening diblokir dan dana korban','https://finansial.bisnis.com/read/20261208/55/2027979/ojk-blokir-792397-rekening-terindikasi-scam-amankan-rp95098-miliar-dana-korban'],
+ ['Kontan · 1.379 laporan penipuan berbasis AI','https://keuangan.kontan.co.id/news/per-juni-2026-iasc-terima-1379-laporan-penipuan-terindikasi-memanfaatkan-ai'],
+ ['Katadata · 6 modus penipuan AI (OJK)','https://katadata.co.id/finansial/keuangan/6a71e479d5349/ojk-ungkap-6-modus-penipuan-keuangan-berbasis-ai-sudah-ada-1379-kasus'],
+ ['Bisnis · GASA 2026 proyeksi kerugian','https://teknologi.bisnis.com/read/20261122/84/2023413/gasa-proyeksi-kerugian-akibat-scam-di-ri-tembus-rp104-triliun-2026-meningkat-112'],
+ ['Katadata · GASA 2026 WhatsApp dan rata-rata kerugian','https://katadata.co.id/digital/teknologi/6afc1ffaeca3b/kerugian-warga-ri-imbas-penipuan-rp-104-triliun-rerata-korban-rugi-rp-4-9-juta'],
+ ['BPSDM Komdigi · Buklet Cyber Security 2026','https://bpsdm.komdigi.go.id/upt/yogyakarta/downloads/5/20260909113731-Buklet-Cyber-Security-2026.pdf'],
+ ['Bloomberg Technoz · Komdigi: deepfake naik 550%','https://www.bloombergtechnoz.com/detail-news/83648/komdigi-sebut-konten-deepfake-naik-550'],
+ ['ANTARA · Mafindo soal deepfake Menkeu','https://megapolitan.antaranews.com/berita/428341/mafindo-sebut-video-deepfake-menkeu-bukti-konten-palsu-mudah-adu-domba']
+];
+$('#src').innerHTML=R.map(([t,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('');
+}
+</script>
+</body>
+</html>

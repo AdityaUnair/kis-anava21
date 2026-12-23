@@ -1,0 +1,1825 @@
+tahun,kode_prov,provinsi,indikator,nilai,flag_hati_hati,sumber_tabel
+2021,11,Aceh,internet_pct,7.6,0,Tabel 4.8 (2021)
+2021,11,Aceh,hp_pakai_pct,48.9,0,Tabel 4.8 (2021)
+2021,12,Sumatera Utara,internet_pct,14.59,0,Tabel 4.8 (2021)
+2021,12,Sumatera Utara,hp_pakai_pct,71.46,0,Tabel 4.8 (2021)
+2021,13,Sumatera Barat,internet_pct,11.88,0,Tabel 4.8 (2021)
+2021,13,Sumatera Barat,hp_pakai_pct,69.31,0,Tabel 4.8 (2021)
+2021,14,Riau,internet_pct,11.45,0,Tabel 4.8 (2021)
+2021,14,Riau,hp_pakai_pct,65.98,0,Tabel 4.8 (2021)
+2021,15,Jambi,internet_pct,9.98,0,Tabel 4.8 (2021)
+2021,15,Jambi,hp_pakai_pct,50.1,0,Tabel 4.8 (2021)
+2021,16,Sumatera Selatan,internet_pct,10.25,0,Tabel 4.8 (2021)
+2021,16,Sumatera Selatan,hp_pakai_pct,53.76,0,Tabel 4.8 (2021)
+2021,17,Bengkulu,internet_pct,8.28,0,Tabel 4.8 (2021)
+2021,17,Bengkulu,hp_pakai_pct,50.49,0,Tabel 4.8 (2021)
+2021,18,Lampung,internet_pct,11.07,0,Tabel 4.8 (2021)
+2021,18,Lampung,hp_pakai_pct,59.52,0,Tabel 4.8 (2021)
+2021,19,Kep. Bangka Belitung,internet_pct,13.5,0,Tabel 4.8 (2021)
+2021,19,Kep. Bangka Belitung,hp_pakai_pct,54.16,0,Tabel 4.8 (2021)
+2021,21,Kepulauan Riau,internet_pct,28.32,0,Tabel 4.8 (2021)
+2021,21,Kepulauan Riau,hp_pakai_pct,72.32,0,Tabel 4.8 (2021)
+2021,31,DKI Jakarta,internet_pct,52.42,0,Tabel 4.8 (2021)
+2021,31,DKI Jakarta,hp_pakai_pct,69.52,0,Tabel 4.8 (2021)
+2021,32,Jawa Barat,internet_pct,16.98,0,Tabel 4.8 (2021)
+2021,32,Jawa Barat,hp_pakai_pct,41.6,0,Tabel 4.8 (2021)
+2021,33,Jawa Tengah,internet_pct,10.22,0,Tabel 4.8 (2021)
+2021,33,Jawa Tengah,hp_pakai_pct,35.44,0,Tabel 4.8 (2021)
+2021,34,DI Yogyakarta,internet_pct,18.56,0,Tabel 4.8 (2021)
+2021,34,DI Yogyakarta,hp_pakai_pct,42.25,0,Tabel 4.8 (2021)
+2021,35,Jawa Timur,internet_pct,11.67,0,Tabel 4.8 (2021)
+2021,35,Jawa Timur,hp_pakai_pct,37.43,0,Tabel 4.8 (2021)
+2021,36,Banten,internet_pct,19.6,0,Tabel 4.8 (2021)
+2021,36,Banten,hp_pakai_pct,37.89,0,Tabel 4.8 (2021)
+2021,51,Bali,internet_pct,13.53,0,Tabel 4.8 (2021)
+2021,51,Bali,hp_pakai_pct,39.46,0,Tabel 4.8 (2021)
+2021,52,Nusa Tenggara Barat,internet_pct,9.2,0,Tabel 4.8 (2021)
+2021,52,Nusa Tenggara Barat,hp_pakai_pct,57.15,0,Tabel 4.8 (2021)
+2021,53,Nusa Tenggara Timur,internet_pct,6.24,0,Tabel 4.8 (2021)
+2021,53,Nusa Tenggara Timur,hp_pakai_pct,57.95,0,Tabel 4.8 (2021)
+2021,61,Kalimantan Barat,internet_pct,11.93,0,Tabel 4.8 (2021)
+2021,61,Kalimantan Barat,hp_pakai_pct,44.58,0,Tabel 4.8 (2021)
+2021,62,Kalimantan Tengah,internet_pct,13.63,0,Tabel 4.8 (2021)
+2021,62,Kalimantan Tengah,hp_pakai_pct,54.6,0,Tabel 4.8 (2021)
+2021,63,Kalimantan Selatan,internet_pct,15.75,0,Tabel 4.8 (2021)
+2021,63,Kalimantan Selatan,hp_pakai_pct,56.66,0,Tabel 4.8 (2021)
+2021,64,Kalimantan Timur,internet_pct,20.65,0,Tabel 4.8 (2021)
+2021,64,Kalimantan Timur,hp_pakai_pct,68.32,0,Tabel 4.8 (2021)
+2021,65,Kalimantan Utara,internet_pct,21.34,0,Tabel 4.8 (2021)
+2021,65,Kalimantan Utara,hp_pakai_pct,72.48,0,Tabel 4.8 (2021)
+2021,71,Sulawesi Utara,internet_pct,12.63,0,Tabel 4.8 (2021)
+2021,71,Sulawesi Utara,hp_pakai_pct,60.1,0,Tabel 4.8 (2021)
+2021,72,Sulawesi Tengah,internet_pct,6.61,0,Tabel 4.8 (2021)
+2021,72,Sulawesi Tengah,hp_pakai_pct,49.1,0,Tabel 4.8 (2021)
+2021,73,Sulawesi Selatan,internet_pct,9.74,0,Tabel 4.8 (2021)
+2021,73,Sulawesi Selatan,hp_pakai_pct,61.12,0,Tabel 4.8 (2021)
+2021,74,Sulawesi Tenggara,internet_pct,7.06,0,Tabel 4.8 (2021)
+2021,74,Sulawesi Tenggara,hp_pakai_pct,64.57,0,Tabel 4.8 (2021)
+2021,75,Gorontalo,internet_pct,6.65,0,Tabel 4.8 (2021)
+2021,75,Gorontalo,hp_pakai_pct,60.34,0,Tabel 4.8 (2021)
+2021,76,Sulawesi Barat,internet_pct,4.22,0,Tabel 4.8 (2021)
+2021,76,Sulawesi Barat,hp_pakai_pct,54.98,0,Tabel 4.8 (2021)
+2021,81,Maluku,internet_pct,10.2,0,Tabel 4.8 (2021)
+2021,81,Maluku,hp_pakai_pct,56.93,0,Tabel 4.8 (2021)
+2021,82,Maluku Utara,internet_pct,7.01,0,Tabel 4.8 (2021)
+2021,82,Maluku Utara,hp_pakai_pct,53.24,0,Tabel 4.8 (2021)
+2021,91,Papua Barat,internet_pct,12.71,0,Tabel 4.8 (2021)
+2021,91,Papua Barat,hp_pakai_pct,63.44,0,Tabel 4.8 (2021)
+2021,94,Papua,internet_pct,14.48,0,Tabel 4.8 (2021)
+2021,94,Papua,hp_pakai_pct,48.92,0,Tabel 4.8 (2021)
+2021,0,Indonesia,internet_pct,14.1,0,Tabel 4.8 (2021)
+2021,0,Indonesia,hp_pakai_pct,46.79,0,Tabel 4.8 (2021)
+2022,11,Aceh,internet_pct,9.48,0,Tabel 3.10 (2022)
+2022,11,Aceh,internet_kota_pct,18.29,0,Tabel 3.10 (2022)
+2022,11,Aceh,internet_desa_pct,5.17,0,Tabel 3.10 (2022)
+2022,11,Aceh,internet_lk_pct,13.32,0,Tabel 3.10 (2022)
+2022,11,Aceh,internet_pr_pct,6.28,0,Tabel 3.10 (2022)
+2022,12,Sumatera Utara,internet_pct,23.68,0,Tabel 3.10 (2022)
+2022,12,Sumatera Utara,internet_kota_pct,31.75,0,Tabel 3.10 (2022)
+2022,12,Sumatera Utara,internet_desa_pct,13.31,0,Tabel 3.10 (2022)
+2022,12,Sumatera Utara,internet_lk_pct,27.46,0,Tabel 3.10 (2022)
+2022,12,Sumatera Utara,internet_pr_pct,20.55,0,Tabel 3.10 (2022)
+2022,13,Sumatera Barat,internet_pct,19.03,0,Tabel 3.10 (2022)
+2022,13,Sumatera Barat,internet_kota_pct,28.78,0,Tabel 3.10 (2022)
+2022,13,Sumatera Barat,internet_desa_pct,10.18,0,Tabel 3.10 (2022)
+2022,13,Sumatera Barat,internet_lk_pct,23.12,0,Tabel 3.10 (2022)
+2022,13,Sumatera Barat,internet_pr_pct,15.64,0,Tabel 3.10 (2022)
+2022,14,Riau,internet_pct,17.56,0,Tabel 3.10 (2022)
+2022,14,Riau,internet_kota_pct,25.05,0,Tabel 3.10 (2022)
+2022,14,Riau,internet_desa_pct,12.52,0,Tabel 3.10 (2022)
+2022,14,Riau,internet_lk_pct,22.11,0,Tabel 3.10 (2022)
+2022,14,Riau,internet_pr_pct,12.73,0,Tabel 3.10 (2022)
+2022,15,Jambi,internet_pct,13.68,0,Tabel 3.10 (2022)
+2022,15,Jambi,internet_kota_pct,25.78,0,Tabel 3.10 (2022)
+2022,15,Jambi,internet_desa_pct,7.33,0,Tabel 3.10 (2022)
+2022,15,Jambi,internet_lk_pct,17.03,0,Tabel 3.10 (2022)
+2022,15,Jambi,internet_pr_pct,10.24,0,Tabel 3.10 (2022)
+2022,16,Sumatera Selatan,internet_pct,15.49,0,Tabel 3.10 (2022)
+2022,16,Sumatera Selatan,internet_kota_pct,28.87,0,Tabel 3.10 (2022)
+2022,16,Sumatera Selatan,internet_desa_pct,6.99,0,Tabel 3.10 (2022)
+2022,16,Sumatera Selatan,internet_lk_pct,18.9,0,Tabel 3.10 (2022)
+2022,16,Sumatera Selatan,internet_pr_pct,12.18,0,Tabel 3.10 (2022)
+2022,17,Bengkulu,internet_pct,14.64,0,Tabel 3.10 (2022)
+2022,17,Bengkulu,internet_kota_pct,32.04,0,Tabel 3.10 (2022)
+2022,17,Bengkulu,internet_desa_pct,6.54,0,Tabel 3.10 (2022)
+2022,17,Bengkulu,internet_lk_pct,17.45,0,Tabel 3.10 (2022)
+2022,17,Bengkulu,internet_pr_pct,11.79,0,Tabel 3.10 (2022)
+2022,18,Lampung,internet_pct,15.55,0,Tabel 3.10 (2022)
+2022,18,Lampung,internet_kota_pct,24.76,0,Tabel 3.10 (2022)
+2022,18,Lampung,internet_desa_pct,11.11,0,Tabel 3.10 (2022)
+2022,18,Lampung,internet_lk_pct,18.67,0,Tabel 3.10 (2022)
+2022,18,Lampung,internet_pr_pct,12.2,0,Tabel 3.10 (2022)
+2022,19,Kep. Bangka Belitung,internet_pct,18.04,0,Tabel 3.10 (2022)
+2022,19,Kep. Bangka Belitung,internet_kota_pct,25.31,0,Tabel 3.10 (2022)
+2022,19,Kep. Bangka Belitung,internet_desa_pct,7.31,0,Tabel 3.10 (2022)
+2022,19,Kep. Bangka Belitung,internet_lk_pct,20.52,0,Tabel 3.10 (2022)
+2022,19,Kep. Bangka Belitung,internet_pr_pct,15.59,0,Tabel 3.10 (2022)
+2022,21,Kepulauan Riau,internet_pct,35.54,0,Tabel 3.10 (2022)
+2022,21,Kepulauan Riau,internet_kota_pct,40.61,0,Tabel 3.10 (2022)
+2022,21,Kepulauan Riau,internet_desa_pct,16.4,0,Tabel 3.10 (2022)
+2022,21,Kepulauan Riau,internet_lk_pct,43.6,0,Tabel 3.10 (2022)
+2022,21,Kepulauan Riau,internet_pr_pct,26.88,0,Tabel 3.10 (2022)
+2022,31,DKI Jakarta,internet_pct,58.12,0,Tabel 3.10 (2022)
+2022,31,DKI Jakarta,internet_kota_pct,58.12,0,Tabel 3.10 (2022)
+2022,31,DKI Jakarta,internet_desa_pct,,0,Tabel 3.10 (2022)
+2022,31,DKI Jakarta,internet_lk_pct,67.56,0,Tabel 3.10 (2022)
+2022,31,DKI Jakarta,internet_pr_pct,49.48,0,Tabel 3.10 (2022)
+2022,32,Jawa Barat,internet_pct,23.3,0,Tabel 3.10 (2022)
+2022,32,Jawa Barat,internet_kota_pct,28.61,0,Tabel 3.10 (2022)
+2022,32,Jawa Barat,internet_desa_pct,6.95,0,Tabel 3.10 (2022)
+2022,32,Jawa Barat,internet_lk_pct,28.06,0,Tabel 3.10 (2022)
+2022,32,Jawa Barat,internet_pr_pct,18.63,0,Tabel 3.10 (2022)
+2022,33,Jawa Tengah,internet_pct,14.01,0,Tabel 3.10 (2022)
+2022,33,Jawa Tengah,internet_kota_pct,18.99,0,Tabel 3.10 (2022)
+2022,33,Jawa Tengah,internet_desa_pct,8.88,0,Tabel 3.10 (2022)
+2022,33,Jawa Tengah,internet_lk_pct,17.42,0,Tabel 3.10 (2022)
+2022,33,Jawa Tengah,internet_pr_pct,10.9,0,Tabel 3.10 (2022)
+2022,34,DI Yogyakarta,internet_pct,23.18,0,Tabel 3.10 (2022)
+2022,34,DI Yogyakarta,internet_kota_pct,29.08,0,Tabel 3.10 (2022)
+2022,34,DI Yogyakarta,internet_desa_pct,10.15,0,Tabel 3.10 (2022)
+2022,34,DI Yogyakarta,internet_lk_pct,27.86,0,Tabel 3.10 (2022)
+2022,34,DI Yogyakarta,internet_pr_pct,19.18,0,Tabel 3.10 (2022)
+2022,35,Jawa Timur,internet_pct,15.97,0,Tabel 3.10 (2022)
+2022,35,Jawa Timur,internet_kota_pct,23.37,0,Tabel 3.10 (2022)
+2022,35,Jawa Timur,internet_desa_pct,7.63,0,Tabel 3.10 (2022)
+2022,35,Jawa Timur,internet_lk_pct,20.31,0,Tabel 3.10 (2022)
+2022,35,Jawa Timur,internet_pr_pct,12.16,0,Tabel 3.10 (2022)
+2022,36,Banten,internet_pct,26.48,0,Tabel 3.10 (2022)
+2022,36,Banten,internet_kota_pct,34.43,0,Tabel 3.10 (2022)
+2022,36,Banten,internet_desa_pct,4.1,0,Tabel 3.10 (2022)
+2022,36,Banten,internet_lk_pct,32.72,0,Tabel 3.10 (2022)
+2022,36,Banten,internet_pr_pct,20.23,0,Tabel 3.10 (2022)
+2022,51,Bali,internet_pct,19.0,0,Tabel 3.10 (2022)
+2022,51,Bali,internet_kota_pct,23.73,0,Tabel 3.10 (2022)
+2022,51,Bali,internet_desa_pct,8.75,0,Tabel 3.10 (2022)
+2022,51,Bali,internet_lk_pct,26.45,0,Tabel 3.10 (2022)
+2022,51,Bali,internet_pr_pct,12.2,0,Tabel 3.10 (2022)
+2022,52,Nusa Tenggara Barat,internet_pct,12.28,0,Tabel 3.10 (2022)
+2022,52,Nusa Tenggara Barat,internet_kota_pct,16.9,0,Tabel 3.10 (2022)
+2022,52,Nusa Tenggara Barat,internet_desa_pct,7.73,0,Tabel 3.10 (2022)
+2022,52,Nusa Tenggara Barat,internet_lk_pct,15.44,0,Tabel 3.10 (2022)
+2022,52,Nusa Tenggara Barat,internet_pr_pct,9.39,0,Tabel 3.10 (2022)
+2022,53,Nusa Tenggara Timur,internet_pct,10.1,0,Tabel 3.10 (2022)
+2022,53,Nusa Tenggara Timur,internet_kota_pct,28.76,0,Tabel 3.10 (2022)
+2022,53,Nusa Tenggara Timur,internet_desa_pct,4.39,0,Tabel 3.10 (2022)
+2022,53,Nusa Tenggara Timur,internet_lk_pct,12.49,0,Tabel 3.10 (2022)
+2022,53,Nusa Tenggara Timur,internet_pr_pct,7.81,0,Tabel 3.10 (2022)
+2022,61,Kalimantan Barat,internet_pct,16.97,0,Tabel 3.10 (2022)
+2022,61,Kalimantan Barat,internet_kota_pct,33.07,0,Tabel 3.10 (2022)
+2022,61,Kalimantan Barat,internet_desa_pct,7.2,0,Tabel 3.10 (2022)
+2022,61,Kalimantan Barat,internet_lk_pct,20.4,0,Tabel 3.10 (2022)
+2022,61,Kalimantan Barat,internet_pr_pct,13.58,0,Tabel 3.10 (2022)
+2022,62,Kalimantan Tengah,internet_pct,21.05,0,Tabel 3.10 (2022)
+2022,62,Kalimantan Tengah,internet_kota_pct,35.97,0,Tabel 3.10 (2022)
+2022,62,Kalimantan Tengah,internet_desa_pct,10.73,0,Tabel 3.10 (2022)
+2022,62,Kalimantan Tengah,internet_lk_pct,26.56,0,Tabel 3.10 (2022)
+2022,62,Kalimantan Tengah,internet_pr_pct,15.11,0,Tabel 3.10 (2022)
+2022,63,Kalimantan Selatan,internet_pct,19.79,0,Tabel 3.10 (2022)
+2022,63,Kalimantan Selatan,internet_kota_pct,29.68,0,Tabel 3.10 (2022)
+2022,63,Kalimantan Selatan,internet_desa_pct,10.26,0,Tabel 3.10 (2022)
+2022,63,Kalimantan Selatan,internet_lk_pct,26.32,0,Tabel 3.10 (2022)
+2022,63,Kalimantan Selatan,internet_pr_pct,13.85,0,Tabel 3.10 (2022)
+2022,64,Kalimantan Timur,internet_pct,31.29,0,Tabel 3.10 (2022)
+2022,64,Kalimantan Timur,internet_kota_pct,39.75,0,Tabel 3.10 (2022)
+2022,64,Kalimantan Timur,internet_desa_pct,10.74,0,Tabel 3.10 (2022)
+2022,64,Kalimantan Timur,internet_lk_pct,36.53,0,Tabel 3.10 (2022)
+2022,64,Kalimantan Timur,internet_pr_pct,25.33,0,Tabel 3.10 (2022)
+2022,65,Kalimantan Utara,internet_pct,28.32,0,Tabel 3.10 (2022)
+2022,65,Kalimantan Utara,internet_kota_pct,38.65,0,Tabel 3.10 (2022)
+2022,65,Kalimantan Utara,internet_desa_pct,10.46,0,Tabel 3.10 (2022)
+2022,65,Kalimantan Utara,internet_lk_pct,30.24,0,Tabel 3.10 (2022)
+2022,65,Kalimantan Utara,internet_pr_pct,26.09,0,Tabel 3.10 (2022)
+2022,71,Sulawesi Utara,internet_pct,16.9,0,Tabel 3.10 (2022)
+2022,71,Sulawesi Utara,internet_kota_pct,24.29,0,Tabel 3.10 (2022)
+2022,71,Sulawesi Utara,internet_desa_pct,8.44,0,Tabel 3.10 (2022)
+2022,71,Sulawesi Utara,internet_lk_pct,17.06,0,Tabel 3.10 (2022)
+2022,71,Sulawesi Utara,internet_pr_pct,16.75,0,Tabel 3.10 (2022)
+2022,72,Sulawesi Tengah,internet_pct,10.97,0,Tabel 3.10 (2022)
+2022,72,Sulawesi Tengah,internet_kota_pct,25.83,0,Tabel 3.10 (2022)
+2022,72,Sulawesi Tengah,internet_desa_pct,4.53,0,Tabel 3.10 (2022)
+2022,72,Sulawesi Tengah,internet_lk_pct,12.96,0,Tabel 3.10 (2022)
+2022,72,Sulawesi Tengah,internet_pr_pct,8.93,0,Tabel 3.10 (2022)
+2022,73,Sulawesi Selatan,internet_pct,15.68,0,Tabel 3.10 (2022)
+2022,73,Sulawesi Selatan,internet_kota_pct,27.82,0,Tabel 3.10 (2022)
+2022,73,Sulawesi Selatan,internet_desa_pct,6.65,0,Tabel 3.10 (2022)
+2022,73,Sulawesi Selatan,internet_lk_pct,20.08,0,Tabel 3.10 (2022)
+2022,73,Sulawesi Selatan,internet_pr_pct,12.05,0,Tabel 3.10 (2022)
+2022,74,Sulawesi Tenggara,internet_pct,12.48,0,Tabel 3.10 (2022)
+2022,74,Sulawesi Tenggara,internet_kota_pct,22.52,0,Tabel 3.10 (2022)
+2022,74,Sulawesi Tenggara,internet_desa_pct,7.45,0,Tabel 3.10 (2022)
+2022,74,Sulawesi Tenggara,internet_lk_pct,14.8,0,Tabel 3.10 (2022)
+2022,74,Sulawesi Tenggara,internet_pr_pct,10.23,0,Tabel 3.10 (2022)
+2022,75,Gorontalo,internet_pct,8.82,0,Tabel 3.10 (2022)
+2022,75,Gorontalo,internet_kota_pct,12.19,0,Tabel 3.10 (2022)
+2022,75,Gorontalo,internet_desa_pct,6.0,0,Tabel 3.10 (2022)
+2022,75,Gorontalo,internet_lk_pct,8.31,0,Tabel 3.10 (2022)
+2022,75,Gorontalo,internet_pr_pct,9.26,0,Tabel 3.10 (2022)
+2022,76,Sulawesi Barat,internet_pct,6.16,0,Tabel 3.10 (2022)
+2022,76,Sulawesi Barat,internet_kota_pct,16.55,0,Tabel 3.10 (2022)
+2022,76,Sulawesi Barat,internet_desa_pct,3.44,0,Tabel 3.10 (2022)
+2022,76,Sulawesi Barat,internet_lk_pct,7.79,0,Tabel 3.10 (2022)
+2022,76,Sulawesi Barat,internet_pr_pct,4.61,0,Tabel 3.10 (2022)
+2022,81,Maluku,internet_pct,18.08,0,Tabel 3.10 (2022)
+2022,81,Maluku,internet_kota_pct,30.13,0,Tabel 3.10 (2022)
+2022,81,Maluku,internet_desa_pct,8.77,0,Tabel 3.10 (2022)
+2022,81,Maluku,internet_lk_pct,19.91,0,Tabel 3.10 (2022)
+2022,81,Maluku,internet_pr_pct,16.31,0,Tabel 3.10 (2022)
+2022,82,Maluku Utara,internet_pct,10.01,0,Tabel 3.10 (2022)
+2022,82,Maluku Utara,internet_kota_pct,24.59,0,Tabel 3.10 (2022)
+2022,82,Maluku Utara,internet_desa_pct,4.49,0,Tabel 3.10 (2022)
+2022,82,Maluku Utara,internet_lk_pct,12.04,0,Tabel 3.10 (2022)
+2022,82,Maluku Utara,internet_pr_pct,7.9,0,Tabel 3.10 (2022)
+2022,91,Papua Barat,internet_pct,21.97,0,Tabel 3.10 (2022)
+2022,91,Papua Barat,internet_kota_pct,39.04,0,Tabel 3.10 (2022)
+2022,91,Papua Barat,internet_desa_pct,8.96,0,Tabel 3.10 (2022)
+2022,91,Papua Barat,internet_lk_pct,26.05,0,Tabel 3.10 (2022)
+2022,91,Papua Barat,internet_pr_pct,17.36,0,Tabel 3.10 (2022)
+2022,94,Papua,internet_pct,11.65,0,Tabel 3.10 (2022)
+2022,94,Papua,internet_kota_pct,26.76,0,Tabel 3.10 (2022)
+2022,94,Papua,internet_desa_pct,3.14,0,Tabel 3.10 (2022)
+2022,94,Papua,internet_lk_pct,14.01,0,Tabel 3.10 (2022)
+2022,94,Papua,internet_pr_pct,8.55,0,Tabel 3.10 (2022)
+2022,0,Indonesia,internet_pct,19.42,0,Tabel 3.10 (2022)
+2022,0,Indonesia,internet_kota_pct,28.29,0,Tabel 3.10 (2022)
+2022,0,Indonesia,internet_desa_pct,8.11,0,Tabel 3.10 (2022)
+2022,0,Indonesia,internet_lk_pct,23.76,0,Tabel 3.10 (2022)
+2022,0,Indonesia,internet_pr_pct,15.38,0,Tabel 3.10 (2022)
+2023,11,Aceh,internet_pct,12.05,0,Tabel 3.10 (2023)
+2023,11,Aceh,internet_kota_pct,22.46,0,Tabel 3.10 (2023)
+2023,11,Aceh,internet_desa_pct,7.17,0,Tabel 3.10 (2023)
+2023,11,Aceh,internet_lk_pct,15.65,0,Tabel 3.10 (2023)
+2023,11,Aceh,internet_pr_pct,8.8,0,Tabel 3.10 (2023)
+2023,12,Sumatera Utara,internet_pct,29.62,0,Tabel 3.10 (2023)
+2023,12,Sumatera Utara,internet_kota_pct,35.93,0,Tabel 3.10 (2023)
+2023,12,Sumatera Utara,internet_desa_pct,22.28,0,Tabel 3.10 (2023)
+2023,12,Sumatera Utara,internet_lk_pct,34.85,0,Tabel 3.10 (2023)
+2023,12,Sumatera Utara,internet_pr_pct,25.14,0,Tabel 3.10 (2023)
+2023,13,Sumatera Barat,internet_pct,22.23,0,Tabel 3.10 (2023)
+2023,13,Sumatera Barat,internet_kota_pct,30.11,0,Tabel 3.10 (2023)
+2023,13,Sumatera Barat,internet_desa_pct,15.0,0,Tabel 3.10 (2023)
+2023,13,Sumatera Barat,internet_lk_pct,26.78,0,Tabel 3.10 (2023)
+2023,13,Sumatera Barat,internet_pr_pct,18.28,0,Tabel 3.10 (2023)
+2023,14,Riau,internet_pct,24.93,0,Tabel 3.10 (2023)
+2023,14,Riau,internet_kota_pct,36.2,0,Tabel 3.10 (2023)
+2023,14,Riau,internet_desa_pct,17.93,0,Tabel 3.10 (2023)
+2023,14,Riau,internet_lk_pct,29.65,0,Tabel 3.10 (2023)
+2023,14,Riau,internet_pr_pct,20.04,0,Tabel 3.10 (2023)
+2023,15,Jambi,internet_pct,19.31,0,Tabel 3.10 (2023)
+2023,15,Jambi,internet_kota_pct,34.82,0,Tabel 3.10 (2023)
+2023,15,Jambi,internet_desa_pct,12.0,0,Tabel 3.10 (2023)
+2023,15,Jambi,internet_lk_pct,26.22,0,Tabel 3.10 (2023)
+2023,15,Jambi,internet_pr_pct,12.31,0,Tabel 3.10 (2023)
+2023,16,Sumatera Selatan,internet_pct,19.4,0,Tabel 3.10 (2023)
+2023,16,Sumatera Selatan,internet_kota_pct,34.92,0,Tabel 3.10 (2023)
+2023,16,Sumatera Selatan,internet_desa_pct,10.58,0,Tabel 3.10 (2023)
+2023,16,Sumatera Selatan,internet_lk_pct,23.57,0,Tabel 3.10 (2023)
+2023,16,Sumatera Selatan,internet_pr_pct,15.5,0,Tabel 3.10 (2023)
+2023,17,Bengkulu,internet_pct,18.21,0,Tabel 3.10 (2023)
+2023,17,Bengkulu,internet_kota_pct,35.97,0,Tabel 3.10 (2023)
+2023,17,Bengkulu,internet_desa_pct,11.05,0,Tabel 3.10 (2023)
+2023,17,Bengkulu,internet_lk_pct,23.09,0,Tabel 3.10 (2023)
+2023,17,Bengkulu,internet_pr_pct,13.27,0,Tabel 3.10 (2023)
+2023,18,Lampung,internet_pct,21.88,0,Tabel 3.10 (2023)
+2023,18,Lampung,internet_kota_pct,33.75,0,Tabel 3.10 (2023)
+2023,18,Lampung,internet_desa_pct,16.62,0,Tabel 3.10 (2023)
+2023,18,Lampung,internet_lk_pct,26.07,0,Tabel 3.10 (2023)
+2023,18,Lampung,internet_pr_pct,17.59,0,Tabel 3.10 (2023)
+2023,19,Kep. Bangka Belitung,internet_pct,22.58,0,Tabel 3.10 (2023)
+2023,19,Kep. Bangka Belitung,internet_kota_pct,30.23,0,Tabel 3.10 (2023)
+2023,19,Kep. Bangka Belitung,internet_desa_pct,11.8,0,Tabel 3.10 (2023)
+2023,19,Kep. Bangka Belitung,internet_lk_pct,27.31,0,Tabel 3.10 (2023)
+2023,19,Kep. Bangka Belitung,internet_pr_pct,17.66,0,Tabel 3.10 (2023)
+2023,21,Kepulauan Riau,internet_pct,46.48,0,Tabel 3.10 (2023)
+2023,21,Kepulauan Riau,internet_kota_pct,54.31,0,Tabel 3.10 (2023)
+2023,21,Kepulauan Riau,internet_desa_pct,15.91,0,Tabel 3.10 (2023)
+2023,21,Kepulauan Riau,internet_lk_pct,53.56,0,Tabel 3.10 (2023)
+2023,21,Kepulauan Riau,internet_pr_pct,38.76,0,Tabel 3.10 (2023)
+2023,31,DKI Jakarta,internet_pct,61.93,0,Tabel 3.10 (2023)
+2023,31,DKI Jakarta,internet_kota_pct,61.93,0,Tabel 3.10 (2023)
+2023,31,DKI Jakarta,internet_desa_pct,,0,Tabel 3.10 (2023)
+2023,31,DKI Jakarta,internet_lk_pct,71.33,0,Tabel 3.10 (2023)
+2023,31,DKI Jakarta,internet_pr_pct,53.36,0,Tabel 3.10 (2023)
+2023,32,Jawa Barat,internet_pct,25.62,0,Tabel 3.10 (2023)
+2023,32,Jawa Barat,internet_kota_pct,30.42,0,Tabel 3.10 (2023)
+2023,32,Jawa Barat,internet_desa_pct,11.63,0,Tabel 3.10 (2023)
+2023,32,Jawa Barat,internet_lk_pct,31.56,0,Tabel 3.10 (2023)
+2023,32,Jawa Barat,internet_pr_pct,19.98,0,Tabel 3.10 (2023)
+2023,33,Jawa Tengah,internet_pct,17.96,0,Tabel 3.10 (2023)
+2023,33,Jawa Tengah,internet_kota_pct,23.8,0,Tabel 3.10 (2023)
+2023,33,Jawa Tengah,internet_desa_pct,11.96,0,Tabel 3.10 (2023)
+2023,33,Jawa Tengah,internet_lk_pct,22.41,0,Tabel 3.10 (2023)
+2023,33,Jawa Tengah,internet_pr_pct,14.06,0,Tabel 3.10 (2023)
+2023,34,DI Yogyakarta,internet_pct,30.94,0,Tabel 3.10 (2023)
+2023,34,DI Yogyakarta,internet_kota_pct,36.84,0,Tabel 3.10 (2023)
+2023,34,DI Yogyakarta,internet_desa_pct,19.08,0,Tabel 3.10 (2023)
+2023,34,DI Yogyakarta,internet_lk_pct,36.01,0,Tabel 3.10 (2023)
+2023,34,DI Yogyakarta,internet_pr_pct,26.64,0,Tabel 3.10 (2023)
+2023,35,Jawa Timur,internet_pct,18.11,0,Tabel 3.10 (2023)
+2023,35,Jawa Timur,internet_kota_pct,25.41,0,Tabel 3.10 (2023)
+2023,35,Jawa Timur,internet_desa_pct,9.94,0,Tabel 3.10 (2023)
+2023,35,Jawa Timur,internet_lk_pct,23.35,0,Tabel 3.10 (2023)
+2023,35,Jawa Timur,internet_pr_pct,13.56,0,Tabel 3.10 (2023)
+2023,36,Banten,internet_pct,30.89,0,Tabel 3.10 (2023)
+2023,36,Banten,internet_kota_pct,39.12,0,Tabel 3.10 (2023)
+2023,36,Banten,internet_desa_pct,7.27,0,Tabel 3.10 (2023)
+2023,36,Banten,internet_lk_pct,36.05,0,Tabel 3.10 (2023)
+2023,36,Banten,internet_pr_pct,25.79,0,Tabel 3.10 (2023)
+2023,51,Bali,internet_pct,23.45,0,Tabel 3.10 (2023)
+2023,51,Bali,internet_kota_pct,28.22,0,Tabel 3.10 (2023)
+2023,51,Bali,internet_desa_pct,13.83,0,Tabel 3.10 (2023)
+2023,51,Bali,internet_lk_pct,32.11,0,Tabel 3.10 (2023)
+2023,51,Bali,internet_pr_pct,15.69,0,Tabel 3.10 (2023)
+2023,52,Nusa Tenggara Barat,internet_pct,14.82,0,Tabel 3.10 (2023)
+2023,52,Nusa Tenggara Barat,internet_kota_pct,23.49,0,Tabel 3.10 (2023)
+2023,52,Nusa Tenggara Barat,internet_desa_pct,5.91,0,Tabel 3.10 (2023)
+2023,52,Nusa Tenggara Barat,internet_lk_pct,17.27,0,Tabel 3.10 (2023)
+2023,52,Nusa Tenggara Barat,internet_pr_pct,12.79,0,Tabel 3.10 (2023)
+2023,53,Nusa Tenggara Timur,internet_pct,10.89,0,Tabel 3.10 (2023)
+2023,53,Nusa Tenggara Timur,internet_kota_pct,26.47,0,Tabel 3.10 (2023)
+2023,53,Nusa Tenggara Timur,internet_desa_pct,6.28,0,Tabel 3.10 (2023)
+2023,53,Nusa Tenggara Timur,internet_lk_pct,14.41,0,Tabel 3.10 (2023)
+2023,53,Nusa Tenggara Timur,internet_pr_pct,7.8,0,Tabel 3.10 (2023)
+2023,61,Kalimantan Barat,internet_pct,20.14,0,Tabel 3.10 (2023)
+2023,61,Kalimantan Barat,internet_kota_pct,35.91,0,Tabel 3.10 (2023)
+2023,61,Kalimantan Barat,internet_desa_pct,10.27,0,Tabel 3.10 (2023)
+2023,61,Kalimantan Barat,internet_lk_pct,24.98,0,Tabel 3.10 (2023)
+2023,61,Kalimantan Barat,internet_pr_pct,15.4,0,Tabel 3.10 (2023)
+2023,62,Kalimantan Tengah,internet_pct,22.48,0,Tabel 3.10 (2023)
+2023,62,Kalimantan Tengah,internet_kota_pct,38.61,0,Tabel 3.10 (2023)
+2023,62,Kalimantan Tengah,internet_desa_pct,12.03,0,Tabel 3.10 (2023)
+2023,62,Kalimantan Tengah,internet_lk_pct,27.55,0,Tabel 3.10 (2023)
+2023,62,Kalimantan Tengah,internet_pr_pct,16.6,0,Tabel 3.10 (2023)
+2023,63,Kalimantan Selatan,internet_pct,25.64,0,Tabel 3.10 (2023)
+2023,63,Kalimantan Selatan,internet_kota_pct,38.17,0,Tabel 3.10 (2023)
+2023,63,Kalimantan Selatan,internet_desa_pct,14.68,0,Tabel 3.10 (2023)
+2023,63,Kalimantan Selatan,internet_lk_pct,31.19,0,Tabel 3.10 (2023)
+2023,63,Kalimantan Selatan,internet_pr_pct,20.48,0,Tabel 3.10 (2023)
+2023,64,Kalimantan Timur,internet_pct,34.95,0,Tabel 3.10 (2023)
+2023,64,Kalimantan Timur,internet_kota_pct,44.24,0,Tabel 3.10 (2023)
+2023,64,Kalimantan Timur,internet_desa_pct,17.03,0,Tabel 3.10 (2023)
+2023,64,Kalimantan Timur,internet_lk_pct,39.52,0,Tabel 3.10 (2023)
+2023,64,Kalimantan Timur,internet_pr_pct,30.1,0,Tabel 3.10 (2023)
+2023,65,Kalimantan Utara,internet_pct,26.62,0,Tabel 3.10 (2023)
+2023,65,Kalimantan Utara,internet_kota_pct,34.8,0,Tabel 3.10 (2023)
+2023,65,Kalimantan Utara,internet_desa_pct,15.41,0,Tabel 3.10 (2023)
+2023,65,Kalimantan Utara,internet_lk_pct,33.04,0,Tabel 3.10 (2023)
+2023,65,Kalimantan Utara,internet_pr_pct,19.41,0,Tabel 3.10 (2023)
+2023,71,Sulawesi Utara,internet_pct,19.41,0,Tabel 3.10 (2023)
+2023,71,Sulawesi Utara,internet_kota_pct,27.26,0,Tabel 3.10 (2023)
+2023,71,Sulawesi Utara,internet_desa_pct,10.66,0,Tabel 3.10 (2023)
+2023,71,Sulawesi Utara,internet_lk_pct,19.29,0,Tabel 3.10 (2023)
+2023,71,Sulawesi Utara,internet_pr_pct,19.52,0,Tabel 3.10 (2023)
+2023,72,Sulawesi Tengah,internet_pct,11.97,0,Tabel 3.10 (2023)
+2023,72,Sulawesi Tengah,internet_kota_pct,27.88,0,Tabel 3.10 (2023)
+2023,72,Sulawesi Tengah,internet_desa_pct,5.68,0,Tabel 3.10 (2023)
+2023,72,Sulawesi Tengah,internet_lk_pct,14.37,0,Tabel 3.10 (2023)
+2023,72,Sulawesi Tengah,internet_pr_pct,9.58,0,Tabel 3.10 (2023)
+2023,73,Sulawesi Selatan,internet_pct,20.41,0,Tabel 3.10 (2023)
+2023,73,Sulawesi Selatan,internet_kota_pct,33.1,0,Tabel 3.10 (2023)
+2023,73,Sulawesi Selatan,internet_desa_pct,11.48,0,Tabel 3.10 (2023)
+2023,73,Sulawesi Selatan,internet_lk_pct,24.9,0,Tabel 3.10 (2023)
+2023,73,Sulawesi Selatan,internet_pr_pct,16.8,0,Tabel 3.10 (2023)
+2023,74,Sulawesi Tenggara,internet_pct,13.88,0,Tabel 3.10 (2023)
+2023,74,Sulawesi Tenggara,internet_kota_pct,22.0,0,Tabel 3.10 (2023)
+2023,74,Sulawesi Tenggara,internet_desa_pct,9.85,0,Tabel 3.10 (2023)
+2023,74,Sulawesi Tenggara,internet_lk_pct,16.6,0,Tabel 3.10 (2023)
+2023,74,Sulawesi Tenggara,internet_pr_pct,11.47,0,Tabel 3.10 (2023)
+2023,75,Gorontalo,internet_pct,11.18,0,Tabel 3.10 (2023)
+2023,75,Gorontalo,internet_kota_pct,18.09,0,Tabel 3.10 (2023)
+2023,75,Gorontalo,internet_desa_pct,5.77,0,Tabel 3.10 (2023)
+2023,75,Gorontalo,internet_lk_pct,8.66,0,Tabel 3.10 (2023)
+2023,75,Gorontalo,internet_pr_pct,13.37,0,Tabel 3.10 (2023)
+2023,76,Sulawesi Barat,internet_pct,9.27,0,Tabel 3.10 (2023)
+2023,76,Sulawesi Barat,internet_kota_pct,17.43,0,Tabel 3.10 (2023)
+2023,76,Sulawesi Barat,internet_desa_pct,7.09,0,Tabel 3.10 (2023)
+2023,76,Sulawesi Barat,internet_lk_pct,12.55,0,Tabel 3.10 (2023)
+2023,76,Sulawesi Barat,internet_pr_pct,6.42,0,Tabel 3.10 (2023)
+2023,81,Maluku,internet_pct,22.28,0,Tabel 3.10 (2023)
+2023,81,Maluku,internet_kota_pct,36.84,0,Tabel 3.10 (2023)
+2023,81,Maluku,internet_desa_pct,11.44,0,Tabel 3.10 (2023)
+2023,81,Maluku,internet_lk_pct,24.59,0,Tabel 3.10 (2023)
+2023,81,Maluku,internet_pr_pct,20.19,0,Tabel 3.10 (2023)
+2023,82,Maluku Utara,internet_pct,10.99,0,Tabel 3.10 (2023)
+2023,82,Maluku Utara,internet_kota_pct,27.34,0,Tabel 3.10 (2023)
+2023,82,Maluku Utara,internet_desa_pct,5.16,0,Tabel 3.10 (2023)
+2023,82,Maluku Utara,internet_lk_pct,14.73,0,Tabel 3.10 (2023)
+2023,82,Maluku Utara,internet_pr_pct,7.28,0,Tabel 3.10 (2023)
+2023,91,Papua Barat,internet_pct,23.48,0,Tabel 3.10 (2023)
+2023,91,Papua Barat,internet_kota_pct,41.52,0,Tabel 3.10 (2023)
+2023,91,Papua Barat,internet_desa_pct,10.75,0,Tabel 3.10 (2023)
+2023,91,Papua Barat,internet_lk_pct,30.13,0,Tabel 3.10 (2023)
+2023,91,Papua Barat,internet_pr_pct,15.91,0,Tabel 3.10 (2023)
+2023,94,Papua,internet_pct,19.86,0,Tabel 3.10 (2023)
+2023,94,Papua,internet_kota_pct,39.64,0,Tabel 3.10 (2023)
+2023,94,Papua,internet_desa_pct,6.01,0,Tabel 3.10 (2023)
+2023,94,Papua,internet_lk_pct,22.85,0,Tabel 3.10 (2023)
+2023,94,Papua,internet_pr_pct,16.05,0,Tabel 3.10 (2023)
+2023,0,Indonesia,internet_pct,22.87,0,Tabel 3.10 (2023)
+2023,0,Indonesia,internet_kota_pct,31.86,0,Tabel 3.10 (2023)
+2023,0,Indonesia,internet_desa_pct,11.73,0,Tabel 3.10 (2023)
+2023,0,Indonesia,internet_lk_pct,28.02,0,Tabel 3.10 (2023)
+2023,0,Indonesia,internet_pr_pct,18.17,0,Tabel 3.10 (2023)
+2024,11,Aceh,internet_pct,16.59,0,Tabel 3.9 (2024)
+2024,11,Aceh,internet_kota_pct,29.23,0,Tabel 3.9 (2024)
+2024,11,Aceh,internet_desa_pct,10.5,0,Tabel 3.9 (2024)
+2024,11,Aceh,internet_lk_pct,22.1,0,Tabel 3.9 (2024)
+2024,11,Aceh,internet_pr_pct,11.6,0,Tabel 3.9 (2024)
+2024,12,Sumatera Utara,internet_pct,35.84,0,Tabel 3.9 (2024)
+2024,12,Sumatera Utara,internet_kota_pct,41.69,0,Tabel 3.9 (2024)
+2024,12,Sumatera Utara,internet_desa_pct,28.45,0,Tabel 3.9 (2024)
+2024,12,Sumatera Utara,internet_lk_pct,40.06,0,Tabel 3.9 (2024)
+2024,12,Sumatera Utara,internet_pr_pct,32.2,0,Tabel 3.9 (2024)
+2024,13,Sumatera Barat,internet_pct,29.66,0,Tabel 3.9 (2024)
+2024,13,Sumatera Barat,internet_kota_pct,37.55,0,Tabel 3.9 (2024)
+2024,13,Sumatera Barat,internet_desa_pct,22.16,0,Tabel 3.9 (2024)
+2024,13,Sumatera Barat,internet_lk_pct,35.58,0,Tabel 3.9 (2024)
+2024,13,Sumatera Barat,internet_pr_pct,24.42,0,Tabel 3.9 (2024)
+2024,14,Riau,internet_pct,30.35,0,Tabel 3.9 (2024)
+2024,14,Riau,internet_kota_pct,45.68,0,Tabel 3.9 (2024)
+2024,14,Riau,internet_desa_pct,20.32,0,Tabel 3.9 (2024)
+2024,14,Riau,internet_lk_pct,37.69,0,Tabel 3.9 (2024)
+2024,14,Riau,internet_pr_pct,22.86,0,Tabel 3.9 (2024)
+2024,15,Jambi,internet_pct,23.12,0,Tabel 3.9 (2024)
+2024,15,Jambi,internet_kota_pct,37.24,0,Tabel 3.9 (2024)
+2024,15,Jambi,internet_desa_pct,16.39,0,Tabel 3.9 (2024)
+2024,15,Jambi,internet_lk_pct,30.25,0,Tabel 3.9 (2024)
+2024,15,Jambi,internet_pr_pct,16.05,0,Tabel 3.9 (2024)
+2024,16,Sumatera Selatan,internet_pct,23.22,0,Tabel 3.9 (2024)
+2024,16,Sumatera Selatan,internet_kota_pct,39.96,0,Tabel 3.9 (2024)
+2024,16,Sumatera Selatan,internet_desa_pct,13.22,0,Tabel 3.9 (2024)
+2024,16,Sumatera Selatan,internet_lk_pct,28.42,0,Tabel 3.9 (2024)
+2024,16,Sumatera Selatan,internet_pr_pct,18.35,0,Tabel 3.9 (2024)
+2024,17,Bengkulu,internet_pct,24.64,0,Tabel 3.9 (2024)
+2024,17,Bengkulu,internet_kota_pct,43.49,0,Tabel 3.9 (2024)
+2024,17,Bengkulu,internet_desa_pct,16.94,0,Tabel 3.9 (2024)
+2024,17,Bengkulu,internet_lk_pct,30.38,0,Tabel 3.9 (2024)
+2024,17,Bengkulu,internet_pr_pct,18.88,0,Tabel 3.9 (2024)
+2024,18,Lampung,internet_pct,25.13,0,Tabel 3.9 (2024)
+2024,18,Lampung,internet_kota_pct,35.01,0,Tabel 3.9 (2024)
+2024,18,Lampung,internet_desa_pct,20.61,0,Tabel 3.9 (2024)
+2024,18,Lampung,internet_lk_pct,29.32,0,Tabel 3.9 (2024)
+2024,18,Lampung,internet_pr_pct,20.81,0,Tabel 3.9 (2024)
+2024,19,Kep. Bangka Belitung,internet_pct,26.64,0,Tabel 3.9 (2024)
+2024,19,Kep. Bangka Belitung,internet_kota_pct,35.04,0,Tabel 3.9 (2024)
+2024,19,Kep. Bangka Belitung,internet_desa_pct,14.8,0,Tabel 3.9 (2024)
+2024,19,Kep. Bangka Belitung,internet_lk_pct,31.76,0,Tabel 3.9 (2024)
+2024,19,Kep. Bangka Belitung,internet_pr_pct,21.32,0,Tabel 3.9 (2024)
+2024,21,Kepulauan Riau,internet_pct,49.04,0,Tabel 3.9 (2024)
+2024,21,Kepulauan Riau,internet_kota_pct,55.97,0,Tabel 3.9 (2024)
+2024,21,Kepulauan Riau,internet_desa_pct,19.76,0,Tabel 3.9 (2024)
+2024,21,Kepulauan Riau,internet_lk_pct,55.47,0,Tabel 3.9 (2024)
+2024,21,Kepulauan Riau,internet_pr_pct,42.27,0,Tabel 3.9 (2024)
+2024,31,DKI Jakarta,internet_pct,64.73,0,Tabel 3.9 (2024)
+2024,31,DKI Jakarta,internet_kota_pct,64.73,0,Tabel 3.9 (2024)
+2024,31,DKI Jakarta,internet_desa_pct,,0,Tabel 3.9 (2024)
+2024,31,DKI Jakarta,internet_lk_pct,72.5,0,Tabel 3.9 (2024)
+2024,31,DKI Jakarta,internet_pr_pct,57.66,0,Tabel 3.9 (2024)
+2024,32,Jawa Barat,internet_pct,28.36,0,Tabel 3.9 (2024)
+2024,32,Jawa Barat,internet_kota_pct,33.19,0,Tabel 3.9 (2024)
+2024,32,Jawa Barat,internet_desa_pct,14.1,0,Tabel 3.9 (2024)
+2024,32,Jawa Barat,internet_lk_pct,33.76,0,Tabel 3.9 (2024)
+2024,32,Jawa Barat,internet_pr_pct,23.19,0,Tabel 3.9 (2024)
+2024,33,Jawa Tengah,internet_pct,21.07,0,Tabel 3.9 (2024)
+2024,33,Jawa Tengah,internet_kota_pct,26.42,0,Tabel 3.9 (2024)
+2024,33,Jawa Tengah,internet_desa_pct,15.46,0,Tabel 3.9 (2024)
+2024,33,Jawa Tengah,internet_lk_pct,26.01,0,Tabel 3.9 (2024)
+2024,33,Jawa Tengah,internet_pr_pct,16.74,0,Tabel 3.9 (2024)
+2024,34,DI Yogyakarta,internet_pct,33.53,0,Tabel 3.9 (2024)
+2024,34,DI Yogyakarta,internet_kota_pct,40.54,0,Tabel 3.9 (2024)
+2024,34,DI Yogyakarta,internet_desa_pct,19.01,0,Tabel 3.9 (2024)
+2024,34,DI Yogyakarta,internet_lk_pct,38.32,0,Tabel 3.9 (2024)
+2024,34,DI Yogyakarta,internet_pr_pct,29.47,0,Tabel 3.9 (2024)
+2024,35,Jawa Timur,internet_pct,20.97,0,Tabel 3.9 (2024)
+2024,35,Jawa Timur,internet_kota_pct,28.38,0,Tabel 3.9 (2024)
+2024,35,Jawa Timur,internet_desa_pct,12.51,0,Tabel 3.9 (2024)
+2024,35,Jawa Timur,internet_lk_pct,26.81,0,Tabel 3.9 (2024)
+2024,35,Jawa Timur,internet_pr_pct,15.91,0,Tabel 3.9 (2024)
+2024,36,Banten,internet_pct,31.9,0,Tabel 3.9 (2024)
+2024,36,Banten,internet_kota_pct,40.57,0,Tabel 3.9 (2024)
+2024,36,Banten,internet_desa_pct,7.65,0,Tabel 3.9 (2024)
+2024,36,Banten,internet_lk_pct,40.82,0,Tabel 3.9 (2024)
+2024,36,Banten,internet_pr_pct,22.77,0,Tabel 3.9 (2024)
+2024,51,Bali,internet_pct,28.5,0,Tabel 3.9 (2024)
+2024,51,Bali,internet_kota_pct,34.35,0,Tabel 3.9 (2024)
+2024,51,Bali,internet_desa_pct,16.51,0,Tabel 3.9 (2024)
+2024,51,Bali,internet_lk_pct,39.27,0,Tabel 3.9 (2024)
+2024,51,Bali,internet_pr_pct,18.99,0,Tabel 3.9 (2024)
+2024,52,Nusa Tenggara Barat,internet_pct,17.85,0,Tabel 3.9 (2024)
+2024,52,Nusa Tenggara Barat,internet_kota_pct,25.78,0,Tabel 3.9 (2024)
+2024,52,Nusa Tenggara Barat,internet_desa_pct,9.53,0,Tabel 3.9 (2024)
+2024,52,Nusa Tenggara Barat,internet_lk_pct,21.69,0,Tabel 3.9 (2024)
+2024,52,Nusa Tenggara Barat,internet_pr_pct,14.65,0,Tabel 3.9 (2024)
+2024,53,Nusa Tenggara Timur,internet_pct,14.67,0,Tabel 3.9 (2024)
+2024,53,Nusa Tenggara Timur,internet_kota_pct,37.26,0,Tabel 3.9 (2024)
+2024,53,Nusa Tenggara Timur,internet_desa_pct,7.68,0,Tabel 3.9 (2024)
+2024,53,Nusa Tenggara Timur,internet_lk_pct,17.43,0,Tabel 3.9 (2024)
+2024,53,Nusa Tenggara Timur,internet_pr_pct,12.25,0,Tabel 3.9 (2024)
+2024,61,Kalimantan Barat,internet_pct,28.07,0,Tabel 3.9 (2024)
+2024,61,Kalimantan Barat,internet_kota_pct,49.01,0,Tabel 3.9 (2024)
+2024,61,Kalimantan Barat,internet_desa_pct,14.06,0,Tabel 3.9 (2024)
+2024,61,Kalimantan Barat,internet_lk_pct,34.04,0,Tabel 3.9 (2024)
+2024,61,Kalimantan Barat,internet_pr_pct,22.23,0,Tabel 3.9 (2024)
+2024,62,Kalimantan Tengah,internet_pct,31.54,0,Tabel 3.9 (2024)
+2024,62,Kalimantan Tengah,internet_kota_pct,51.76,0,Tabel 3.9 (2024)
+2024,62,Kalimantan Tengah,internet_desa_pct,17.69,0,Tabel 3.9 (2024)
+2024,62,Kalimantan Tengah,internet_lk_pct,38.38,0,Tabel 3.9 (2024)
+2024,62,Kalimantan Tengah,internet_pr_pct,23.56,0,Tabel 3.9 (2024)
+2024,63,Kalimantan Selatan,internet_pct,28.05,0,Tabel 3.9 (2024)
+2024,63,Kalimantan Selatan,internet_kota_pct,39.86,0,Tabel 3.9 (2024)
+2024,63,Kalimantan Selatan,internet_desa_pct,17.39,0,Tabel 3.9 (2024)
+2024,63,Kalimantan Selatan,internet_lk_pct,35.4,0,Tabel 3.9 (2024)
+2024,63,Kalimantan Selatan,internet_pr_pct,21.12,0,Tabel 3.9 (2024)
+2024,64,Kalimantan Timur,internet_pct,42.23,0,Tabel 3.9 (2024)
+2024,64,Kalimantan Timur,internet_kota_pct,50.22,0,Tabel 3.9 (2024)
+2024,64,Kalimantan Timur,internet_desa_pct,26.86,0,Tabel 3.9 (2024)
+2024,64,Kalimantan Timur,internet_lk_pct,50.62,0,Tabel 3.9 (2024)
+2024,64,Kalimantan Timur,internet_pr_pct,33.17,0,Tabel 3.9 (2024)
+2024,65,Kalimantan Utara,internet_pct,37.66,0,Tabel 3.9 (2024)
+2024,65,Kalimantan Utara,internet_kota_pct,47.95,0,Tabel 3.9 (2024)
+2024,65,Kalimantan Utara,internet_desa_pct,23.36,0,Tabel 3.9 (2024)
+2024,65,Kalimantan Utara,internet_lk_pct,41.27,0,Tabel 3.9 (2024)
+2024,65,Kalimantan Utara,internet_pr_pct,33.53,0,Tabel 3.9 (2024)
+2024,71,Sulawesi Utara,internet_pct,24.04,0,Tabel 3.9 (2024)
+2024,71,Sulawesi Utara,internet_kota_pct,33.43,0,Tabel 3.9 (2024)
+2024,71,Sulawesi Utara,internet_desa_pct,13.38,0,Tabel 3.9 (2024)
+2024,71,Sulawesi Utara,internet_lk_pct,26.17,0,Tabel 3.9 (2024)
+2024,71,Sulawesi Utara,internet_pr_pct,22.06,0,Tabel 3.9 (2024)
+2024,72,Sulawesi Tengah,internet_pct,17.28,0,Tabel 3.9 (2024)
+2024,72,Sulawesi Tengah,internet_kota_pct,31.83,0,Tabel 3.9 (2024)
+2024,72,Sulawesi Tengah,internet_desa_pct,11.1,0,Tabel 3.9 (2024)
+2024,72,Sulawesi Tengah,internet_lk_pct,20.35,0,Tabel 3.9 (2024)
+2024,72,Sulawesi Tengah,internet_pr_pct,14.24,0,Tabel 3.9 (2024)
+2024,73,Sulawesi Selatan,internet_pct,23.99,0,Tabel 3.9 (2024)
+2024,73,Sulawesi Selatan,internet_kota_pct,38.36,0,Tabel 3.9 (2024)
+2024,73,Sulawesi Selatan,internet_desa_pct,13.35,0,Tabel 3.9 (2024)
+2024,73,Sulawesi Selatan,internet_lk_pct,28.66,0,Tabel 3.9 (2024)
+2024,73,Sulawesi Selatan,internet_pr_pct,20.2,0,Tabel 3.9 (2024)
+2024,74,Sulawesi Tenggara,internet_pct,19.52,0,Tabel 3.9 (2024)
+2024,74,Sulawesi Tenggara,internet_kota_pct,31.16,0,Tabel 3.9 (2024)
+2024,74,Sulawesi Tenggara,internet_desa_pct,13.52,0,Tabel 3.9 (2024)
+2024,74,Sulawesi Tenggara,internet_lk_pct,23.99,0,Tabel 3.9 (2024)
+2024,74,Sulawesi Tenggara,internet_pr_pct,15.38,0,Tabel 3.9 (2024)
+2024,75,Gorontalo,internet_pct,13.86,0,Tabel 3.9 (2024)
+2024,75,Gorontalo,internet_kota_pct,20.67,0,Tabel 3.9 (2024)
+2024,75,Gorontalo,internet_desa_pct,8.1,0,Tabel 3.9 (2024)
+2024,75,Gorontalo,internet_lk_pct,13.54,0,Tabel 3.9 (2024)
+2024,75,Gorontalo,internet_pr_pct,14.14,0,Tabel 3.9 (2024)
+2024,76,Sulawesi Barat,internet_pct,16.35,0,Tabel 3.9 (2024)
+2024,76,Sulawesi Barat,internet_kota_pct,31.81,0,Tabel 3.9 (2024)
+2024,76,Sulawesi Barat,internet_desa_pct,12.12,0,Tabel 3.9 (2024)
+2024,76,Sulawesi Barat,internet_lk_pct,18.45,0,Tabel 3.9 (2024)
+2024,76,Sulawesi Barat,internet_pr_pct,14.49,0,Tabel 3.9 (2024)
+2024,81,Maluku,internet_pct,20.19,0,Tabel 3.9 (2024)
+2024,81,Maluku,internet_kota_pct,34.75,0,Tabel 3.9 (2024)
+2024,81,Maluku,internet_desa_pct,10.56,0,Tabel 3.9 (2024)
+2024,81,Maluku,internet_lk_pct,22.56,0,Tabel 3.9 (2024)
+2024,81,Maluku,internet_pr_pct,18.02,0,Tabel 3.9 (2024)
+2024,82,Maluku Utara,internet_pct,16.37,0,Tabel 3.9 (2024)
+2024,82,Maluku Utara,internet_kota_pct,34.95,0,Tabel 3.9 (2024)
+2024,82,Maluku Utara,internet_desa_pct,9.36,0,Tabel 3.9 (2024)
+2024,82,Maluku Utara,internet_lk_pct,20.74,0,Tabel 3.9 (2024)
+2024,82,Maluku Utara,internet_pr_pct,12.01,0,Tabel 3.9 (2024)
+2024,91,Papua Barat,internet_pct,27.39,0,Tabel 3.9 (2024)
+2024,91,Papua Barat,internet_kota_pct,52.17,0,Tabel 3.9 (2024)
+2024,91,Papua Barat,internet_desa_pct,16.17,0,Tabel 3.9 (2024)
+2024,91,Papua Barat,internet_lk_pct,34.65,0,Tabel 3.9 (2024)
+2024,91,Papua Barat,internet_pr_pct,19.11,0,Tabel 3.9 (2024)
+2024,92,Papua Barat Daya,internet_pct,30.39,0,Tabel 3.9 (2024)
+2024,92,Papua Barat Daya,internet_kota_pct,46.79,0,Tabel 3.9 (2024)
+2024,92,Papua Barat Daya,internet_desa_pct,15.32,0,Tabel 3.9 (2024)
+2024,92,Papua Barat Daya,internet_lk_pct,37.92,0,Tabel 3.9 (2024)
+2024,92,Papua Barat Daya,internet_pr_pct,22.42,0,Tabel 3.9 (2024)
+2024,94,Papua,internet_pct,37.87,0,Tabel 3.9 (2024)
+2024,94,Papua,internet_kota_pct,54.41,0,Tabel 3.9 (2024)
+2024,94,Papua,internet_desa_pct,13.53,0,Tabel 3.9 (2024)
+2024,94,Papua,internet_lk_pct,40.66,0,Tabel 3.9 (2024)
+2024,94,Papua,internet_pr_pct,34.78,0,Tabel 3.9 (2024)
+2024,95,Papua Selatan,internet_pct,24.26,0,Tabel 3.9 (2024)
+2024,95,Papua Selatan,internet_kota_pct,38.18,0,Tabel 3.9 (2024)
+2024,95,Papua Selatan,internet_desa_pct,15.8,0,Tabel 3.9 (2024)
+2024,95,Papua Selatan,internet_lk_pct,30.0,0,Tabel 3.9 (2024)
+2024,95,Papua Selatan,internet_pr_pct,17.68,0,Tabel 3.9 (2024)
+2024,96,Papua Tengah,internet_pct,22.78,0,Tabel 3.9 (2024)
+2024,96,Papua Tengah,internet_kota_pct,55.31,0,Tabel 3.9 (2024)
+2024,96,Papua Tengah,internet_desa_pct,5.77,0,Tabel 3.9 (2024)
+2024,96,Papua Tengah,internet_lk_pct,24.5,0,Tabel 3.9 (2024)
+2024,96,Papua Tengah,internet_pr_pct,20.38,0,Tabel 3.9 (2024)
+2024,97,Papua Pegunungan,internet_pct,3.04,0,Tabel 3.9 (2024)
+2024,97,Papua Pegunungan,internet_kota_pct,23.58,0,Tabel 3.9 (2024)
+2024,97,Papua Pegunungan,internet_desa_pct,,0,Tabel 3.9 (2024)
+2024,97,Papua Pegunungan,internet_lk_pct,2.91,0,Tabel 3.9 (2024)
+2024,97,Papua Pegunungan,internet_pr_pct,,0,Tabel 3.9 (2024)
+2024,0,Indonesia,internet_pct,26.42,0,Tabel 3.9 (2024)
+2024,0,Indonesia,internet_kota_pct,35.52,0,Tabel 3.9 (2024)
+2024,0,Indonesia,internet_desa_pct,14.95,0,Tabel 3.9 (2024)
+2024,0,Indonesia,internet_lk_pct,32.05,0,Tabel 3.9 (2024)
+2024,0,Indonesia,internet_pr_pct,21.26,0,Tabel 3.9 (2024)
+2025,11,Aceh,internet_pct,23.24,0,Tabel 3.9 (2025)
+2025,11,Aceh,internet_kota_pct,37.78,0,Tabel 3.9 (2025)
+2025,11,Aceh,internet_desa_pct,15.92,0,Tabel 3.9 (2025)
+2025,11,Aceh,internet_lk_pct,29.43,0,Tabel 3.9 (2025)
+2025,11,Aceh,internet_pr_pct,17.72,0,Tabel 3.9 (2025)
+2025,12,Sumatera Utara,internet_pct,44.18,0,Tabel 3.9 (2025)
+2025,12,Sumatera Utara,internet_kota_pct,48.99,0,Tabel 3.9 (2025)
+2025,12,Sumatera Utara,internet_desa_pct,37.98,0,Tabel 3.9 (2025)
+2025,12,Sumatera Utara,internet_lk_pct,50.5,0,Tabel 3.9 (2025)
+2025,12,Sumatera Utara,internet_pr_pct,38.69,0,Tabel 3.9 (2025)
+2025,13,Sumatera Barat,internet_pct,39.64,0,Tabel 3.9 (2025)
+2025,13,Sumatera Barat,internet_kota_pct,49.42,0,Tabel 3.9 (2025)
+2025,13,Sumatera Barat,internet_desa_pct,30.06,0,Tabel 3.9 (2025)
+2025,13,Sumatera Barat,internet_lk_pct,44.7,0,Tabel 3.9 (2025)
+2025,13,Sumatera Barat,internet_pr_pct,35.21,0,Tabel 3.9 (2025)
+2025,14,Riau,internet_pct,39.75,0,Tabel 3.9 (2025)
+2025,14,Riau,internet_kota_pct,54.94,0,Tabel 3.9 (2025)
+2025,14,Riau,internet_desa_pct,30.29,0,Tabel 3.9 (2025)
+2025,14,Riau,internet_lk_pct,48.72,0,Tabel 3.9 (2025)
+2025,14,Riau,internet_pr_pct,30.84,0,Tabel 3.9 (2025)
+2025,15,Jambi,internet_pct,30.29,0,Tabel 3.9 (2025)
+2025,15,Jambi,internet_kota_pct,43.83,0,Tabel 3.9 (2025)
+2025,15,Jambi,internet_desa_pct,23.46,0,Tabel 3.9 (2025)
+2025,15,Jambi,internet_lk_pct,38.48,0,Tabel 3.9 (2025)
+2025,15,Jambi,internet_pr_pct,22.19,0,Tabel 3.9 (2025)
+2025,16,Sumatera Selatan,internet_pct,32.3,0,Tabel 3.9 (2025)
+2025,16,Sumatera Selatan,internet_kota_pct,47.54,0,Tabel 3.9 (2025)
+2025,16,Sumatera Selatan,internet_desa_pct,23.29,0,Tabel 3.9 (2025)
+2025,16,Sumatera Selatan,internet_lk_pct,38.36,0,Tabel 3.9 (2025)
+2025,16,Sumatera Selatan,internet_pr_pct,26.55,0,Tabel 3.9 (2025)
+2025,17,Bengkulu,internet_pct,31.36,0,Tabel 3.9 (2025)
+2025,17,Bengkulu,internet_kota_pct,51.21,0,Tabel 3.9 (2025)
+2025,17,Bengkulu,internet_desa_pct,23.22,0,Tabel 3.9 (2025)
+2025,17,Bengkulu,internet_lk_pct,38.13,0,Tabel 3.9 (2025)
+2025,17,Bengkulu,internet_pr_pct,24.53,0,Tabel 3.9 (2025)
+2025,18,Lampung,internet_pct,35.57,0,Tabel 3.9 (2025)
+2025,18,Lampung,internet_kota_pct,44.79,0,Tabel 3.9 (2025)
+2025,18,Lampung,internet_desa_pct,31.17,0,Tabel 3.9 (2025)
+2025,18,Lampung,internet_lk_pct,41.25,0,Tabel 3.9 (2025)
+2025,18,Lampung,internet_pr_pct,29.9,0,Tabel 3.9 (2025)
+2025,19,Kep. Bangka Belitung,internet_pct,34.39,0,Tabel 3.9 (2025)
+2025,19,Kep. Bangka Belitung,internet_kota_pct,42.62,0,Tabel 3.9 (2025)
+2025,19,Kep. Bangka Belitung,internet_desa_pct,21.62,0,Tabel 3.9 (2025)
+2025,19,Kep. Bangka Belitung,internet_lk_pct,38.96,0,Tabel 3.9 (2025)
+2025,19,Kep. Bangka Belitung,internet_pr_pct,29.59,0,Tabel 3.9 (2025)
+2025,21,Kepulauan Riau,internet_pct,62.25,0,Tabel 3.9 (2025)
+2025,21,Kepulauan Riau,internet_kota_pct,67.16,0,Tabel 3.9 (2025)
+2025,21,Kepulauan Riau,internet_desa_pct,32.72,0,Tabel 3.9 (2025)
+2025,21,Kepulauan Riau,internet_lk_pct,69.55,0,Tabel 3.9 (2025)
+2025,21,Kepulauan Riau,internet_pr_pct,54.62,0,Tabel 3.9 (2025)
+2025,31,DKI Jakarta,internet_pct,72.73,0,Tabel 3.9 (2025)
+2025,31,DKI Jakarta,internet_kota_pct,72.73,0,Tabel 3.9 (2025)
+2025,31,DKI Jakarta,internet_desa_pct,,0,Tabel 3.9 (2025)
+2025,31,DKI Jakarta,internet_lk_pct,77.55,0,Tabel 3.9 (2025)
+2025,31,DKI Jakarta,internet_pr_pct,68.25,0,Tabel 3.9 (2025)
+2025,32,Jawa Barat,internet_pct,36.91,0,Tabel 3.9 (2025)
+2025,32,Jawa Barat,internet_kota_pct,40.42,0,Tabel 3.9 (2025)
+2025,32,Jawa Barat,internet_desa_pct,25.91,0,Tabel 3.9 (2025)
+2025,32,Jawa Barat,internet_lk_pct,43.25,0,Tabel 3.9 (2025)
+2025,32,Jawa Barat,internet_pr_pct,30.88,0,Tabel 3.9 (2025)
+2025,33,Jawa Tengah,internet_pct,28.12,0,Tabel 3.9 (2025)
+2025,33,Jawa Tengah,internet_kota_pct,33.17,0,Tabel 3.9 (2025)
+2025,33,Jawa Tengah,internet_desa_pct,22.69,0,Tabel 3.9 (2025)
+2025,33,Jawa Tengah,internet_lk_pct,34.1,0,Tabel 3.9 (2025)
+2025,33,Jawa Tengah,internet_pr_pct,22.8,0,Tabel 3.9 (2025)
+2025,34,DI Yogyakarta,internet_pct,35.9,0,Tabel 3.9 (2025)
+2025,34,DI Yogyakarta,internet_kota_pct,41.35,0,Tabel 3.9 (2025)
+2025,34,DI Yogyakarta,internet_desa_pct,24.43,0,Tabel 3.9 (2025)
+2025,34,DI Yogyakarta,internet_lk_pct,43.56,0,Tabel 3.9 (2025)
+2025,34,DI Yogyakarta,internet_pr_pct,29.4,0,Tabel 3.9 (2025)
+2025,35,Jawa Timur,internet_pct,27.76,0,Tabel 3.9 (2025)
+2025,35,Jawa Timur,internet_kota_pct,35.5,0,Tabel 3.9 (2025)
+2025,35,Jawa Timur,internet_desa_pct,18.67,0,Tabel 3.9 (2025)
+2025,35,Jawa Timur,internet_lk_pct,35.03,0,Tabel 3.9 (2025)
+2025,35,Jawa Timur,internet_pr_pct,21.43,0,Tabel 3.9 (2025)
+2025,36,Banten,internet_pct,39.01,0,Tabel 3.9 (2025)
+2025,36,Banten,internet_kota_pct,45.61,0,Tabel 3.9 (2025)
+2025,36,Banten,internet_desa_pct,15.33,0,Tabel 3.9 (2025)
+2025,36,Banten,internet_lk_pct,48.13,0,Tabel 3.9 (2025)
+2025,36,Banten,internet_pr_pct,29.82,0,Tabel 3.9 (2025)
+2025,51,Bali,internet_pct,33.74,0,Tabel 3.9 (2025)
+2025,51,Bali,internet_kota_pct,37.79,0,Tabel 3.9 (2025)
+2025,51,Bali,internet_desa_pct,25.39,0,Tabel 3.9 (2025)
+2025,51,Bali,internet_lk_pct,44.4,0,Tabel 3.9 (2025)
+2025,51,Bali,internet_pr_pct,24.19,0,Tabel 3.9 (2025)
+2025,52,Nusa Tenggara Barat,internet_pct,23.92,0,Tabel 3.9 (2025)
+2025,52,Nusa Tenggara Barat,internet_kota_pct,27.67,0,Tabel 3.9 (2025)
+2025,52,Nusa Tenggara Barat,internet_desa_pct,19.71,0,Tabel 3.9 (2025)
+2025,52,Nusa Tenggara Barat,internet_lk_pct,28.18,0,Tabel 3.9 (2025)
+2025,52,Nusa Tenggara Barat,internet_pr_pct,20.31,0,Tabel 3.9 (2025)
+2025,53,Nusa Tenggara Timur,internet_pct,23.18,0,Tabel 3.9 (2025)
+2025,53,Nusa Tenggara Timur,internet_kota_pct,47.9,0,Tabel 3.9 (2025)
+2025,53,Nusa Tenggara Timur,internet_desa_pct,15.64,0,Tabel 3.9 (2025)
+2025,53,Nusa Tenggara Timur,internet_lk_pct,28.35,0,Tabel 3.9 (2025)
+2025,53,Nusa Tenggara Timur,internet_pr_pct,18.62,0,Tabel 3.9 (2025)
+2025,61,Kalimantan Barat,internet_pct,35.09,0,Tabel 3.9 (2025)
+2025,61,Kalimantan Barat,internet_kota_pct,53.26,0,Tabel 3.9 (2025)
+2025,61,Kalimantan Barat,internet_desa_pct,23.38,0,Tabel 3.9 (2025)
+2025,61,Kalimantan Barat,internet_lk_pct,42.96,0,Tabel 3.9 (2025)
+2025,61,Kalimantan Barat,internet_pr_pct,27.32,0,Tabel 3.9 (2025)
+2025,62,Kalimantan Tengah,internet_pct,43.29,0,Tabel 3.9 (2025)
+2025,62,Kalimantan Tengah,internet_kota_pct,57.94,0,Tabel 3.9 (2025)
+2025,62,Kalimantan Tengah,internet_desa_pct,32.3,0,Tabel 3.9 (2025)
+2025,62,Kalimantan Tengah,internet_lk_pct,51.23,0,Tabel 3.9 (2025)
+2025,62,Kalimantan Tengah,internet_pr_pct,33.86,0,Tabel 3.9 (2025)
+2025,63,Kalimantan Selatan,internet_pct,36.73,0,Tabel 3.9 (2025)
+2025,63,Kalimantan Selatan,internet_kota_pct,47.84,0,Tabel 3.9 (2025)
+2025,63,Kalimantan Selatan,internet_desa_pct,26.08,0,Tabel 3.9 (2025)
+2025,63,Kalimantan Selatan,internet_lk_pct,46.94,0,Tabel 3.9 (2025)
+2025,63,Kalimantan Selatan,internet_pr_pct,27.15,0,Tabel 3.9 (2025)
+2025,64,Kalimantan Timur,internet_pct,49.53,0,Tabel 3.9 (2025)
+2025,64,Kalimantan Timur,internet_kota_pct,57.0,0,Tabel 3.9 (2025)
+2025,64,Kalimantan Timur,internet_desa_pct,34.12,0,Tabel 3.9 (2025)
+2025,64,Kalimantan Timur,internet_lk_pct,56.0,0,Tabel 3.9 (2025)
+2025,64,Kalimantan Timur,internet_pr_pct,42.48,0,Tabel 3.9 (2025)
+2025,65,Kalimantan Utara,internet_pct,43.14,0,Tabel 3.9 (2025)
+2025,65,Kalimantan Utara,internet_kota_pct,47.42,0,Tabel 3.9 (2025)
+2025,65,Kalimantan Utara,internet_desa_pct,37.41,0,Tabel 3.9 (2025)
+2025,65,Kalimantan Utara,internet_lk_pct,45.67,0,Tabel 3.9 (2025)
+2025,65,Kalimantan Utara,internet_pr_pct,40.18,0,Tabel 3.9 (2025)
+2025,71,Sulawesi Utara,internet_pct,32.33,0,Tabel 3.9 (2025)
+2025,71,Sulawesi Utara,internet_kota_pct,42.74,0,Tabel 3.9 (2025)
+2025,71,Sulawesi Utara,internet_desa_pct,19.94,0,Tabel 3.9 (2025)
+2025,71,Sulawesi Utara,internet_lk_pct,33.25,0,Tabel 3.9 (2025)
+2025,71,Sulawesi Utara,internet_pr_pct,31.47,0,Tabel 3.9 (2025)
+2025,72,Sulawesi Tengah,internet_pct,24.02,0,Tabel 3.9 (2025)
+2025,72,Sulawesi Tengah,internet_kota_pct,39.03,0,Tabel 3.9 (2025)
+2025,72,Sulawesi Tengah,internet_desa_pct,17.54,0,Tabel 3.9 (2025)
+2025,72,Sulawesi Tengah,internet_lk_pct,28.51,0,Tabel 3.9 (2025)
+2025,72,Sulawesi Tengah,internet_pr_pct,19.58,0,Tabel 3.9 (2025)
+2025,73,Sulawesi Selatan,internet_pct,33.97,0,Tabel 3.9 (2025)
+2025,73,Sulawesi Selatan,internet_kota_pct,47.9,0,Tabel 3.9 (2025)
+2025,73,Sulawesi Selatan,internet_desa_pct,23.44,0,Tabel 3.9 (2025)
+2025,73,Sulawesi Selatan,internet_lk_pct,39.1,0,Tabel 3.9 (2025)
+2025,73,Sulawesi Selatan,internet_pr_pct,29.75,0,Tabel 3.9 (2025)
+2025,74,Sulawesi Tenggara,internet_pct,25.76,0,Tabel 3.9 (2025)
+2025,74,Sulawesi Tenggara,internet_kota_pct,35.03,0,Tabel 3.9 (2025)
+2025,74,Sulawesi Tenggara,internet_desa_pct,21.17,0,Tabel 3.9 (2025)
+2025,74,Sulawesi Tenggara,internet_lk_pct,32.02,0,Tabel 3.9 (2025)
+2025,74,Sulawesi Tenggara,internet_pr_pct,20.02,0,Tabel 3.9 (2025)
+2025,75,Gorontalo,internet_pct,22.15,0,Tabel 3.9 (2025)
+2025,75,Gorontalo,internet_kota_pct,31.33,0,Tabel 3.9 (2025)
+2025,75,Gorontalo,internet_desa_pct,14.38,0,Tabel 3.9 (2025)
+2025,75,Gorontalo,internet_lk_pct,24.82,0,Tabel 3.9 (2025)
+2025,75,Gorontalo,internet_pr_pct,19.74,0,Tabel 3.9 (2025)
+2025,76,Sulawesi Barat,internet_pct,23.87,0,Tabel 3.9 (2025)
+2025,76,Sulawesi Barat,internet_kota_pct,38.14,0,Tabel 3.9 (2025)
+2025,76,Sulawesi Barat,internet_desa_pct,19.85,0,Tabel 3.9 (2025)
+2025,76,Sulawesi Barat,internet_lk_pct,28.84,0,Tabel 3.9 (2025)
+2025,76,Sulawesi Barat,internet_pr_pct,19.41,0,Tabel 3.9 (2025)
+2025,81,Maluku,internet_pct,33.4,0,Tabel 3.9 (2025)
+2025,81,Maluku,internet_kota_pct,52.02,0,Tabel 3.9 (2025)
+2025,81,Maluku,internet_desa_pct,19.26,0,Tabel 3.9 (2025)
+2025,81,Maluku,internet_lk_pct,36.42,0,Tabel 3.9 (2025)
+2025,81,Maluku,internet_pr_pct,30.61,0,Tabel 3.9 (2025)
+2025,82,Maluku Utara,internet_pct,23.19,0,Tabel 3.9 (2025)
+2025,82,Maluku Utara,internet_kota_pct,51.62,0,Tabel 3.9 (2025)
+2025,82,Maluku Utara,internet_desa_pct,12.36,0,Tabel 3.9 (2025)
+2025,82,Maluku Utara,internet_lk_pct,29.38,0,Tabel 3.9 (2025)
+2025,82,Maluku Utara,internet_pr_pct,17.07,0,Tabel 3.9 (2025)
+2025,91,Papua Barat,internet_pct,35.33,0,Tabel 3.9 (2025)
+2025,91,Papua Barat,internet_kota_pct,41.12,0,Tabel 3.9 (2025)
+2025,91,Papua Barat,internet_desa_pct,32.7,0,Tabel 3.9 (2025)
+2025,91,Papua Barat,internet_lk_pct,43.97,0,Tabel 3.9 (2025)
+2025,91,Papua Barat,internet_pr_pct,25.27,0,Tabel 3.9 (2025)
+2025,92,Papua Barat Daya,internet_pct,35.18,0,Tabel 3.9 (2025)
+2025,92,Papua Barat Daya,internet_kota_pct,49.5,0,Tabel 3.9 (2025)
+2025,92,Papua Barat Daya,internet_desa_pct,19.07,0,Tabel 3.9 (2025)
+2025,92,Papua Barat Daya,internet_lk_pct,37.72,0,Tabel 3.9 (2025)
+2025,92,Papua Barat Daya,internet_pr_pct,32.39,0,Tabel 3.9 (2025)
+2025,94,Papua,internet_pct,38.32,0,Tabel 3.9 (2025)
+2025,94,Papua,internet_kota_pct,49.98,0,Tabel 3.9 (2025)
+2025,94,Papua,internet_desa_pct,20.86,0,Tabel 3.9 (2025)
+2025,94,Papua,internet_lk_pct,44.54,0,Tabel 3.9 (2025)
+2025,94,Papua,internet_pr_pct,31.78,0,Tabel 3.9 (2025)
+2025,95,Papua Selatan,internet_pct,30.68,0,Tabel 3.9 (2025)
+2025,95,Papua Selatan,internet_kota_pct,54.44,0,Tabel 3.9 (2025)
+2025,95,Papua Selatan,internet_desa_pct,18.32,0,Tabel 3.9 (2025)
+2025,95,Papua Selatan,internet_lk_pct,40.47,0,Tabel 3.9 (2025)
+2025,95,Papua Selatan,internet_pr_pct,19.46,0,Tabel 3.9 (2025)
+2025,96,Papua Tengah,internet_pct,20.83,0,Tabel 3.9 (2025)
+2025,96,Papua Tengah,internet_kota_pct,46.58,0,Tabel 3.9 (2025)
+2025,96,Papua Tengah,internet_desa_pct,10.7,0,Tabel 3.9 (2025)
+2025,96,Papua Tengah,internet_lk_pct,22.26,0,Tabel 3.9 (2025)
+2025,96,Papua Tengah,internet_pr_pct,18.67,0,Tabel 3.9 (2025)
+2025,97,Papua Pegunungan,internet_pct,15.06,0,Tabel 3.9 (2025)
+2025,97,Papua Pegunungan,internet_kota_pct,68.69,1,Tabel 3.9 (2025)
+2025,97,Papua Pegunungan,internet_desa_pct,8.11,1,Tabel 3.9 (2025)
+2025,97,Papua Pegunungan,internet_lk_pct,19.58,0,Tabel 3.9 (2025)
+2025,97,Papua Pegunungan,internet_pr_pct,,0,Tabel 3.9 (2025)
+2025,0,Indonesia,internet_pct,34.13,0,Tabel 3.9 (2025)
+2025,0,Indonesia,internet_kota_pct,42.52,0,Tabel 3.9 (2025)
+2025,0,Indonesia,internet_desa_pct,23.18,0,Tabel 3.9 (2025)
+2025,0,Indonesia,internet_lk_pct,40.75,0,Tabel 3.9 (2025)
+2025,0,Indonesia,internet_pr_pct,28.06,0,Tabel 3.9 (2025)
+2025,11,Aceh,lansia_pct_penduduk,9.53,0,Tabel 2.7 (2025)
+2025,12,Sumatera Utara,lansia_pct_penduduk,10.22,0,Tabel 2.7 (2025)
+2025,13,Sumatera Barat,lansia_pct_penduduk,11.98,0,Tabel 2.7 (2025)
+2025,14,Riau,lansia_pct_penduduk,8.62,0,Tabel 2.7 (2025)
+2025,15,Jambi,lansia_pct_penduduk,9.93,0,Tabel 2.7 (2025)
+2025,16,Sumatera Selatan,lansia_pct_penduduk,10.62,0,Tabel 2.7 (2025)
+2025,17,Bengkulu,lansia_pct_penduduk,10.22,0,Tabel 2.7 (2025)
+2025,18,Lampung,lansia_pct_penduduk,11.36,0,Tabel 2.7 (2025)
+2025,19,Kep. Bangka Belitung,lansia_pct_penduduk,10.23,0,Tabel 2.7 (2025)
+2025,21,Kepulauan Riau,lansia_pct_penduduk,8.05,0,Tabel 2.7 (2025)
+2025,31,DKI Jakarta,lansia_pct_penduduk,11.97,0,Tabel 2.7 (2025)
+2025,32,Jawa Barat,lansia_pct_penduduk,11.48,0,Tabel 2.7 (2025)
+2025,33,Jawa Tengah,lansia_pct_penduduk,14.39,0,Tabel 2.7 (2025)
+2025,34,DI Yogyakarta,lansia_pct_penduduk,17.78,0,Tabel 2.7 (2025)
+2025,35,Jawa Timur,lansia_pct_penduduk,15.4,0,Tabel 2.7 (2025)
+2025,36,Banten,lansia_pct_penduduk,9.48,0,Tabel 2.7 (2025)
+2025,51,Bali,lansia_pct_penduduk,15.03,0,Tabel 2.7 (2025)
+2025,52,Nusa Tenggara Barat,lansia_pct_penduduk,9.69,0,Tabel 2.7 (2025)
+2025,53,Nusa Tenggara Timur,lansia_pct_penduduk,9.91,0,Tabel 2.7 (2025)
+2025,61,Kalimantan Barat,lansia_pct_penduduk,9.85,0,Tabel 2.7 (2025)
+2025,62,Kalimantan Tengah,lansia_pct_penduduk,9.19,0,Tabel 2.7 (2025)
+2025,63,Kalimantan Selatan,lansia_pct_penduduk,10.23,0,Tabel 2.7 (2025)
+2025,64,Kalimantan Timur,lansia_pct_penduduk,9.03,0,Tabel 2.7 (2025)
+2025,65,Kalimantan Utara,lansia_pct_penduduk,8.74,0,Tabel 2.7 (2025)
+2025,71,Sulawesi Utara,lansia_pct_penduduk,14.08,0,Tabel 2.7 (2025)
+2025,72,Sulawesi Tengah,lansia_pct_penduduk,9.9,0,Tabel 2.7 (2025)
+2025,73,Sulawesi Selatan,lansia_pct_penduduk,11.67,0,Tabel 2.7 (2025)
+2025,74,Sulawesi Tenggara,lansia_pct_penduduk,8.83,0,Tabel 2.7 (2025)
+2025,75,Gorontalo,lansia_pct_penduduk,10.45,0,Tabel 2.7 (2025)
+2025,76,Sulawesi Barat,lansia_pct_penduduk,8.78,0,Tabel 2.7 (2025)
+2025,81,Maluku,lansia_pct_penduduk,9.54,0,Tabel 2.7 (2025)
+2025,82,Maluku Utara,lansia_pct_penduduk,8.55,0,Tabel 2.7 (2025)
+2025,91,Papua Barat,lansia_pct_penduduk,6.75,0,Tabel 2.7 (2025)
+2025,92,Papua Barat Daya,lansia_pct_penduduk,7.82,0,Tabel 2.7 (2025)
+2025,94,Papua,lansia_pct_penduduk,7.95,0,Tabel 2.7 (2025)
+2025,95,Papua Selatan,lansia_pct_penduduk,6.78,0,Tabel 2.7 (2025)
+2025,96,Papua Tengah,lansia_pct_penduduk,6.69,0,Tabel 2.7 (2025)
+2025,97,Papua Pegunungan,lansia_pct_penduduk,8.63,0,Tabel 2.7 (2025)
+2025,0,Indonesia,lansia_pct_penduduk,11.93,0,Tabel 2.7 (2025)
+2025,11,Aceh,tinggal_sendiri_pct,7.44,0,Tabel 2.11 (2025)
+2025,11,Aceh,tinggal_pasangan_pct,17.43,0,Tabel 2.11 (2025)
+2025,12,Sumatera Utara,tinggal_sendiri_pct,4.24,0,Tabel 2.11 (2025)
+2025,12,Sumatera Utara,tinggal_pasangan_pct,24.81,0,Tabel 2.11 (2025)
+2025,13,Sumatera Barat,tinggal_sendiri_pct,4.94,0,Tabel 2.11 (2025)
+2025,13,Sumatera Barat,tinggal_pasangan_pct,16.93,0,Tabel 2.11 (2025)
+2025,14,Riau,tinggal_sendiri_pct,4.23,0,Tabel 2.11 (2025)
+2025,14,Riau,tinggal_pasangan_pct,21.49,0,Tabel 2.11 (2025)
+2025,15,Jambi,tinggal_sendiri_pct,3.42,0,Tabel 2.11 (2025)
+2025,15,Jambi,tinggal_pasangan_pct,25.44,0,Tabel 2.11 (2025)
+2025,16,Sumatera Selatan,tinggal_sendiri_pct,2.79,0,Tabel 2.11 (2025)
+2025,16,Sumatera Selatan,tinggal_pasangan_pct,20.92,0,Tabel 2.11 (2025)
+2025,17,Bengkulu,tinggal_sendiri_pct,3.33,0,Tabel 2.11 (2025)
+2025,17,Bengkulu,tinggal_pasangan_pct,26.44,0,Tabel 2.11 (2025)
+2025,18,Lampung,tinggal_sendiri_pct,2.43,0,Tabel 2.11 (2025)
+2025,18,Lampung,tinggal_pasangan_pct,22.45,0,Tabel 2.11 (2025)
+2025,19,Kep. Bangka Belitung,tinggal_sendiri_pct,3.72,0,Tabel 2.11 (2025)
+2025,19,Kep. Bangka Belitung,tinggal_pasangan_pct,24.76,0,Tabel 2.11 (2025)
+2025,21,Kepulauan Riau,tinggal_sendiri_pct,3.25,0,Tabel 2.11 (2025)
+2025,21,Kepulauan Riau,tinggal_pasangan_pct,20.41,0,Tabel 2.11 (2025)
+2025,31,DKI Jakarta,tinggal_sendiri_pct,3.76,0,Tabel 2.11 (2025)
+2025,31,DKI Jakarta,tinggal_pasangan_pct,25.03,0,Tabel 2.11 (2025)
+2025,32,Jawa Barat,tinggal_sendiri_pct,5.7,0,Tabel 2.11 (2025)
+2025,32,Jawa Barat,tinggal_pasangan_pct,28.32,0,Tabel 2.11 (2025)
+2025,33,Jawa Tengah,tinggal_sendiri_pct,5.88,0,Tabel 2.11 (2025)
+2025,33,Jawa Tengah,tinggal_pasangan_pct,21.46,0,Tabel 2.11 (2025)
+2025,34,DI Yogyakarta,tinggal_sendiri_pct,9.99,0,Tabel 2.11 (2025)
+2025,34,DI Yogyakarta,tinggal_pasangan_pct,22.65,0,Tabel 2.11 (2025)
+2025,35,Jawa Timur,tinggal_sendiri_pct,5.87,0,Tabel 2.11 (2025)
+2025,35,Jawa Timur,tinggal_pasangan_pct,23.66,0,Tabel 2.11 (2025)
+2025,36,Banten,tinggal_sendiri_pct,3.05,0,Tabel 2.11 (2025)
+2025,36,Banten,tinggal_pasangan_pct,18.65,0,Tabel 2.11 (2025)
+2025,51,Bali,tinggal_sendiri_pct,3.4,0,Tabel 2.11 (2025)
+2025,51,Bali,tinggal_pasangan_pct,19.14,0,Tabel 2.11 (2025)
+2025,52,Nusa Tenggara Barat,tinggal_sendiri_pct,7.01,0,Tabel 2.11 (2025)
+2025,52,Nusa Tenggara Barat,tinggal_pasangan_pct,24.09,0,Tabel 2.11 (2025)
+2025,53,Nusa Tenggara Timur,tinggal_sendiri_pct,2.51,0,Tabel 2.11 (2025)
+2025,53,Nusa Tenggara Timur,tinggal_pasangan_pct,9.13,0,Tabel 2.11 (2025)
+2025,61,Kalimantan Barat,tinggal_sendiri_pct,2.39,0,Tabel 2.11 (2025)
+2025,61,Kalimantan Barat,tinggal_pasangan_pct,16.04,0,Tabel 2.11 (2025)
+2025,62,Kalimantan Tengah,tinggal_sendiri_pct,4.55,0,Tabel 2.11 (2025)
+2025,62,Kalimantan Tengah,tinggal_pasangan_pct,31.96,0,Tabel 2.11 (2025)
+2025,63,Kalimantan Selatan,tinggal_sendiri_pct,10.0,0,Tabel 2.11 (2025)
+2025,63,Kalimantan Selatan,tinggal_pasangan_pct,27.85,0,Tabel 2.11 (2025)
+2025,64,Kalimantan Timur,tinggal_sendiri_pct,3.21,0,Tabel 2.11 (2025)
+2025,64,Kalimantan Timur,tinggal_pasangan_pct,28.66,0,Tabel 2.11 (2025)
+2025,65,Kalimantan Utara,tinggal_sendiri_pct,2.82,0,Tabel 2.11 (2025)
+2025,65,Kalimantan Utara,tinggal_pasangan_pct,19.67,0,Tabel 2.11 (2025)
+2025,71,Sulawesi Utara,tinggal_sendiri_pct,3.12,0,Tabel 2.11 (2025)
+2025,71,Sulawesi Utara,tinggal_pasangan_pct,29.16,0,Tabel 2.11 (2025)
+2025,72,Sulawesi Tengah,tinggal_sendiri_pct,4.93,0,Tabel 2.11 (2025)
+2025,72,Sulawesi Tengah,tinggal_pasangan_pct,21.14,0,Tabel 2.11 (2025)
+2025,73,Sulawesi Selatan,tinggal_sendiri_pct,2.51,0,Tabel 2.11 (2025)
+2025,73,Sulawesi Selatan,tinggal_pasangan_pct,14.75,0,Tabel 2.11 (2025)
+2025,74,Sulawesi Tenggara,tinggal_sendiri_pct,4.83,0,Tabel 2.11 (2025)
+2025,74,Sulawesi Tenggara,tinggal_pasangan_pct,20.0,0,Tabel 2.11 (2025)
+2025,75,Gorontalo,tinggal_sendiri_pct,2.32,0,Tabel 2.11 (2025)
+2025,75,Gorontalo,tinggal_pasangan_pct,19.19,0,Tabel 2.11 (2025)
+2025,76,Sulawesi Barat,tinggal_sendiri_pct,3.07,0,Tabel 2.11 (2025)
+2025,76,Sulawesi Barat,tinggal_pasangan_pct,11.8,0,Tabel 2.11 (2025)
+2025,81,Maluku,tinggal_sendiri_pct,1.3,0,Tabel 2.11 (2025)
+2025,81,Maluku,tinggal_pasangan_pct,8.76,0,Tabel 2.11 (2025)
+2025,82,Maluku Utara,tinggal_sendiri_pct,2.15,0,Tabel 2.11 (2025)
+2025,82,Maluku Utara,tinggal_pasangan_pct,11.96,0,Tabel 2.11 (2025)
+2025,91,Papua Barat,tinggal_sendiri_pct,4.79,0,Tabel 2.11 (2025)
+2025,91,Papua Barat,tinggal_pasangan_pct,20.17,0,Tabel 2.11 (2025)
+2025,92,Papua Barat Daya,tinggal_sendiri_pct,2.78,0,Tabel 2.11 (2025)
+2025,92,Papua Barat Daya,tinggal_pasangan_pct,13.05,0,Tabel 2.11 (2025)
+2025,94,Papua,tinggal_sendiri_pct,3.14,0,Tabel 2.11 (2025)
+2025,94,Papua,tinggal_pasangan_pct,25.23,0,Tabel 2.11 (2025)
+2025,95,Papua Selatan,tinggal_sendiri_pct,7.9,0,Tabel 2.11 (2025)
+2025,95,Papua Selatan,tinggal_pasangan_pct,25.91,0,Tabel 2.11 (2025)
+2025,96,Papua Tengah,tinggal_sendiri_pct,5.41,0,Tabel 2.11 (2025)
+2025,96,Papua Tengah,tinggal_pasangan_pct,21.58,0,Tabel 2.11 (2025)
+2025,97,Papua Pegunungan,tinggal_sendiri_pct,5.09,1,Tabel 2.11 (2025)
+2025,97,Papua Pegunungan,tinggal_pasangan_pct,23.13,0,Tabel 2.11 (2025)
+2025,0,Indonesia,tinggal_sendiri_pct,5.03,0,Tabel 2.11 (2025)
+2025,0,Indonesia,tinggal_pasangan_pct,22.9,0,Tabel 2.11 (2025)
+2025,11,Aceh,rls_lansia_thn,6.73,0,Tabel 3.7 (2025)
+2025,12,Sumatera Utara,rls_lansia_thn,7.38,0,Tabel 3.7 (2025)
+2025,13,Sumatera Barat,rls_lansia_thn,7.23,0,Tabel 3.7 (2025)
+2025,14,Riau,rls_lansia_thn,6.17,0,Tabel 3.7 (2025)
+2025,15,Jambi,rls_lansia_thn,5.68,0,Tabel 3.7 (2025)
+2025,16,Sumatera Selatan,rls_lansia_thn,5.96,0,Tabel 3.7 (2025)
+2025,17,Bengkulu,rls_lansia_thn,6.22,0,Tabel 3.7 (2025)
+2025,18,Lampung,rls_lansia_thn,5.34,0,Tabel 3.7 (2025)
+2025,19,Kep. Bangka Belitung,rls_lansia_thn,5.85,0,Tabel 3.7 (2025)
+2025,21,Kepulauan Riau,rls_lansia_thn,7.22,0,Tabel 3.7 (2025)
+2025,31,DKI Jakarta,rls_lansia_thn,10.01,0,Tabel 3.7 (2025)
+2025,32,Jawa Barat,rls_lansia_thn,6.39,0,Tabel 3.7 (2025)
+2025,33,Jawa Tengah,rls_lansia_thn,5.09,0,Tabel 3.7 (2025)
+2025,34,DI Yogyakarta,rls_lansia_thn,6.1,0,Tabel 3.7 (2025)
+2025,35,Jawa Timur,rls_lansia_thn,5.27,0,Tabel 3.7 (2025)
+2025,36,Banten,rls_lansia_thn,6.68,0,Tabel 3.7 (2025)
+2025,51,Bali,rls_lansia_thn,6.38,0,Tabel 3.7 (2025)
+2025,52,Nusa Tenggara Barat,rls_lansia_thn,3.97,0,Tabel 3.7 (2025)
+2025,53,Nusa Tenggara Timur,rls_lansia_thn,5.43,0,Tabel 3.7 (2025)
+2025,61,Kalimantan Barat,rls_lansia_thn,4.94,0,Tabel 3.7 (2025)
+2025,62,Kalimantan Tengah,rls_lansia_thn,7.24,0,Tabel 3.7 (2025)
+2025,63,Kalimantan Selatan,rls_lansia_thn,6.49,0,Tabel 3.7 (2025)
+2025,64,Kalimantan Timur,rls_lansia_thn,6.46,0,Tabel 3.7 (2025)
+2025,65,Kalimantan Utara,rls_lansia_thn,6.61,0,Tabel 3.7 (2025)
+2025,71,Sulawesi Utara,rls_lansia_thn,7.68,0,Tabel 3.7 (2025)
+2025,72,Sulawesi Tengah,rls_lansia_thn,7.09,0,Tabel 3.7 (2025)
+2025,73,Sulawesi Selatan,rls_lansia_thn,5.94,0,Tabel 3.7 (2025)
+2025,74,Sulawesi Tenggara,rls_lansia_thn,5.87,0,Tabel 3.7 (2025)
+2025,75,Gorontalo,rls_lansia_thn,5.31,0,Tabel 3.7 (2025)
+2025,76,Sulawesi Barat,rls_lansia_thn,6.07,0,Tabel 3.7 (2025)
+2025,81,Maluku,rls_lansia_thn,7.06,0,Tabel 3.7 (2025)
+2025,82,Maluku Utara,rls_lansia_thn,6.46,0,Tabel 3.7 (2025)
+2025,91,Papua Barat,rls_lansia_thn,7.34,0,Tabel 3.7 (2025)
+2025,92,Papua Barat Daya,rls_lansia_thn,7.29,0,Tabel 3.7 (2025)
+2025,94,Papua,rls_lansia_thn,7.43,0,Tabel 3.7 (2025)
+2025,95,Papua Selatan,rls_lansia_thn,5.43,0,Tabel 3.7 (2025)
+2025,96,Papua Tengah,rls_lansia_thn,4.78,0,Tabel 3.7 (2025)
+2025,97,Papua Pegunungan,rls_lansia_thn,2.53,0,Tabel 3.7 (2025)
+2025,0,Indonesia,rls_lansia_thn,6.03,0,Tabel 3.7 (2025)
+2025,11,Aceh,hp_pakai_pct,56.43,0,Tabel 3.8 (2025)
+2025,12,Sumatera Utara,hp_pakai_pct,73.52,0,Tabel 3.8 (2025)
+2025,13,Sumatera Barat,hp_pakai_pct,73.35,0,Tabel 3.8 (2025)
+2025,14,Riau,hp_pakai_pct,71.17,0,Tabel 3.8 (2025)
+2025,15,Jambi,hp_pakai_pct,57.68,0,Tabel 3.8 (2025)
+2025,16,Sumatera Selatan,hp_pakai_pct,58.56,0,Tabel 3.8 (2025)
+2025,17,Bengkulu,hp_pakai_pct,54.44,0,Tabel 3.8 (2025)
+2025,18,Lampung,hp_pakai_pct,58.26,0,Tabel 3.8 (2025)
+2025,19,Kep. Bangka Belitung,hp_pakai_pct,62.43,0,Tabel 3.8 (2025)
+2025,21,Kepulauan Riau,hp_pakai_pct,78.29,0,Tabel 3.8 (2025)
+2025,31,DKI Jakarta,hp_pakai_pct,79.07,0,Tabel 3.8 (2025)
+2025,32,Jawa Barat,hp_pakai_pct,49.94,0,Tabel 3.8 (2025)
+2025,33,Jawa Tengah,hp_pakai_pct,39.88,0,Tabel 3.8 (2025)
+2025,34,DI Yogyakarta,hp_pakai_pct,46.61,0,Tabel 3.8 (2025)
+2025,35,Jawa Timur,hp_pakai_pct,42.41,0,Tabel 3.8 (2025)
+2025,36,Banten,hp_pakai_pct,45.46,0,Tabel 3.8 (2025)
+2025,51,Bali,hp_pakai_pct,47.38,0,Tabel 3.8 (2025)
+2025,52,Nusa Tenggara Barat,hp_pakai_pct,58.8,0,Tabel 3.8 (2025)
+2025,53,Nusa Tenggara Timur,hp_pakai_pct,60.6,0,Tabel 3.8 (2025)
+2025,61,Kalimantan Barat,hp_pakai_pct,49.66,0,Tabel 3.8 (2025)
+2025,62,Kalimantan Tengah,hp_pakai_pct,63.24,0,Tabel 3.8 (2025)
+2025,63,Kalimantan Selatan,hp_pakai_pct,57.77,0,Tabel 3.8 (2025)
+2025,64,Kalimantan Timur,hp_pakai_pct,75.43,0,Tabel 3.8 (2025)
+2025,65,Kalimantan Utara,hp_pakai_pct,74.8,0,Tabel 3.8 (2025)
+2025,71,Sulawesi Utara,hp_pakai_pct,60.51,0,Tabel 3.8 (2025)
+2025,72,Sulawesi Tengah,hp_pakai_pct,52.7,0,Tabel 3.8 (2025)
+2025,73,Sulawesi Selatan,hp_pakai_pct,63.55,0,Tabel 3.8 (2025)
+2025,74,Sulawesi Tenggara,hp_pakai_pct,70.52,0,Tabel 3.8 (2025)
+2025,75,Gorontalo,hp_pakai_pct,59.8,0,Tabel 3.8 (2025)
+2025,76,Sulawesi Barat,hp_pakai_pct,59.96,0,Tabel 3.8 (2025)
+2025,81,Maluku,hp_pakai_pct,69.76,0,Tabel 3.8 (2025)
+2025,82,Maluku Utara,hp_pakai_pct,54.68,0,Tabel 3.8 (2025)
+2025,91,Papua Barat,hp_pakai_pct,58.3,0,Tabel 3.8 (2025)
+2025,92,Papua Barat Daya,hp_pakai_pct,65.32,0,Tabel 3.8 (2025)
+2025,94,Papua,hp_pakai_pct,62.7,0,Tabel 3.8 (2025)
+2025,95,Papua Selatan,hp_pakai_pct,45.67,0,Tabel 3.8 (2025)
+2025,96,Papua Tengah,hp_pakai_pct,42.58,0,Tabel 3.8 (2025)
+2025,97,Papua Pegunungan,hp_pakai_pct,21.07,0,Tabel 3.8 (2025)
+2025,0,Indonesia,hp_pakai_pct,52.23,0,Tabel 3.8 (2025)
+2025,11,Aceh,internet_lb,21.28,0,Tabel 3.13 (2025)
+2025,11,Aceh,internet_ub,25.2,0,Tabel 3.13 (2025)
+2025,11,Aceh,internet_rse,4.3,0,Tabel 3.13 (2025)
+2025,12,Sumatera Utara,internet_lb,41.94,0,Tabel 3.13 (2025)
+2025,12,Sumatera Utara,internet_ub,46.43,0,Tabel 3.13 (2025)
+2025,12,Sumatera Utara,internet_rse,2.59,0,Tabel 3.13 (2025)
+2025,13,Sumatera Barat,internet_lb,37.4,0,Tabel 3.13 (2025)
+2025,13,Sumatera Barat,internet_ub,41.87,0,Tabel 3.13 (2025)
+2025,13,Sumatera Barat,internet_rse,2.87,0,Tabel 3.13 (2025)
+2025,14,Riau,internet_lb,36.7,0,Tabel 3.13 (2025)
+2025,14,Riau,internet_ub,42.81,0,Tabel 3.13 (2025)
+2025,14,Riau,internet_rse,3.92,0,Tabel 3.13 (2025)
+2025,15,Jambi,internet_lb,27.61,0,Tabel 3.13 (2025)
+2025,15,Jambi,internet_ub,32.96,0,Tabel 3.13 (2025)
+2025,15,Jambi,internet_rse,4.51,0,Tabel 3.13 (2025)
+2025,16,Sumatera Selatan,internet_lb,29.85,0,Tabel 3.13 (2025)
+2025,16,Sumatera Selatan,internet_ub,34.75,0,Tabel 3.13 (2025)
+2025,16,Sumatera Selatan,internet_rse,3.87,0,Tabel 3.13 (2025)
+2025,17,Bengkulu,internet_lb,28.46,0,Tabel 3.13 (2025)
+2025,17,Bengkulu,internet_ub,34.25,0,Tabel 3.13 (2025)
+2025,17,Bengkulu,internet_rse,4.71,0,Tabel 3.13 (2025)
+2025,18,Lampung,internet_lb,33.2,0,Tabel 3.13 (2025)
+2025,18,Lampung,internet_ub,37.95,0,Tabel 3.13 (2025)
+2025,18,Lampung,internet_rse,3.41,0,Tabel 3.13 (2025)
+2025,19,Kep. Bangka Belitung,internet_lb,30.62,0,Tabel 3.13 (2025)
+2025,19,Kep. Bangka Belitung,internet_ub,38.17,0,Tabel 3.13 (2025)
+2025,19,Kep. Bangka Belitung,internet_rse,5.6,0,Tabel 3.13 (2025)
+2025,21,Kepulauan Riau,internet_lb,57.47,0,Tabel 3.13 (2025)
+2025,21,Kepulauan Riau,internet_ub,67.02,0,Tabel 3.13 (2025)
+2025,21,Kepulauan Riau,internet_rse,3.91,0,Tabel 3.13 (2025)
+2025,31,DKI Jakarta,internet_lb,69.55,0,Tabel 3.13 (2025)
+2025,31,DKI Jakarta,internet_ub,75.91,0,Tabel 3.13 (2025)
+2025,31,DKI Jakarta,internet_rse,2.23,0,Tabel 3.13 (2025)
+2025,32,Jawa Barat,internet_lb,35.33,0,Tabel 3.13 (2025)
+2025,32,Jawa Barat,internet_ub,38.5,0,Tabel 3.13 (2025)
+2025,32,Jawa Barat,internet_rse,2.19,0,Tabel 3.13 (2025)
+2025,33,Jawa Tengah,internet_lb,27.07,0,Tabel 3.13 (2025)
+2025,33,Jawa Tengah,internet_ub,29.16,0,Tabel 3.13 (2025)
+2025,33,Jawa Tengah,internet_rse,1.89,0,Tabel 3.13 (2025)
+2025,34,DI Yogyakarta,internet_lb,33.24,0,Tabel 3.13 (2025)
+2025,34,DI Yogyakarta,internet_ub,38.57,0,Tabel 3.13 (2025)
+2025,34,DI Yogyakarta,internet_rse,3.79,0,Tabel 3.13 (2025)
+2025,35,Jawa Timur,internet_lb,26.74,0,Tabel 3.13 (2025)
+2025,35,Jawa Timur,internet_ub,28.78,0,Tabel 3.13 (2025)
+2025,35,Jawa Timur,internet_rse,1.87,0,Tabel 3.13 (2025)
+2025,36,Banten,internet_lb,35.74,0,Tabel 3.13 (2025)
+2025,36,Banten,internet_ub,42.28,0,Tabel 3.13 (2025)
+2025,36,Banten,internet_rse,4.27,0,Tabel 3.13 (2025)
+2025,51,Bali,internet_lb,31.43,0,Tabel 3.13 (2025)
+2025,51,Bali,internet_ub,36.05,0,Tabel 3.13 (2025)
+2025,51,Bali,internet_rse,3.49,0,Tabel 3.13 (2025)
+2025,52,Nusa Tenggara Barat,internet_lb,21.19,0,Tabel 3.13 (2025)
+2025,52,Nusa Tenggara Barat,internet_ub,26.65,0,Tabel 3.13 (2025)
+2025,52,Nusa Tenggara Barat,internet_rse,5.83,0,Tabel 3.13 (2025)
+2025,53,Nusa Tenggara Timur,internet_lb,21.32,0,Tabel 3.13 (2025)
+2025,53,Nusa Tenggara Timur,internet_ub,25.03,0,Tabel 3.13 (2025)
+2025,53,Nusa Tenggara Timur,internet_rse,4.08,0,Tabel 3.13 (2025)
+2025,61,Kalimantan Barat,internet_lb,32.54,0,Tabel 3.13 (2025)
+2025,61,Kalimantan Barat,internet_ub,37.63,0,Tabel 3.13 (2025)
+2025,61,Kalimantan Barat,internet_rse,3.7,0,Tabel 3.13 (2025)
+2025,62,Kalimantan Tengah,internet_lb,40.16,0,Tabel 3.13 (2025)
+2025,62,Kalimantan Tengah,internet_ub,46.43,0,Tabel 3.13 (2025)
+2025,62,Kalimantan Tengah,internet_rse,3.7,0,Tabel 3.13 (2025)
+2025,63,Kalimantan Selatan,internet_lb,34.12,0,Tabel 3.13 (2025)
+2025,63,Kalimantan Selatan,internet_ub,39.33,0,Tabel 3.13 (2025)
+2025,63,Kalimantan Selatan,internet_rse,3.62,0,Tabel 3.13 (2025)
+2025,64,Kalimantan Timur,internet_lb,45.76,0,Tabel 3.13 (2025)
+2025,64,Kalimantan Timur,internet_ub,53.3,0,Tabel 3.13 (2025)
+2025,64,Kalimantan Timur,internet_rse,3.88,0,Tabel 3.13 (2025)
+2025,65,Kalimantan Utara,internet_lb,37.59,0,Tabel 3.13 (2025)
+2025,65,Kalimantan Utara,internet_ub,48.68,0,Tabel 3.13 (2025)
+2025,65,Kalimantan Utara,internet_rse,6.56,0,Tabel 3.13 (2025)
+2025,71,Sulawesi Utara,internet_lb,29.93,0,Tabel 3.13 (2025)
+2025,71,Sulawesi Utara,internet_ub,34.73,0,Tabel 3.13 (2025)
+2025,71,Sulawesi Utara,internet_rse,3.79,0,Tabel 3.13 (2025)
+2025,72,Sulawesi Tengah,internet_lb,21.52,0,Tabel 3.13 (2025)
+2025,72,Sulawesi Tengah,internet_ub,26.51,0,Tabel 3.13 (2025)
+2025,72,Sulawesi Tengah,internet_rse,5.3,0,Tabel 3.13 (2025)
+2025,73,Sulawesi Selatan,internet_lb,32.12,0,Tabel 3.13 (2025)
+2025,73,Sulawesi Selatan,internet_ub,35.83,0,Tabel 3.13 (2025)
+2025,73,Sulawesi Selatan,internet_rse,2.79,0,Tabel 3.13 (2025)
+2025,74,Sulawesi Tenggara,internet_lb,23.31,0,Tabel 3.13 (2025)
+2025,74,Sulawesi Tenggara,internet_ub,28.21,0,Tabel 3.13 (2025)
+2025,74,Sulawesi Tenggara,internet_rse,4.85,0,Tabel 3.13 (2025)
+2025,75,Gorontalo,internet_lb,18.62,0,Tabel 3.13 (2025)
+2025,75,Gorontalo,internet_ub,25.67,0,Tabel 3.13 (2025)
+2025,75,Gorontalo,internet_rse,8.12,0,Tabel 3.13 (2025)
+2025,76,Sulawesi Barat,internet_lb,20.16,0,Tabel 3.13 (2025)
+2025,76,Sulawesi Barat,internet_ub,27.57,0,Tabel 3.13 (2025)
+2025,76,Sulawesi Barat,internet_rse,7.92,0,Tabel 3.13 (2025)
+2025,81,Maluku,internet_lb,29.61,0,Tabel 3.13 (2025)
+2025,81,Maluku,internet_ub,37.2,0,Tabel 3.13 (2025)
+2025,81,Maluku,internet_rse,5.8,0,Tabel 3.13 (2025)
+2025,82,Maluku Utara,internet_lb,20.24,0,Tabel 3.13 (2025)
+2025,82,Maluku Utara,internet_ub,26.14,0,Tabel 3.13 (2025)
+2025,82,Maluku Utara,internet_rse,6.5,0,Tabel 3.13 (2025)
+2025,91,Papua Barat,internet_lb,29.01,0,Tabel 3.13 (2025)
+2025,91,Papua Barat,internet_ub,41.65,0,Tabel 3.13 (2025)
+2025,91,Papua Barat,internet_rse,9.13,0,Tabel 3.13 (2025)
+2025,92,Papua Barat Daya,internet_lb,28.49,0,Tabel 3.13 (2025)
+2025,92,Papua Barat Daya,internet_ub,41.86,0,Tabel 3.13 (2025)
+2025,92,Papua Barat Daya,internet_rse,9.69,0,Tabel 3.13 (2025)
+2025,94,Papua,internet_lb,33.73,0,Tabel 3.13 (2025)
+2025,94,Papua,internet_ub,42.91,0,Tabel 3.13 (2025)
+2025,94,Papua,internet_rse,6.11,0,Tabel 3.13 (2025)
+2025,95,Papua Selatan,internet_lb,23.51,0,Tabel 3.13 (2025)
+2025,95,Papua Selatan,internet_ub,37.85,0,Tabel 3.13 (2025)
+2025,95,Papua Selatan,internet_rse,11.92,0,Tabel 3.13 (2025)
+2025,96,Papua Tengah,internet_lb,16.0,0,Tabel 3.13 (2025)
+2025,96,Papua Tengah,internet_ub,25.67,0,Tabel 3.13 (2025)
+2025,96,Papua Tengah,internet_rse,11.84,0,Tabel 3.13 (2025)
+2025,97,Papua Pegunungan,internet_lb,9.44,0,Tabel 3.13 (2025)
+2025,97,Papua Pegunungan,internet_ub,20.67,0,Tabel 3.13 (2025)
+2025,97,Papua Pegunungan,internet_rse,19.03,0,Tabel 3.13 (2025)
+2025,0,Indonesia,internet_lb,33.65,0,Tabel 3.13 (2025)
+2025,0,Indonesia,internet_ub,34.61,0,Tabel 3.13 (2025)
+2025,0,Indonesia,internet_rse,0.72,0,Tabel 3.13 (2025)
+2025,11,Aceh,pengeluaran_40bawah_pct,31.82,0,Tabel 6.13 (2025)
+2025,12,Sumatera Utara,pengeluaran_40bawah_pct,31.52,0,Tabel 6.13 (2025)
+2025,13,Sumatera Barat,pengeluaran_40bawah_pct,37.12,0,Tabel 6.13 (2025)
+2025,14,Riau,pengeluaran_40bawah_pct,30.39,0,Tabel 6.13 (2025)
+2025,15,Jambi,pengeluaran_40bawah_pct,38.04,0,Tabel 6.13 (2025)
+2025,16,Sumatera Selatan,pengeluaran_40bawah_pct,35.99,0,Tabel 6.13 (2025)
+2025,17,Bengkulu,pengeluaran_40bawah_pct,39.65,0,Tabel 6.13 (2025)
+2025,18,Lampung,pengeluaran_40bawah_pct,40.15,0,Tabel 6.13 (2025)
+2025,19,Kep. Bangka Belitung,pengeluaran_40bawah_pct,34.22,0,Tabel 6.13 (2025)
+2025,21,Kepulauan Riau,pengeluaran_40bawah_pct,41.26,0,Tabel 6.13 (2025)
+2025,31,DKI Jakarta,pengeluaran_40bawah_pct,24.83,0,Tabel 6.13 (2025)
+2025,32,Jawa Barat,pengeluaran_40bawah_pct,41.83,0,Tabel 6.13 (2025)
+2025,33,Jawa Tengah,pengeluaran_40bawah_pct,44.6,0,Tabel 6.13 (2025)
+2025,34,DI Yogyakarta,pengeluaran_40bawah_pct,47.18,0,Tabel 6.13 (2025)
+2025,35,Jawa Timur,pengeluaran_40bawah_pct,44.58,0,Tabel 6.13 (2025)
+2025,36,Banten,pengeluaran_40bawah_pct,37.56,0,Tabel 6.13 (2025)
+2025,51,Bali,pengeluaran_40bawah_pct,44.33,0,Tabel 6.13 (2025)
+2025,52,Nusa Tenggara Barat,pengeluaran_40bawah_pct,40.81,0,Tabel 6.13 (2025)
+2025,53,Nusa Tenggara Timur,pengeluaran_40bawah_pct,35.68,0,Tabel 6.13 (2025)
+2025,61,Kalimantan Barat,pengeluaran_40bawah_pct,39.08,0,Tabel 6.13 (2025)
+2025,62,Kalimantan Tengah,pengeluaran_40bawah_pct,37.61,0,Tabel 6.13 (2025)
+2025,63,Kalimantan Selatan,pengeluaran_40bawah_pct,37.96,0,Tabel 6.13 (2025)
+2025,64,Kalimantan Timur,pengeluaran_40bawah_pct,34.26,0,Tabel 6.13 (2025)
+2025,65,Kalimantan Utara,pengeluaran_40bawah_pct,34.72,0,Tabel 6.13 (2025)
+2025,71,Sulawesi Utara,pengeluaran_40bawah_pct,35.06,0,Tabel 6.13 (2025)
+2025,72,Sulawesi Tengah,pengeluaran_40bawah_pct,33.6,0,Tabel 6.13 (2025)
+2025,73,Sulawesi Selatan,pengeluaran_40bawah_pct,40.37,0,Tabel 6.13 (2025)
+2025,74,Sulawesi Tenggara,pengeluaran_40bawah_pct,36.89,0,Tabel 6.13 (2025)
+2025,75,Gorontalo,pengeluaran_40bawah_pct,39.65,0,Tabel 6.13 (2025)
+2025,76,Sulawesi Barat,pengeluaran_40bawah_pct,37.54,0,Tabel 6.13 (2025)
+2025,81,Maluku,pengeluaran_40bawah_pct,36.74,0,Tabel 6.13 (2025)
+2025,82,Maluku Utara,pengeluaran_40bawah_pct,37.78,0,Tabel 6.13 (2025)
+2025,91,Papua Barat,pengeluaran_40bawah_pct,28.22,0,Tabel 6.13 (2025)
+2025,92,Papua Barat Daya,pengeluaran_40bawah_pct,35.76,0,Tabel 6.13 (2025)
+2025,94,Papua,pengeluaran_40bawah_pct,29.63,0,Tabel 6.13 (2025)
+2025,95,Papua Selatan,pengeluaran_40bawah_pct,15.33,0,Tabel 6.13 (2025)
+2025,96,Papua Tengah,pengeluaran_40bawah_pct,28.71,0,Tabel 6.13 (2025)
+2025,97,Papua Pegunungan,pengeluaran_40bawah_pct,34.8,0,Tabel 6.13 (2025)
+2025,0,Indonesia,pengeluaran_40bawah_pct,41.75,0,Tabel 6.13 (2025)
+2025,11,Aceh,rekening_pct,43.03,0,Tabel 6.14 (2025)
+2025,11,Aceh,rekening_kota_pct,52.55,0,Tabel 6.14 (2025)
+2025,11,Aceh,rekening_desa_pct,38.24,0,Tabel 6.14 (2025)
+2025,12,Sumatera Utara,rekening_pct,38.29,0,Tabel 6.14 (2025)
+2025,12,Sumatera Utara,rekening_kota_pct,39.95,0,Tabel 6.14 (2025)
+2025,12,Sumatera Utara,rekening_desa_pct,36.15,0,Tabel 6.14 (2025)
+2025,13,Sumatera Barat,rekening_pct,36.01,0,Tabel 6.14 (2025)
+2025,13,Sumatera Barat,rekening_kota_pct,42.08,0,Tabel 6.14 (2025)
+2025,13,Sumatera Barat,rekening_desa_pct,30.08,0,Tabel 6.14 (2025)
+2025,14,Riau,rekening_pct,35.14,0,Tabel 6.14 (2025)
+2025,14,Riau,rekening_kota_pct,42.06,0,Tabel 6.14 (2025)
+2025,14,Riau,rekening_desa_pct,30.82,0,Tabel 6.14 (2025)
+2025,15,Jambi,rekening_pct,30.17,0,Tabel 6.14 (2025)
+2025,15,Jambi,rekening_kota_pct,41.44,0,Tabel 6.14 (2025)
+2025,15,Jambi,rekening_desa_pct,24.49,0,Tabel 6.14 (2025)
+2025,16,Sumatera Selatan,rekening_pct,27.32,0,Tabel 6.14 (2025)
+2025,16,Sumatera Selatan,rekening_kota_pct,36.75,0,Tabel 6.14 (2025)
+2025,16,Sumatera Selatan,rekening_desa_pct,21.74,0,Tabel 6.14 (2025)
+2025,17,Bengkulu,rekening_pct,34.2,0,Tabel 6.14 (2025)
+2025,17,Bengkulu,rekening_kota_pct,48.44,0,Tabel 6.14 (2025)
+2025,17,Bengkulu,rekening_desa_pct,28.37,0,Tabel 6.14 (2025)
+2025,18,Lampung,rekening_pct,31.45,0,Tabel 6.14 (2025)
+2025,18,Lampung,rekening_kota_pct,38.19,0,Tabel 6.14 (2025)
+2025,18,Lampung,rekening_desa_pct,28.23,0,Tabel 6.14 (2025)
+2025,19,Kep. Bangka Belitung,rekening_pct,30.46,0,Tabel 6.14 (2025)
+2025,19,Kep. Bangka Belitung,rekening_kota_pct,34.9,0,Tabel 6.14 (2025)
+2025,19,Kep. Bangka Belitung,rekening_desa_pct,23.58,0,Tabel 6.14 (2025)
+2025,21,Kepulauan Riau,rekening_pct,41.83,0,Tabel 6.14 (2025)
+2025,21,Kepulauan Riau,rekening_kota_pct,43.53,0,Tabel 6.14 (2025)
+2025,21,Kepulauan Riau,rekening_desa_pct,31.62,0,Tabel 6.14 (2025)
+2025,31,DKI Jakarta,rekening_pct,61.3,0,Tabel 6.14 (2025)
+2025,31,DKI Jakarta,rekening_kota_pct,61.3,0,Tabel 6.14 (2025)
+2025,31,DKI Jakarta,rekening_desa_pct,,0,Tabel 6.14 (2025)
+2025,32,Jawa Barat,rekening_pct,37.41,0,Tabel 6.14 (2025)
+2025,32,Jawa Barat,rekening_kota_pct,38.26,0,Tabel 6.14 (2025)
+2025,32,Jawa Barat,rekening_desa_pct,34.72,0,Tabel 6.14 (2025)
+2025,33,Jawa Tengah,rekening_pct,31.69,0,Tabel 6.14 (2025)
+2025,33,Jawa Tengah,rekening_kota_pct,34.5,0,Tabel 6.14 (2025)
+2025,33,Jawa Tengah,rekening_desa_pct,28.68,0,Tabel 6.14 (2025)
+2025,34,DI Yogyakarta,rekening_pct,43.9,0,Tabel 6.14 (2025)
+2025,34,DI Yogyakarta,rekening_kota_pct,46.39,0,Tabel 6.14 (2025)
+2025,34,DI Yogyakarta,rekening_desa_pct,38.65,0,Tabel 6.14 (2025)
+2025,35,Jawa Timur,rekening_pct,29.02,0,Tabel 6.14 (2025)
+2025,35,Jawa Timur,rekening_kota_pct,33.12,0,Tabel 6.14 (2025)
+2025,35,Jawa Timur,rekening_desa_pct,24.21,0,Tabel 6.14 (2025)
+2025,36,Banten,rekening_pct,33.34,0,Tabel 6.14 (2025)
+2025,36,Banten,rekening_kota_pct,36.38,0,Tabel 6.14 (2025)
+2025,36,Banten,rekening_desa_pct,22.43,0,Tabel 6.14 (2025)
+2025,51,Bali,rekening_pct,32.8,0,Tabel 6.14 (2025)
+2025,51,Bali,rekening_kota_pct,36.44,0,Tabel 6.14 (2025)
+2025,51,Bali,rekening_desa_pct,25.32,0,Tabel 6.14 (2025)
+2025,52,Nusa Tenggara Barat,rekening_pct,33.64,0,Tabel 6.14 (2025)
+2025,52,Nusa Tenggara Barat,rekening_kota_pct,37.09,0,Tabel 6.14 (2025)
+2025,52,Nusa Tenggara Barat,rekening_desa_pct,29.77,0,Tabel 6.14 (2025)
+2025,53,Nusa Tenggara Timur,rekening_pct,40.58,0,Tabel 6.14 (2025)
+2025,53,Nusa Tenggara Timur,rekening_kota_pct,56.75,0,Tabel 6.14 (2025)
+2025,53,Nusa Tenggara Timur,rekening_desa_pct,35.65,0,Tabel 6.14 (2025)
+2025,61,Kalimantan Barat,rekening_pct,32.17,0,Tabel 6.14 (2025)
+2025,61,Kalimantan Barat,rekening_kota_pct,38.29,0,Tabel 6.14 (2025)
+2025,61,Kalimantan Barat,rekening_desa_pct,28.23,0,Tabel 6.14 (2025)
+2025,62,Kalimantan Tengah,rekening_pct,39.94,0,Tabel 6.14 (2025)
+2025,62,Kalimantan Tengah,rekening_kota_pct,49.88,0,Tabel 6.14 (2025)
+2025,62,Kalimantan Tengah,rekening_desa_pct,32.48,0,Tabel 6.14 (2025)
+2025,63,Kalimantan Selatan,rekening_pct,35.21,0,Tabel 6.14 (2025)
+2025,63,Kalimantan Selatan,rekening_kota_pct,42.1,0,Tabel 6.14 (2025)
+2025,63,Kalimantan Selatan,rekening_desa_pct,28.6,0,Tabel 6.14 (2025)
+2025,64,Kalimantan Timur,rekening_pct,44.32,0,Tabel 6.14 (2025)
+2025,64,Kalimantan Timur,rekening_kota_pct,46.49,0,Tabel 6.14 (2025)
+2025,64,Kalimantan Timur,rekening_desa_pct,39.83,0,Tabel 6.14 (2025)
+2025,65,Kalimantan Utara,rekening_pct,37.72,0,Tabel 6.14 (2025)
+2025,65,Kalimantan Utara,rekening_kota_pct,38.64,0,Tabel 6.14 (2025)
+2025,65,Kalimantan Utara,rekening_desa_pct,36.5,0,Tabel 6.14 (2025)
+2025,71,Sulawesi Utara,rekening_pct,33.7,0,Tabel 6.14 (2025)
+2025,71,Sulawesi Utara,rekening_kota_pct,40.77,0,Tabel 6.14 (2025)
+2025,71,Sulawesi Utara,rekening_desa_pct,25.28,0,Tabel 6.14 (2025)
+2025,72,Sulawesi Tengah,rekening_pct,33.7,0,Tabel 6.14 (2025)
+2025,72,Sulawesi Tengah,rekening_kota_pct,45.64,0,Tabel 6.14 (2025)
+2025,72,Sulawesi Tengah,rekening_desa_pct,28.55,0,Tabel 6.14 (2025)
+2025,73,Sulawesi Selatan,rekening_pct,36.4,0,Tabel 6.14 (2025)
+2025,73,Sulawesi Selatan,rekening_kota_pct,44.5,0,Tabel 6.14 (2025)
+2025,73,Sulawesi Selatan,rekening_desa_pct,30.28,0,Tabel 6.14 (2025)
+2025,74,Sulawesi Tenggara,rekening_pct,42.87,0,Tabel 6.14 (2025)
+2025,74,Sulawesi Tenggara,rekening_kota_pct,51.83,0,Tabel 6.14 (2025)
+2025,74,Sulawesi Tenggara,rekening_desa_pct,38.44,0,Tabel 6.14 (2025)
+2025,75,Gorontalo,rekening_pct,37.31,0,Tabel 6.14 (2025)
+2025,75,Gorontalo,rekening_kota_pct,41.02,0,Tabel 6.14 (2025)
+2025,75,Gorontalo,rekening_desa_pct,34.17,0,Tabel 6.14 (2025)
+2025,76,Sulawesi Barat,rekening_pct,35.89,0,Tabel 6.14 (2025)
+2025,76,Sulawesi Barat,rekening_kota_pct,49.42,0,Tabel 6.14 (2025)
+2025,76,Sulawesi Barat,rekening_desa_pct,32.09,0,Tabel 6.14 (2025)
+2025,81,Maluku,rekening_pct,37.61,0,Tabel 6.14 (2025)
+2025,81,Maluku,rekening_kota_pct,52.28,0,Tabel 6.14 (2025)
+2025,81,Maluku,rekening_desa_pct,26.46,0,Tabel 6.14 (2025)
+2025,82,Maluku Utara,rekening_pct,26.17,0,Tabel 6.14 (2025)
+2025,82,Maluku Utara,rekening_kota_pct,46.28,0,Tabel 6.14 (2025)
+2025,82,Maluku Utara,rekening_desa_pct,18.52,0,Tabel 6.14 (2025)
+2025,91,Papua Barat,rekening_pct,49.08,0,Tabel 6.14 (2025)
+2025,91,Papua Barat,rekening_kota_pct,59.68,0,Tabel 6.14 (2025)
+2025,91,Papua Barat,rekening_desa_pct,44.27,0,Tabel 6.14 (2025)
+2025,92,Papua Barat Daya,rekening_pct,50.04,0,Tabel 6.14 (2025)
+2025,92,Papua Barat Daya,rekening_kota_pct,54.86,0,Tabel 6.14 (2025)
+2025,92,Papua Barat Daya,rekening_desa_pct,44.63,0,Tabel 6.14 (2025)
+2025,94,Papua,rekening_pct,63.63,0,Tabel 6.14 (2025)
+2025,94,Papua,rekening_kota_pct,75.33,0,Tabel 6.14 (2025)
+2025,94,Papua,rekening_desa_pct,46.1,0,Tabel 6.14 (2025)
+2025,95,Papua Selatan,rekening_pct,36.3,0,Tabel 6.14 (2025)
+2025,95,Papua Selatan,rekening_kota_pct,69.56,0,Tabel 6.14 (2025)
+2025,95,Papua Selatan,rekening_desa_pct,19.0,0,Tabel 6.14 (2025)
+2025,96,Papua Tengah,rekening_pct,31.99,0,Tabel 6.14 (2025)
+2025,96,Papua Tengah,rekening_kota_pct,66.78,0,Tabel 6.14 (2025)
+2025,96,Papua Tengah,rekening_desa_pct,18.3,0,Tabel 6.14 (2025)
+2025,97,Papua Pegunungan,rekening_pct,25.42,0,Tabel 6.14 (2025)
+2025,97,Papua Pegunungan,rekening_kota_pct,52.81,1,Tabel 6.14 (2025)
+2025,97,Papua Pegunungan,rekening_desa_pct,21.88,0,Tabel 6.14 (2025)
+2025,0,Indonesia,rekening_pct,34.98,0,Tabel 6.14 (2025)
+2025,0,Indonesia,rekening_kota_pct,39.48,0,Tabel 6.14 (2025)
+2025,0,Indonesia,rekening_desa_pct,29.11,0,Tabel 6.14 (2025)
+2025,11,Aceh,korban_kejahatan_pct,0.48,1,Tabel 6.18 (2025)
+2025,12,Sumatera Utara,korban_kejahatan_pct,0.91,0,Tabel 6.18 (2025)
+2025,13,Sumatera Barat,korban_kejahatan_pct,0.83,0,Tabel 6.18 (2025)
+2025,14,Riau,korban_kejahatan_pct,1.11,1,Tabel 6.18 (2025)
+2025,15,Jambi,korban_kejahatan_pct,1.15,0,Tabel 6.18 (2025)
+2025,16,Sumatera Selatan,korban_kejahatan_pct,0.94,0,Tabel 6.18 (2025)
+2025,17,Bengkulu,korban_kejahatan_pct,1.26,0,Tabel 6.18 (2025)
+2025,18,Lampung,korban_kejahatan_pct,1.05,0,Tabel 6.18 (2025)
+2025,19,Kep. Bangka Belitung,korban_kejahatan_pct,1.62,1,Tabel 6.18 (2025)
+2025,21,Kepulauan Riau,korban_kejahatan_pct,,0,Tabel 6.18 (2025)
+2025,31,DKI Jakarta,korban_kejahatan_pct,0.6,1,Tabel 6.18 (2025)
+2025,32,Jawa Barat,korban_kejahatan_pct,1.45,0,Tabel 6.18 (2025)
+2025,33,Jawa Tengah,korban_kejahatan_pct,0.49,0,Tabel 6.18 (2025)
+2025,34,DI Yogyakarta,korban_kejahatan_pct,0.86,1,Tabel 6.18 (2025)
+2025,35,Jawa Timur,korban_kejahatan_pct,0.43,0,Tabel 6.18 (2025)
+2025,36,Banten,korban_kejahatan_pct,0.57,1,Tabel 6.18 (2025)
+2025,51,Bali,korban_kejahatan_pct,,0,Tabel 6.18 (2025)
+2025,52,Nusa Tenggara Barat,korban_kejahatan_pct,1.52,0,Tabel 6.18 (2025)
+2025,53,Nusa Tenggara Timur,korban_kejahatan_pct,0.67,0,Tabel 6.18 (2025)
+2025,61,Kalimantan Barat,korban_kejahatan_pct,0.38,1,Tabel 6.18 (2025)
+2025,62,Kalimantan Tengah,korban_kejahatan_pct,0.53,1,Tabel 6.18 (2025)
+2025,63,Kalimantan Selatan,korban_kejahatan_pct,0.53,1,Tabel 6.18 (2025)
+2025,64,Kalimantan Timur,korban_kejahatan_pct,0.2,1,Tabel 6.18 (2025)
+2025,65,Kalimantan Utara,korban_kejahatan_pct,1.75,1,Tabel 6.18 (2025)
+2025,71,Sulawesi Utara,korban_kejahatan_pct,0.93,0,Tabel 6.18 (2025)
+2025,72,Sulawesi Tengah,korban_kejahatan_pct,1.07,0,Tabel 6.18 (2025)
+2025,73,Sulawesi Selatan,korban_kejahatan_pct,0.74,0,Tabel 6.18 (2025)
+2025,74,Sulawesi Tenggara,korban_kejahatan_pct,0.49,1,Tabel 6.18 (2025)
+2025,75,Gorontalo,korban_kejahatan_pct,0.81,1,Tabel 6.18 (2025)
+2025,76,Sulawesi Barat,korban_kejahatan_pct,,0,Tabel 6.18 (2025)
+2025,81,Maluku,korban_kejahatan_pct,0.99,1,Tabel 6.18 (2025)
+2025,82,Maluku Utara,korban_kejahatan_pct,0.49,1,Tabel 6.18 (2025)
+2025,91,Papua Barat,korban_kejahatan_pct,1.92,1,Tabel 6.18 (2025)
+2025,92,Papua Barat Daya,korban_kejahatan_pct,1.26,1,Tabel 6.18 (2025)
+2025,94,Papua,korban_kejahatan_pct,0.9,1,Tabel 6.18 (2025)
+2025,95,Papua Selatan,korban_kejahatan_pct,2.42,1,Tabel 6.18 (2025)
+2025,96,Papua Tengah,korban_kejahatan_pct,,0,Tabel 6.18 (2025)
+2025,97,Papua Pegunungan,korban_kejahatan_pct,,0,Tabel 6.18 (2025)
+2025,0,Indonesia,korban_kejahatan_pct,0.79,0,Tabel 6.18 (2025)
+2022,11,Aceh,internet_penduduk_kota_pct,62.74,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,11,Aceh,internet_penduduk_kota_pct,69.43,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,11,Aceh,internet_penduduk_kota_pct,70.8,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,11,Aceh,internet_penduduk_kota_pct,77.51,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,12,Sumatera Utara,internet_penduduk_kota_pct,70.43,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,12,Sumatera Utara,internet_penduduk_kota_pct,74.68,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,12,Sumatera Utara,internet_penduduk_kota_pct,77.43,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,12,Sumatera Utara,internet_penduduk_kota_pct,82.53,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,13,Sumatera Barat,internet_penduduk_kota_pct,70.14,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,13,Sumatera Barat,internet_penduduk_kota_pct,74.35,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,13,Sumatera Barat,internet_penduduk_kota_pct,79.16,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,13,Sumatera Barat,internet_penduduk_kota_pct,84.93,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,14,Riau,internet_penduduk_kota_pct,74.48,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,14,Riau,internet_penduduk_kota_pct,80.66,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,14,Riau,internet_penduduk_kota_pct,84.3,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,14,Riau,internet_penduduk_kota_pct,87.5,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,15,Jambi,internet_penduduk_kota_pct,73.51,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,15,Jambi,internet_penduduk_kota_pct,75.59,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,15,Jambi,internet_penduduk_kota_pct,78.17,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,15,Jambi,internet_penduduk_kota_pct,82.45,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,16,Sumatera Selatan,internet_penduduk_kota_pct,73.29,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,16,Sumatera Selatan,internet_penduduk_kota_pct,77.89,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,16,Sumatera Selatan,internet_penduduk_kota_pct,80.34,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,16,Sumatera Selatan,internet_penduduk_kota_pct,82.58,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,17,Bengkulu,internet_penduduk_kota_pct,76.77,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,17,Bengkulu,internet_penduduk_kota_pct,79.94,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,17,Bengkulu,internet_penduduk_kota_pct,81.96,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,17,Bengkulu,internet_penduduk_kota_pct,87.31,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,18,Lampung,internet_penduduk_kota_pct,71.44,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,18,Lampung,internet_penduduk_kota_pct,76.8,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,18,Lampung,internet_penduduk_kota_pct,77.24,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,18,Lampung,internet_penduduk_kota_pct,83.23,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,19,Kep. Bangka Belitung,internet_penduduk_kota_pct,73.88,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,19,Kep. Bangka Belitung,internet_penduduk_kota_pct,77.12,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,19,Kep. Bangka Belitung,internet_penduduk_kota_pct,80.08,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,19,Kep. Bangka Belitung,internet_penduduk_kota_pct,84.46,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,21,Kepulauan Riau,internet_penduduk_kota_pct,85.0,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,21,Kepulauan Riau,internet_penduduk_kota_pct,89.85,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,21,Kepulauan Riau,internet_penduduk_kota_pct,91.52,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,21,Kepulauan Riau,internet_penduduk_kota_pct,92.6,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,31,DKI Jakarta,internet_penduduk_kota_pct,84.65,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,31,DKI Jakarta,internet_penduduk_kota_pct,86.5,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,31,DKI Jakarta,internet_penduduk_kota_pct,87.84,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,31,DKI Jakarta,internet_penduduk_kota_pct,90.27,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,32,Jawa Barat,internet_penduduk_kota_pct,74.68,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,32,Jawa Barat,internet_penduduk_kota_pct,75.66,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,32,Jawa Barat,internet_penduduk_kota_pct,79.42,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,32,Jawa Barat,internet_penduduk_kota_pct,82.95,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,33,Jawa Tengah,internet_penduduk_kota_pct,71.84,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,33,Jawa Tengah,internet_penduduk_kota_pct,73.91,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,33,Jawa Tengah,internet_penduduk_kota_pct,76.08,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,33,Jawa Tengah,internet_penduduk_kota_pct,79.94,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,34,DI Yogyakarta,internet_penduduk_kota_pct,79.37,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,34,DI Yogyakarta,internet_penduduk_kota_pct,82.16,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,34,DI Yogyakarta,internet_penduduk_kota_pct,83.98,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,34,DI Yogyakarta,internet_penduduk_kota_pct,84.54,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,35,Jawa Timur,internet_penduduk_kota_pct,70.78,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,35,Jawa Timur,internet_penduduk_kota_pct,72.67,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,35,Jawa Timur,internet_penduduk_kota_pct,75.22,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,35,Jawa Timur,internet_penduduk_kota_pct,78.81,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,36,Banten,internet_penduduk_kota_pct,76.44,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,36,Banten,internet_penduduk_kota_pct,76.54,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,36,Banten,internet_penduduk_kota_pct,79.82,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,36,Banten,internet_penduduk_kota_pct,83.8,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,51,Bali,internet_penduduk_kota_pct,75.38,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,51,Bali,internet_penduduk_kota_pct,78.06,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,51,Bali,internet_penduduk_kota_pct,81.73,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,51,Bali,internet_penduduk_kota_pct,84.0,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,52,Nusa Tenggara Barat,internet_penduduk_kota_pct,65.01,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,52,Nusa Tenggara Barat,internet_penduduk_kota_pct,69.01,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,52,Nusa Tenggara Barat,internet_penduduk_kota_pct,72.88,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,52,Nusa Tenggara Barat,internet_penduduk_kota_pct,76.68,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,53,Nusa Tenggara Timur,internet_penduduk_kota_pct,73.58,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,53,Nusa Tenggara Timur,internet_penduduk_kota_pct,74.42,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,53,Nusa Tenggara Timur,internet_penduduk_kota_pct,76.88,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,53,Nusa Tenggara Timur,internet_penduduk_kota_pct,81.13,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,61,Kalimantan Barat,internet_penduduk_kota_pct,77.72,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,61,Kalimantan Barat,internet_penduduk_kota_pct,78.94,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,61,Kalimantan Barat,internet_penduduk_kota_pct,83.78,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,61,Kalimantan Barat,internet_penduduk_kota_pct,85.43,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,62,Kalimantan Tengah,internet_penduduk_kota_pct,77.3,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,62,Kalimantan Tengah,internet_penduduk_kota_pct,81.08,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,62,Kalimantan Tengah,internet_penduduk_kota_pct,84.29,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,62,Kalimantan Tengah,internet_penduduk_kota_pct,87.04,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,63,Kalimantan Selatan,internet_penduduk_kota_pct,77.36,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,63,Kalimantan Selatan,internet_penduduk_kota_pct,78.81,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,63,Kalimantan Selatan,internet_penduduk_kota_pct,80.63,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,63,Kalimantan Selatan,internet_penduduk_kota_pct,83.11,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,64,Kalimantan Timur,internet_penduduk_kota_pct,84.57,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,64,Kalimantan Timur,internet_penduduk_kota_pct,84.44,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,64,Kalimantan Timur,internet_penduduk_kota_pct,87.33,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,64,Kalimantan Timur,internet_penduduk_kota_pct,88.69,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,65,Kalimantan Utara,internet_penduduk_kota_pct,83.64,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,65,Kalimantan Utara,internet_penduduk_kota_pct,82.05,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,65,Kalimantan Utara,internet_penduduk_kota_pct,81.92,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,65,Kalimantan Utara,internet_penduduk_kota_pct,84.45,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,71,Sulawesi Utara,internet_penduduk_kota_pct,69.2,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,71,Sulawesi Utara,internet_penduduk_kota_pct,71.91,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,71,Sulawesi Utara,internet_penduduk_kota_pct,75.08,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,71,Sulawesi Utara,internet_penduduk_kota_pct,79.38,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,72,Sulawesi Tengah,internet_penduduk_kota_pct,67.96,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,72,Sulawesi Tengah,internet_penduduk_kota_pct,73.81,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,72,Sulawesi Tengah,internet_penduduk_kota_pct,75.99,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,72,Sulawesi Tengah,internet_penduduk_kota_pct,79.35,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,73,Sulawesi Selatan,internet_penduduk_kota_pct,74.27,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,73,Sulawesi Selatan,internet_penduduk_kota_pct,76.57,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,73,Sulawesi Selatan,internet_penduduk_kota_pct,78.63,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,73,Sulawesi Selatan,internet_penduduk_kota_pct,83.7,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,74,Sulawesi Tenggara,internet_penduduk_kota_pct,71.91,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,74,Sulawesi Tenggara,internet_penduduk_kota_pct,75.96,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,74,Sulawesi Tenggara,internet_penduduk_kota_pct,78.79,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,74,Sulawesi Tenggara,internet_penduduk_kota_pct,84.27,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,75,Gorontalo,internet_penduduk_kota_pct,68.45,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,75,Gorontalo,internet_penduduk_kota_pct,72.36,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,75,Gorontalo,internet_penduduk_kota_pct,74.03,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,75,Gorontalo,internet_penduduk_kota_pct,78.09,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,76,Sulawesi Barat,internet_penduduk_kota_pct,67.5,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,76,Sulawesi Barat,internet_penduduk_kota_pct,71.58,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,76,Sulawesi Barat,internet_penduduk_kota_pct,77.28,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,76,Sulawesi Barat,internet_penduduk_kota_pct,80.33,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,81,Maluku,internet_penduduk_kota_pct,71.99,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,81,Maluku,internet_penduduk_kota_pct,74.92,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,81,Maluku,internet_penduduk_kota_pct,74.74,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,81,Maluku,internet_penduduk_kota_pct,83.33,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,82,Maluku Utara,internet_penduduk_kota_pct,71.15,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,82,Maluku Utara,internet_penduduk_kota_pct,74.8,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,82,Maluku Utara,internet_penduduk_kota_pct,80.1,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,82,Maluku Utara,internet_penduduk_kota_pct,82.67,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,91,Papua Barat,internet_penduduk_kota_pct,74.59,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,91,Papua Barat,internet_penduduk_kota_pct,74.29,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,91,Papua Barat,internet_penduduk_kota_pct,79.14,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,91,Papua Barat,internet_penduduk_kota_pct,79.98,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,92,Papua Barat Daya,internet_penduduk_kota_pct,,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,92,Papua Barat Daya,internet_penduduk_kota_pct,,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,92,Papua Barat Daya,internet_penduduk_kota_pct,77.98,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,92,Papua Barat Daya,internet_penduduk_kota_pct,77.61,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,94,Papua,internet_penduduk_kota_pct,66.43,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,94,Papua,internet_penduduk_kota_pct,72.07,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,94,Papua,internet_penduduk_kota_pct,77.56,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,94,Papua,internet_penduduk_kota_pct,74.82,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,95,Papua Selatan,internet_penduduk_kota_pct,,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,95,Papua Selatan,internet_penduduk_kota_pct,,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,95,Papua Selatan,internet_penduduk_kota_pct,74.09,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,95,Papua Selatan,internet_penduduk_kota_pct,75.24,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,96,Papua Tengah,internet_penduduk_kota_pct,,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,96,Papua Tengah,internet_penduduk_kota_pct,,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,96,Papua Tengah,internet_penduduk_kota_pct,82.62,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,96,Papua Tengah,internet_penduduk_kota_pct,81.7,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,97,Papua Pegunungan,internet_penduduk_kota_pct,,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,97,Papua Pegunungan,internet_penduduk_kota_pct,,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,97,Papua Pegunungan,internet_penduduk_kota_pct,41.86,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,97,Papua Pegunungan,internet_penduduk_kota_pct,69.42,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,0,Indonesia,internet_penduduk_kota_pct,74.16,0,Lampiran 8 Statistik Telekomunikasi 2025
+2023,0,Indonesia,internet_penduduk_kota_pct,76.3,0,Lampiran 8 Statistik Telekomunikasi 2025
+2024,0,Indonesia,internet_penduduk_kota_pct,79.13,0,Lampiran 8 Statistik Telekomunikasi 2025
+2025,0,Indonesia,internet_penduduk_kota_pct,82.72,0,Lampiran 8 Statistik Telekomunikasi 2025
+2022,11,Aceh,internet_penduduk_desa_pct,48.42,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,11,Aceh,internet_penduduk_desa_pct,53.93,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,11,Aceh,internet_penduduk_desa_pct,58.66,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,11,Aceh,internet_penduduk_desa_pct,65.87,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,12,Sumatera Utara,internet_penduduk_desa_pct,59.55,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,12,Sumatera Utara,internet_penduduk_desa_pct,64.48,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,12,Sumatera Utara,internet_penduduk_desa_pct,69.69,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,12,Sumatera Utara,internet_penduduk_desa_pct,75.52,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,13,Sumatera Barat,internet_penduduk_desa_pct,57.82,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,13,Sumatera Barat,internet_penduduk_desa_pct,62.85,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,13,Sumatera Barat,internet_penduduk_desa_pct,69.78,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,13,Sumatera Barat,internet_penduduk_desa_pct,75.52,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,14,Riau,internet_penduduk_desa_pct,66.41,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,14,Riau,internet_penduduk_desa_pct,67.89,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,14,Riau,internet_penduduk_desa_pct,73.2,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,14,Riau,internet_penduduk_desa_pct,76.58,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,15,Jambi,internet_penduduk_desa_pct,59.88,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,15,Jambi,internet_penduduk_desa_pct,64.42,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,15,Jambi,internet_penduduk_desa_pct,68.55,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,15,Jambi,internet_penduduk_desa_pct,73.14,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,16,Sumatera Selatan,internet_penduduk_desa_pct,56.84,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,16,Sumatera Selatan,internet_penduduk_desa_pct,59.79,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,16,Sumatera Selatan,internet_penduduk_desa_pct,64.5,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,16,Sumatera Selatan,internet_penduduk_desa_pct,71.51,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,17,Bengkulu,internet_penduduk_desa_pct,56.55,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,17,Bengkulu,internet_penduduk_desa_pct,59.34,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,17,Bengkulu,internet_penduduk_desa_pct,65.01,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,17,Bengkulu,internet_penduduk_desa_pct,72.83,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,18,Lampung,internet_penduduk_desa_pct,61.96,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,18,Lampung,internet_penduduk_desa_pct,67.63,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,18,Lampung,internet_penduduk_desa_pct,71.37,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,18,Lampung,internet_penduduk_desa_pct,77.41,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,19,Kep. Bangka Belitung,internet_penduduk_desa_pct,62.01,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,19,Kep. Bangka Belitung,internet_penduduk_desa_pct,65.04,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,19,Kep. Bangka Belitung,internet_penduduk_desa_pct,70.41,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,19,Kep. Bangka Belitung,internet_penduduk_desa_pct,77.22,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,21,Kepulauan Riau,internet_penduduk_desa_pct,94.95,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,21,Kepulauan Riau,internet_penduduk_desa_pct,63.07,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,21,Kepulauan Riau,internet_penduduk_desa_pct,69.66,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,21,Kepulauan Riau,internet_penduduk_desa_pct,75.26,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,31,DKI Jakarta,internet_penduduk_desa_pct,,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,31,DKI Jakarta,internet_penduduk_desa_pct,,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,31,DKI Jakarta,internet_penduduk_desa_pct,,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,31,DKI Jakarta,internet_penduduk_desa_pct,,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,32,Jawa Barat,internet_penduduk_desa_pct,56.73,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,32,Jawa Barat,internet_penduduk_desa_pct,60.52,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,32,Jawa Barat,internet_penduduk_desa_pct,65.35,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,32,Jawa Barat,internet_penduduk_desa_pct,73.75,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,33,Jawa Tengah,internet_penduduk_desa_pct,62.62,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,33,Jawa Tengah,internet_penduduk_desa_pct,65.61,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,33,Jawa Tengah,internet_penduduk_desa_pct,69.78,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,33,Jawa Tengah,internet_penduduk_desa_pct,74.02,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,34,DI Yogyakarta,internet_penduduk_desa_pct,63.71,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,34,DI Yogyakarta,internet_penduduk_desa_pct,68.03,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,34,DI Yogyakarta,internet_penduduk_desa_pct,68.24,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,34,DI Yogyakarta,internet_penduduk_desa_pct,73.62,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,35,Jawa Timur,internet_penduduk_desa_pct,55.68,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,35,Jawa Timur,internet_penduduk_desa_pct,57.89,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,35,Jawa Timur,internet_penduduk_desa_pct,61.69,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,35,Jawa Timur,internet_penduduk_desa_pct,67.75,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,36,Banten,internet_penduduk_desa_pct,48.01,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,36,Banten,internet_penduduk_desa_pct,54.93,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,36,Banten,internet_penduduk_desa_pct,56.77,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,36,Banten,internet_penduduk_desa_pct,67.2,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,51,Bali,internet_penduduk_desa_pct,57.79,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,51,Bali,internet_penduduk_desa_pct,61.16,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,51,Bali,internet_penduduk_desa_pct,66.39,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,51,Bali,internet_penduduk_desa_pct,72.25,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,52,Nusa Tenggara Barat,internet_penduduk_desa_pct,53.84,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,52,Nusa Tenggara Barat,internet_penduduk_desa_pct,57.03,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,52,Nusa Tenggara Barat,internet_penduduk_desa_pct,63.76,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,52,Nusa Tenggara Barat,internet_penduduk_desa_pct,70.11,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,53,Nusa Tenggara Timur,internet_penduduk_desa_pct,38.49,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,53,Nusa Tenggara Timur,internet_penduduk_desa_pct,42.71,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,53,Nusa Tenggara Timur,internet_penduduk_desa_pct,46.73,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,53,Nusa Tenggara Timur,internet_penduduk_desa_pct,56.03,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,61,Kalimantan Barat,internet_penduduk_desa_pct,53.14,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,61,Kalimantan Barat,internet_penduduk_desa_pct,58.87,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,61,Kalimantan Barat,internet_penduduk_desa_pct,64.02,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,61,Kalimantan Barat,internet_penduduk_desa_pct,69.84,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,62,Kalimantan Tengah,internet_penduduk_desa_pct,57.58,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,62,Kalimantan Tengah,internet_penduduk_desa_pct,64.0,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,62,Kalimantan Tengah,internet_penduduk_desa_pct,68.19,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,62,Kalimantan Tengah,internet_penduduk_desa_pct,75.44,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,63,Kalimantan Selatan,internet_penduduk_desa_pct,63.32,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,63,Kalimantan Selatan,internet_penduduk_desa_pct,65.56,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,63,Kalimantan Selatan,internet_penduduk_desa_pct,68.96,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,63,Kalimantan Selatan,internet_penduduk_desa_pct,74.88,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,64,Kalimantan Timur,internet_penduduk_desa_pct,72.37,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,64,Kalimantan Timur,internet_penduduk_desa_pct,71.55,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,64,Kalimantan Timur,internet_penduduk_desa_pct,77.91,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,64,Kalimantan Timur,internet_penduduk_desa_pct,79.24,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,65,Kalimantan Utara,internet_penduduk_desa_pct,64.15,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,65,Kalimantan Utara,internet_penduduk_desa_pct,68.02,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,65,Kalimantan Utara,internet_penduduk_desa_pct,69.24,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,65,Kalimantan Utara,internet_penduduk_desa_pct,76.71,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,71,Sulawesi Utara,internet_penduduk_desa_pct,53.55,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,71,Sulawesi Utara,internet_penduduk_desa_pct,56.13,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,71,Sulawesi Utara,internet_penduduk_desa_pct,60.13,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,71,Sulawesi Utara,internet_penduduk_desa_pct,67.16,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,72,Sulawesi Tengah,internet_penduduk_desa_pct,48.4,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,72,Sulawesi Tengah,internet_penduduk_desa_pct,50.68,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,72,Sulawesi Tengah,internet_penduduk_desa_pct,55.7,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,72,Sulawesi Tengah,internet_penduduk_desa_pct,65.95,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,73,Sulawesi Selatan,internet_penduduk_desa_pct,55.35,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,73,Sulawesi Selatan,internet_penduduk_desa_pct,58.57,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,73,Sulawesi Selatan,internet_penduduk_desa_pct,62.43,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,73,Sulawesi Selatan,internet_penduduk_desa_pct,71.09,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,74,Sulawesi Tenggara,internet_penduduk_desa_pct,56.82,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,74,Sulawesi Tenggara,internet_penduduk_desa_pct,59.47,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,74,Sulawesi Tenggara,internet_penduduk_desa_pct,64.96,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,74,Sulawesi Tenggara,internet_penduduk_desa_pct,72.18,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,75,Gorontalo,internet_penduduk_desa_pct,54.17,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,75,Gorontalo,internet_penduduk_desa_pct,56.82,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,75,Gorontalo,internet_penduduk_desa_pct,59.04,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,75,Gorontalo,internet_penduduk_desa_pct,68.35,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,76,Sulawesi Barat,internet_penduduk_desa_pct,53.13,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,76,Sulawesi Barat,internet_penduduk_desa_pct,56.92,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,76,Sulawesi Barat,internet_penduduk_desa_pct,63.9,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,76,Sulawesi Barat,internet_penduduk_desa_pct,71.9,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,81,Maluku,internet_penduduk_desa_pct,44.72,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,81,Maluku,internet_penduduk_desa_pct,46.04,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,81,Maluku,internet_penduduk_desa_pct,48.44,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,81,Maluku,internet_penduduk_desa_pct,58.2,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,82,Maluku Utara,internet_penduduk_desa_pct,42.3,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,82,Maluku Utara,internet_penduduk_desa_pct,44.71,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,82,Maluku Utara,internet_penduduk_desa_pct,50.46,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,82,Maluku Utara,internet_penduduk_desa_pct,57.59,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,91,Papua Barat,internet_penduduk_desa_pct,49.77,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,91,Papua Barat,internet_penduduk_desa_pct,49.82,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,91,Papua Barat,internet_penduduk_desa_pct,55.75,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,91,Papua Barat,internet_penduduk_desa_pct,65.74,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,92,Papua Barat Daya,internet_penduduk_desa_pct,,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,92,Papua Barat Daya,internet_penduduk_desa_pct,,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,92,Papua Barat Daya,internet_penduduk_desa_pct,53.4,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,92,Papua Barat Daya,internet_penduduk_desa_pct,60.8,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,94,Papua,internet_penduduk_desa_pct,10.69,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,94,Papua,internet_penduduk_desa_pct,12.74,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,94,Papua,internet_penduduk_desa_pct,39.32,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,94,Papua,internet_penduduk_desa_pct,49.12,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,95,Papua Selatan,internet_penduduk_desa_pct,,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,95,Papua Selatan,internet_penduduk_desa_pct,,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,95,Papua Selatan,internet_penduduk_desa_pct,33.58,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,95,Papua Selatan,internet_penduduk_desa_pct,35.07,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,96,Papua Tengah,internet_penduduk_desa_pct,,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,96,Papua Tengah,internet_penduduk_desa_pct,,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,96,Papua Tengah,internet_penduduk_desa_pct,12.3,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,96,Papua Tengah,internet_penduduk_desa_pct,17.59,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,97,Papua Pegunungan,internet_penduduk_desa_pct,,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,97,Papua Pegunungan,internet_penduduk_desa_pct,,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,97,Papua Pegunungan,internet_penduduk_desa_pct,4.15,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,97,Papua Pegunungan,internet_penduduk_desa_pct,11.16,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,0,Indonesia,internet_penduduk_desa_pct,55.92,0,Lampiran 9 Statistik Telekomunikasi 2025
+2023,0,Indonesia,internet_penduduk_desa_pct,59.33,0,Lampiran 9 Statistik Telekomunikasi 2025
+2024,0,Indonesia,internet_penduduk_desa_pct,63.71,0,Lampiran 9 Statistik Telekomunikasi 2025
+2025,0,Indonesia,internet_penduduk_desa_pct,70.14,0,Lampiran 9 Statistik Telekomunikasi 2025
+2022,11,Aceh,internet_penduduk_pct,52.99,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,11,Aceh,internet_penduduk_pct,59.3,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,11,Aceh,internet_penduduk_pct,62.93,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,11,Aceh,internet_penduduk_pct,70.03,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,12,Sumatera Utara,internet_penduduk_pct,65.68,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,12,Sumatera Utara,internet_penduduk_pct,70.29,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,12,Sumatera Utara,internet_penduduk_pct,74.15,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,12,Sumatera Utara,internet_penduduk_pct,79.6,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,13,Sumatera Barat,internet_penduduk_pct,63.13,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,13,Sumatera Barat,internet_penduduk_pct,68.64,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,13,Sumatera Barat,internet_penduduk_pct,74.59,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,13,Sumatera Barat,internet_penduduk_pct,80.47,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,14,Riau,internet_penduduk_pct,68.85,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,14,Riau,internet_penduduk_pct,73.02,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,14,Riau,internet_penduduk_pct,77.68,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,14,Riau,internet_penduduk_pct,80.99,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,15,Jambi,internet_penduduk_pct,64.06,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,15,Jambi,internet_penduduk_pct,68.14,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,15,Jambi,internet_penduduk_pct,71.76,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,15,Jambi,internet_penduduk_pct,76.27,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,16,Sumatera Selatan,internet_penduduk_pct,62.57,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,16,Sumatera Selatan,internet_penduduk_pct,66.66,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,16,Sumatera Selatan,internet_penduduk_pct,70.54,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,16,Sumatera Selatan,internet_penduduk_pct,75.74,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,17,Bengkulu,internet_penduduk_pct,63.14,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,17,Bengkulu,internet_penduduk_pct,66.25,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,17,Bengkulu,internet_penduduk_pct,70.72,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,17,Bengkulu,internet_penduduk_pct,77.75,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,18,Lampung,internet_penduduk_pct,65.21,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,18,Lampung,internet_penduduk_pct,70.68,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,18,Lampung,internet_penduduk_pct,73.37,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,18,Lampung,internet_penduduk_pct,79.42,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,19,Kep. Bangka Belitung,internet_penduduk_pct,68.7,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,19,Kep. Bangka Belitung,internet_penduduk_pct,72.03,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,19,Kep. Bangka Belitung,internet_penduduk_pct,76.06,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,19,Kep. Bangka Belitung,internet_penduduk_pct,81.5,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,21,Kepulauan Riau,internet_penduduk_pct,82.4,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,21,Kepulauan Riau,internet_penduduk_pct,86.71,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,21,Kepulauan Riau,internet_penduduk_pct,89.26,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,21,Kepulauan Riau,internet_penduduk_pct,91.32,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,31,DKI Jakarta,internet_penduduk_pct,84.65,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,31,DKI Jakarta,internet_penduduk_pct,86.5,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,31,DKI Jakarta,internet_penduduk_pct,87.84,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,31,DKI Jakarta,internet_penduduk_pct,90.27,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,32,Jawa Barat,internet_penduduk_pct,71.12,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,32,Jawa Barat,internet_penduduk_pct,72.54,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,32,Jawa Barat,internet_penduduk_pct,76.62,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,32,Jawa Barat,internet_penduduk_pct,81.19,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,33,Jawa Tengah,internet_penduduk_pct,67.73,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,33,Jawa Tengah,internet_penduduk_pct,70.0,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,33,Jawa Tengah,internet_penduduk_pct,73.15,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,33,Jawa Tengah,internet_penduduk_pct,77.22,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,34,DI Yogyakarta,internet_penduduk_pct,75.38,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,34,DI Yogyakarta,internet_penduduk_pct,78.61,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,34,DI Yogyakarta,internet_penduduk_pct,80.1,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,34,DI Yogyakarta,internet_penduduk_pct,81.89,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,35,Jawa Timur,internet_penduduk_pct,64.28,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,35,Jawa Timur,internet_penduduk_pct,66.17,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,35,Jawa Timur,internet_penduduk_pct,69.36,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,35,Jawa Timur,internet_penduduk_pct,74.09,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,36,Banten,internet_penduduk_pct,70.73,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,36,Banten,internet_penduduk_pct,71.73,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,36,Banten,internet_penduduk_pct,75.17,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,36,Banten,internet_penduduk_pct,80.83,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,51,Bali,internet_penduduk_pct,70.59,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,51,Bali,internet_penduduk_pct,73.34,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,51,Bali,internet_penduduk_pct,77.56,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,51,Bali,internet_penduduk_pct,80.88,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,52,Nusa Tenggara Barat,internet_penduduk_pct,59.39,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,52,Nusa Tenggara Barat,internet_penduduk_pct,63.2,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,52,Nusa Tenggara Barat,internet_penduduk_pct,68.52,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,52,Nusa Tenggara Barat,internet_penduduk_pct,73.59,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,53,Nusa Tenggara Timur,internet_penduduk_pct,47.39,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,53,Nusa Tenggara Timur,internet_penduduk_pct,51.06,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,53,Nusa Tenggara Timur,internet_penduduk_pct,54.84,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,53,Nusa Tenggara Timur,internet_penduduk_pct,62.91,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,61,Kalimantan Barat,internet_penduduk_pct,62.08,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,61,Kalimantan Barat,internet_penduduk_pct,66.39,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,61,Kalimantan Barat,internet_penduduk_pct,71.57,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,61,Kalimantan Barat,internet_penduduk_pct,75.88,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,62,Kalimantan Tengah,internet_penduduk_pct,65.79,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,62,Kalimantan Tengah,internet_penduduk_pct,71.34,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,62,Kalimantan Tengah,internet_penduduk_pct,75.23,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,62,Kalimantan Tengah,internet_penduduk_pct,80.6,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,63,Kalimantan Selatan,internet_penduduk_pct,70.26,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,63,Kalimantan Selatan,internet_penduduk_pct,72.13,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,63,Kalimantan Selatan,internet_penduduk_pct,74.82,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,63,Kalimantan Selatan,internet_penduduk_pct,79.05,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,64,Kalimantan Timur,internet_penduduk_pct,80.56,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,64,Kalimantan Timur,internet_penduduk_pct,80.46,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,64,Kalimantan Timur,internet_penduduk_pct,84.44,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,64,Kalimantan Timur,internet_penduduk_pct,85.83,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,65,Kalimantan Utara,internet_penduduk_pct,77.43,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,65,Kalimantan Utara,internet_penduduk_pct,77.03,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,65,Kalimantan Utara,internet_penduduk_pct,77.44,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,65,Kalimantan Utara,internet_penduduk_pct,81.58,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,71,Sulawesi Utara,internet_penduduk_pct,61.63,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,71,Sulawesi Utara,internet_penduduk_pct,64.81,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,71,Sulawesi Utara,internet_penduduk_pct,68.44,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,71,Sulawesi Utara,internet_penduduk_pct,74.12,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,72,Sulawesi Tengah,internet_penduduk_pct,54.49,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,72,Sulawesi Tengah,internet_penduduk_pct,58.22,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,72,Sulawesi Tengah,internet_penduduk_pct,62.44,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,72,Sulawesi Tengah,internet_penduduk_pct,70.5,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,73,Sulawesi Selatan,internet_penduduk_pct,64.14,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,73,Sulawesi Selatan,internet_penduduk_pct,66.95,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,73,Sulawesi Selatan,internet_penduduk_pct,70.1,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,73,Sulawesi Selatan,internet_penduduk_pct,77.17,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,74,Sulawesi Tenggara,internet_penduduk_pct,61.88,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,74,Sulawesi Tenggara,internet_penduduk_pct,65.83,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,74,Sulawesi Tenggara,internet_penduduk_pct,70.36,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,74,Sulawesi Tenggara,internet_penduduk_pct,76.87,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,75,Gorontalo,internet_penduduk_pct,60.31,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,75,Gorontalo,internet_penduduk_pct,63.77,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,75,Gorontalo,internet_penduduk_pct,65.92,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,75,Gorontalo,internet_penduduk_pct,72.93,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,76,Sulawesi Barat,internet_penduduk_pct,55.38,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,76,Sulawesi Barat,internet_penduduk_pct,59.89,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,76,Sulawesi Barat,internet_penduduk_pct,66.61,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,76,Sulawesi Barat,internet_penduduk_pct,73.61,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,81,Maluku,internet_penduduk_pct,55.22,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,81,Maluku,internet_penduduk_pct,58.54,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,81,Maluku,internet_penduduk_pct,59.96,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,81,Maluku,internet_penduduk_pct,69.74,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,82,Maluku Utara,internet_penduduk_pct,50.2,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,82,Maluku Utara,internet_penduduk_pct,53.48,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,82,Maluku Utara,internet_penduduk_pct,59.17,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,82,Maluku Utara,internet_penduduk_pct,64.97,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,91,Papua Barat,internet_penduduk_pct,58.27,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,91,Papua Barat,internet_penduduk_pct,60.01,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,91,Papua Barat,internet_penduduk_pct,62.96,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,91,Papua Barat,internet_penduduk_pct,70.17,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,92,Papua Barat Daya,internet_penduduk_pct,,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,92,Papua Barat Daya,internet_penduduk_pct,,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,92,Papua Barat Daya,internet_penduduk_pct,65.75,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,92,Papua Barat Daya,internet_penduduk_pct,70.36,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,94,Papua,internet_penduduk_pct,26.32,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,94,Papua,internet_penduduk_pct,29.87,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,94,Papua,internet_penduduk_pct,62.24,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,94,Papua,internet_penduduk_pct,64.64,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,95,Papua Selatan,internet_penduduk_pct,,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,95,Papua Selatan,internet_penduduk_pct,,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,95,Papua Selatan,internet_penduduk_pct,48.44,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,95,Papua Selatan,internet_penduduk_pct,50.02,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,96,Papua Tengah,internet_penduduk_pct,,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,96,Papua Tengah,internet_penduduk_pct,,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,96,Papua Tengah,internet_penduduk_pct,28.71,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,96,Papua Tengah,internet_penduduk_pct,32.64,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,97,Papua Pegunungan,internet_penduduk_pct,,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,97,Papua Pegunungan,internet_penduduk_pct,,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,97,Papua Pegunungan,internet_penduduk_pct,6.76,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,97,Papua Pegunungan,internet_penduduk_pct,15.4,0,Lampiran 10 Statistik Telekomunikasi 2025
+2022,0,Indonesia,internet_penduduk_pct,66.48,0,Lampiran 10 Statistik Telekomunikasi 2025
+2023,0,Indonesia,internet_penduduk_pct,69.21,0,Lampiran 10 Statistik Telekomunikasi 2025
+2024,0,Indonesia,internet_penduduk_pct,72.78,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,0,Indonesia,internet_penduduk_pct,77.63,0,Lampiran 10 Statistik Telekomunikasi 2025
+2025,11,Aceh,korban_kejahatan_rse,26.47,0,Tabel 6.24 (2025)
+2025,12,Sumatera Utara,korban_kejahatan_rse,16.39,0,Tabel 6.24 (2025)
+2025,13,Sumatera Barat,korban_kejahatan_rse,18.37,0,Tabel 6.24 (2025)
+2025,14,Riau,korban_kejahatan_rse,25.43,0,Tabel 6.24 (2025)
+2025,15,Jambi,korban_kejahatan_rse,21.63,0,Tabel 6.24 (2025)
+2025,16,Sumatera Selatan,korban_kejahatan_rse,19.59,0,Tabel 6.24 (2025)
+2025,17,Bengkulu,korban_kejahatan_rse,24.11,0,Tabel 6.24 (2025)
+2025,18,Lampung,korban_kejahatan_rse,21.1,0,Tabel 6.24 (2025)
+2025,19,Kep. Bangka Belitung,korban_kejahatan_rse,27.11,0,Tabel 6.24 (2025)
+2025,21,Kepulauan Riau,korban_kejahatan_rse,72.05,0,Tabel 6.24 (2025)
+2025,31,DKI Jakarta,korban_kejahatan_rse,43.96,0,Tabel 6.24 (2025)
+2025,32,Jawa Barat,korban_kejahatan_rse,12.22,0,Tabel 6.24 (2025)
+2025,33,Jawa Tengah,korban_kejahatan_rse,12.99,0,Tabel 6.24 (2025)
+2025,34,DI Yogyakarta,korban_kejahatan_rse,30.74,0,Tabel 6.24 (2025)
+2025,35,Jawa Timur,korban_kejahatan_rse,15.08,0,Tabel 6.24 (2025)
+2025,36,Banten,korban_kejahatan_rse,39.43,0,Tabel 6.24 (2025)
+2025,51,Bali,korban_kejahatan_rse,64.15,0,Tabel 6.24 (2025)
+2025,52,Nusa Tenggara Barat,korban_kejahatan_rse,20.88,0,Tabel 6.24 (2025)
+2025,53,Nusa Tenggara Timur,korban_kejahatan_rse,20.04,0,Tabel 6.24 (2025)
+2025,61,Kalimantan Barat,korban_kejahatan_rse,32.95,0,Tabel 6.24 (2025)
+2025,62,Kalimantan Tengah,korban_kejahatan_rse,43.33,0,Tabel 6.24 (2025)
+2025,63,Kalimantan Selatan,korban_kejahatan_rse,35.59,0,Tabel 6.24 (2025)
+2025,64,Kalimantan Timur,korban_kejahatan_rse,41.54,0,Tabel 6.24 (2025)
+2025,65,Kalimantan Utara,korban_kejahatan_rse,43.13,0,Tabel 6.24 (2025)
+2025,71,Sulawesi Utara,korban_kejahatan_rse,21.85,0,Tabel 6.24 (2025)
+2025,72,Sulawesi Tengah,korban_kejahatan_rse,21.26,0,Tabel 6.24 (2025)
+2025,73,Sulawesi Selatan,korban_kejahatan_rse,23.94,0,Tabel 6.24 (2025)
+2025,74,Sulawesi Tenggara,korban_kejahatan_rse,36.22,0,Tabel 6.24 (2025)
+2025,75,Gorontalo,korban_kejahatan_rse,36.87,0,Tabel 6.24 (2025)
+2025,76,Sulawesi Barat,korban_kejahatan_rse,64.46,0,Tabel 6.24 (2025)
+2025,81,Maluku,korban_kejahatan_rse,38.09,0,Tabel 6.24 (2025)
+2025,82,Maluku Utara,korban_kejahatan_rse,38.64,0,Tabel 6.24 (2025)
+2025,91,Papua Barat,korban_kejahatan_rse,49.55,0,Tabel 6.24 (2025)
+2025,92,Papua Barat Daya,korban_kejahatan_rse,39.91,0,Tabel 6.24 (2025)
+2025,94,Papua,korban_kejahatan_rse,36.09,0,Tabel 6.24 (2025)
+2025,95,Papua Selatan,korban_kejahatan_rse,42.5,0,Tabel 6.24 (2025)
+2025,96,Papua Tengah,korban_kejahatan_rse,59.66,0,Tabel 6.24 (2025)
+2025,97,Papua Pegunungan,korban_kejahatan_rse,56.78,0,Tabel 6.24 (2025)
+2025,0,Indonesia,korban_kejahatan_rse,5.24,0,Tabel 6.24 (2025)

@@ -1,0 +1,54 @@
+karakteristik,indikator,nilai,tabel,sumber,status
+Total,hp_pakai_pct,52.23,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Total,komputer_pct,1.63,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Total,internet_pct,34.13,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Laki-Laki,hp_pakai_pct,59.91,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Laki-Laki,komputer_pct,2.48,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Laki-Laki,internet_pct,40.75,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Perempuan,hp_pakai_pct,45.17,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Perempuan,komputer_pct,0.86,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Perempuan,internet_pct,28.06,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Lansia Muda (60–69 tahun),hp_pakai_pct,60.07,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Lansia Muda (60–69 tahun),komputer_pct,2.24,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Lansia Muda (60–69 tahun),internet_pct,41.45,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Lansia Madya (70–79 tahun),hp_pakai_pct,42.78,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Lansia Madya (70–79 tahun),komputer_pct,0.62,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Lansia Madya (70–79 tahun),internet_pct,24.4,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Lansia Tua (80+ tahun),hp_pakai_pct,25.37,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Lansia Tua (80+ tahun),komputer_pct,0.52,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Lansia Tua (80+ tahun),internet_pct,12.17,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Nondisabilitas,hp_pakai_pct,55.09,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Nondisabilitas,komputer_pct,1.78,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Nondisabilitas,internet_pct,36.51,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Disabilitas,hp_pakai_pct,28.32,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Disabilitas,komputer_pct,0.36,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Disabilitas,internet_pct,14.3,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+20% Teratas,hp_pakai_pct,77.66,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+20% Teratas,komputer_pct,6.4,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+20% Teratas,internet_pct,65.99,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+40% Menengah,hp_pakai_pct,55.44,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+40% Menengah,komputer_pct,0.71,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+40% Menengah,internet_pct,34.5,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+40% Terbawah,hp_pakai_pct,36.74,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+40% Terbawah,komputer_pct,0.1,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+40% Terbawah,internet_pct,18.03,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Perkotaan,hp_pakai_pct,56.76,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Perkotaan,komputer_pct,2.59,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Perkotaan,internet_pct,42.52,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Perdesaan,hp_pakai_pct,46.31,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Perdesaan,komputer_pct,0.39,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Perdesaan,internet_pct,23.18,Tabel 3.4,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Total,rekening_pct,34.98,Tabel 6.3,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Laki-Laki,rekening_pct,38.23,Tabel 6.3,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Perempuan,rekening_pct,32.0,Tabel 6.3,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Lansia Muda (60–69 tahun),rekening_pct,37.17,Tabel 6.3,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Lansia Madya (70–79 tahun),rekening_pct,32.35,Tabel 6.3,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Lansia Tua (80+ tahun),rekening_pct,27.5,Tabel 6.3,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Nondisabilitas,rekening_pct,36.1,Tabel 6.3,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Disabilitas,rekening_pct,25.66,Tabel 6.3,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+20% Teratas,rekening_pct,61.02,Tabel 6.3,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+40% Menengah,rekening_pct,33.12,Tabel 6.3,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+40% Terbawah,rekening_pct,23.77,Tabel 6.3,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Total,korban_kejahatan_pct,0.79,Tabel 6.8,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Laki-Laki,korban_kejahatan_pct,1.06,Tabel 6.8,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan
+Perempuan,korban_kejahatan_pct,0.53,Tabel 6.8,data/raw/bps/statistik_penduduk_lansia_2025.pdf,primer-unduhan

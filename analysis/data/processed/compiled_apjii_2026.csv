@@ -1,0 +1,36 @@
+generasi,indikator,nilai,sumber,status
+Gen Z,penetrasi_internet_pct,89.02,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 24,primer-unduhan
+Gen Z,kontribusi_pengguna_pct,39.83,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 24,primer-unduhan
+Gen Z,porsi_sampel_pct,38.51,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 10,primer-unduhan
+Gen Z,fitur_anti_penipuan_terpenting_pct,23.2,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 44,primer-unduhan
+Millennial,penetrasi_internet_pct,90.34,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 24,primer-unduhan
+Millennial,kontribusi_pengguna_pct,28.87,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 24,primer-unduhan
+Millennial,porsi_sampel_pct,27.46,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 10,primer-unduhan
+Millennial,fitur_anti_penipuan_terpenting_pct,23.6,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 44,primer-unduhan
+Gen X,penetrasi_internet_pct,80.7,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 24,primer-unduhan
+Gen X,kontribusi_pengguna_pct,21.1,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 24,primer-unduhan
+Gen X,porsi_sampel_pct,21.23,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 10,primer-unduhan
+Gen X,fitur_anti_penipuan_terpenting_pct,24.7,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 44,primer-unduhan
+Baby Boomers,penetrasi_internet_pct,60.62,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 24,primer-unduhan
+Baby Boomers,kontribusi_pengguna_pct,8.65,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 24,primer-unduhan
+Baby Boomers,porsi_sampel_pct,10.59,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 10,primer-unduhan
+Baby Boomers,fitur_anti_penipuan_terpenting_pct,26.1,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 44,primer-unduhan
+Pre Boomers,penetrasi_internet_pct,22.1,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 24,primer-unduhan
+Pre Boomers,kontribusi_pengguna_pct,1.55,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 24,primer-unduhan
+Pre Boomers,porsi_sampel_pct,2.21,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 10,primer-unduhan
+Pre Boomers,fitur_anti_penipuan_terpenting_pct,28.9,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 44,primer-unduhan
+semua,kasus_keamanan_penipuan_online_2026_pct,13.6,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 37,primer-unduhan
+semua,kasus_keamanan_penipuan_online_2025_pct,22.1,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 37,primer-unduhan
+semua,kasus_keamanan_pencurian_data_hack_phising_2026_pct,7.8,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 37,primer-unduhan
+semua,kasus_keamanan_pencurian_data_hack_phising_2025_pct,14.3,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 37,primer-unduhan
+semua,kasus_keamanan_perangkat_terkena_virus_2026_pct,7.4,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 37,primer-unduhan
+semua,kasus_keamanan_perangkat_terkena_virus_2025_pct,10.9,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 37,primer-unduhan
+semua,kasus_keamanan_tidak_dapat_akses_akun_2026_pct,4.2,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 37,primer-unduhan
+semua,kasus_keamanan_tidak_dapat_akses_akun_2025_pct,6.5,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 37,primer-unduhan
+semua,kasus_keamanan_kasus_lain_2026_pct,3.6,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 37,primer-unduhan
+semua,kasus_keamanan_kasus_lain_2025_pct,4.6,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 37,primer-unduhan
+semua,kasus_keamanan_tidak_tahu_tidak_pernah_2026_pct,63.3,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 37,primer-unduhan
+semua,kasus_keamanan_tidak_tahu_tidak_pernah_2025_pct,41.4,data/raw/apjii/apjii_survei_penetrasi_2026.pdf hlm 37,primer-unduhan
+semua,n_responden,8700,data/raw/apjii/apjii_survei_penetrasi_2026.pdf metodologi,primer-unduhan
+semua,penetrasi_nasional_pct,81.72,data/raw/apjii/apjii_survei_penetrasi_2026.pdf ringkasan,primer-unduhan
+semua,populasi_juta,287.89,data/raw/apjii/apjii_survei_penetrasi_2026.pdf ringkasan,primer-unduhan

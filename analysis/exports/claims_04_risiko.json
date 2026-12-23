@@ -1,0 +1,79 @@
+[
+ {
+  "id": "R01",
+  "klaim": "Lansia korban kejahatan 2018→2024→2025",
+  "nilai": "1.31% → 0.47% → 0.79% (lonjakan +0.32 poin, z≈6.1)",
+  "metode": "Susenas; uji beda dua proporsi (SE 2024 diaproksimasi)",
+  "sumber": "BPS Statistik Lansia 2021–2025, Gambar 6.10 edisi 2022"
+ },
+ {
+  "id": "R02",
+  "klaim": "Korelasi Spearman target vs faktor (2021–2025, n=5; deskriptif)",
+  "nilai": "paparan lansia -0.16, paparan penduduk -0.16, ancaman AI 0.00",
+  "metode": "Spearman, n=5",
+  "sumber": "BPS + Google Trends"
+ },
+ {
+  "id": "R03",
+  "klaim": "Validasi 2024 (latih 2018–2023): model terbaik",
+  "nilai": "M0 naif (galat +0.000 poin)",
+  "metode": "split temporal",
+  "sumber": "BPS + Google Trends"
+ },
+ {
+  "id": "R04",
+  "klaim": "Uji 2025: tidak ada model yang dilatih ≤2023 menangkap lonjakan",
+  "nilai": "galat terkecil 0.32 poin dari aktual 0.79 (model struktural B 0.35)",
+  "metode": "split temporal",
+  "sumber": "BPS + Google Trends"
+ },
+ {
+  "id": "R05",
+  "klaim": "Uji 2025 dengan latih ≤2024 (rolling origin)",
+  "nilai": "terbaik M3 struktural A (lansia) (tebakan 0.50 vs aktual 0.79); peluruhan murni menebak 0.33",
+  "metode": "rolling origin",
+  "sumber": "BPS + Google Trends"
+ },
+ {
+  "id": "R06",
+  "klaim": "Dekomposisi 2025: komponen konvensional vs digital",
+  "nilai": "konvensional ≈0.23%, digital ≈0.56% (71% dari total); 2022: digital ≈0.00%",
+  "metode": "model struktural (paparan × ancaman AI)",
+  "sumber": "BPS + Google Trends"
+ },
+ {
+  "id": "R07",
+  "klaim": "Nowcast 2026 (uji nanti saat BPS Lansia 2026 terbit)",
+  "nilai": "0.81% (80%: 0.74–0.87)",
+  "metode": "model struktural + Trends 2026 + proyeksi paparan 2026",
+  "sumber": "BPS + Google Trends"
+ },
+ {
+  "id": "R09",
+  "klaim": "Sensitivitas S1 terhadap batas ancaman AI (Tmax = 1,5 / 2 / 3 × level 2025)",
+  "nilai": "Tmax 1.5: 2045 2.22% · Tmax 2.0: 2045 2.88% · Tmax 3.0: 2045 4.21%; rentang bootstrap hanya memuat ketidakpastian parameter, asumsi skenario lebih menentukan",
+  "metode": "skenario deterministik",
+  "sumber": "model struktural"
+ },
+ {
+  "id": "R08-S1",
+  "klaim": "Skenario S1 tanpa perlindungan baru: % lansia korban (median [80%])",
+  "nilai": "2030: 1.77 [1.60–1.94] · 2035: 2.49 · 2045: 2.88 [2.57–3.17] · puncak 2045 (2.88)",
+  "metode": "model struktural + skenario komponen, bootstrap 3.000×",
+  "sumber": "BPS + Google Trends + OJK SNLIK + proyeksi notebook 03"
+ },
+ {
+  "id": "R08-S2",
+  "klaim": "Skenario S2 perlindungan bertahap: % lansia korban (median [80%])",
+  "nilai": "2030: 1.11 [1.02–1.20] · 2035: 0.69 · 2045: 0.48 [0.46–0.50] · puncak 2029 (1.11)",
+  "metode": "model struktural + skenario komponen, bootstrap 3.000×",
+  "sumber": "BPS + Google Trends + OJK SNLIK + proyeksi notebook 03"
+ },
+ {
+  "id": "R08-S3",
+  "klaim": "Skenario S3 intervensi kuat: % lansia korban (median [80%])",
+  "nilai": "2030: 0.67 [0.63–0.71] · 2035: 0.37 · 2045: 0.39 [0.38–0.41] · puncak 2027 (0.88)",
+  "metode": "model struktural + skenario komponen, bootstrap 3.000×",
+  "sumber": "BPS + Google Trends + OJK SNLIK + proyeksi notebook 03"
+ }
+]
