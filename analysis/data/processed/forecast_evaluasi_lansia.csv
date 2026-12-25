@@ -1,0 +1,11 @@
+data,model,jumlah tebakan,RMSE latih,RMSE uji,MAE uji,bias uji
+Nasional,kurva-S gabungan,3,0.6605,1.7861,1.54,0.1158
+Nasional,kurva-S bobot 50/50,3,0.6584,1.7855,1.5292,0.0937
+Nasional,linier,3,0.4721,2.3886,2.2167,-1.4522
+Nasional,drift,3,0.616,2.5743,2.3094,-1.7528
+Nasional,naif (= tahun terakhir),3,6.5705,8.1411,7.5067,-7.5067
+32 provinsi,kurva-S gabungan,96,1.0225,3.6519,2.908,-0.3348
+32 provinsi,kurva-S bobot 50/50,96,1.021,3.6479,2.9045,-0.3619
+32 provinsi,linier,96,0.943,4.1817,3.4254,-2.1686
+32 provinsi,drift,96,1.1679,4.3696,3.5012,-2.3403
+32 provinsi,naif (= tahun terakhir),96,7.6488,9.3083,8.3808,-8.3373

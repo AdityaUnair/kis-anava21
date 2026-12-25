@@ -83,7 +83,9 @@ Dihasilkan otomatis oleh `notebooks/01_analisis_lansia_penipuan_ai.ipynb`. Statu
 | F12 | Ketimpangan antarprovinsi (koefisien variasi) | 0.193 (2025) → 0.008 (2045) | CV proyeksi dasar | BPS Statistik Telekomunikasi Indonesia 2025 (Lampiran 8–10) |
 | F16 | Catatan konvergensi 2045 | CV antarprovinsi turun ke 0.008 sebagian karena semua provinsi diberi batas atas K yang sama; urutan 2030 (n≥90% = 11) lebih informatif daripada angka 2045 | keterbatasan model | BPS Statistik Telekomunikasi Indonesia 2025 (Lampiran 8–10) |
 | F13 | Sensitivitas: proyeksi lansia 2045 bila K = 92 vs 99 | 89.4% vs 95.6% | ensemble deterministik per K | BPS Statistik Lansia 2021–2025 |
-
+| F17 | Uji asumsi model lansia, K=96 (logistik / Gompertz) | p kemiringan 0,0009 / 0,0011 · p linearitas 0,898 / 0,683 · Shapiro–Wilk 0,909 / 0,332 · Durbin–Watson 0,971 / 0,908 · Breusch–Pagan 0,789 / 0,384; n=5, daya uji rendah (Shapiro 17%) | OLS pada skala transformasi; p DW dan BP dari simulasi | BPS Statistik Lansia 2021–2025 |
+| F18 | Akurasi tebakan 1–2 tahun akses lansia, 32 provinsi | kurva-S MAE 2,91, RMSE 3,65 poin; linier 3,43 / 4,18; naif 8,38 / 9,31 (96 tebakan per model) | backtest urut waktu | BPS Statistik Lansia 2021–2025 |
+| F19 | Pemeriksaan overfit dan cakupan rentang, lansia | RMSE latih/uji nasional: kurva-S 0,66/1,79, linier 0,47/2,39; rentang 80% memuat nilai 2025 di 78% provinsi | latih vs uji; cakupan empiris | BPS Statistik Lansia 2021–2025 |
 
 ## Risiko penipuan lansia (notebook 04)
 

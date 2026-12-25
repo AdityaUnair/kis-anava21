@@ -131,5 +131,26 @@
   "nilai": "89.4% vs 95.6%",
   "metode": "ensemble deterministik per K",
   "sumber": "BPS Statistik Lansia 2021–2025"
+ },
+ {
+  "id": "F17",
+  "klaim": "Uji asumsi model lansia, K=96 (logistik / Gompertz)",
+  "nilai": "p kemiringan 0,0009 / 0,0011 · p linearitas 0,898 / 0,683 · Shapiro–Wilk 0,909 / 0,332 · Durbin–Watson 0,971 / 0,908 · Breusch–Pagan 0,789 / 0,384; n=5, daya uji rendah (Shapiro 17%)",
+  "metode": "OLS pada skala transformasi; p DW dan BP dari simulasi",
+  "sumber": "BPS Statistik Lansia 2021–2025"
+ },
+ {
+  "id": "F18",
+  "klaim": "Akurasi tebakan 1–2 tahun akses lansia, 32 provinsi",
+  "nilai": "kurva-S MAE 2,91, RMSE 3,65 poin; linier 3,43 / 4,18; naif 8,38 / 9,31 (96 tebakan per model)",
+  "metode": "backtest urut waktu",
+  "sumber": "BPS Statistik Lansia 2021–2025"
+ },
+ {
+  "id": "F19",
+  "klaim": "Pemeriksaan overfit dan cakupan rentang, lansia",
+  "nilai": "RMSE latih/uji nasional: kurva-S 0,66/1,79, linier 0,47/2,39; rentang 80% memuat nilai 2025 di 78% provinsi",
+  "metode": "latih vs uji; cakupan empiris",
+  "sumber": "BPS Statistik Lansia 2021–2025"
  }
 ]

@@ -280,12 +280,111 @@ S = pd.DataFrame(sens).set_index("K"); display(S.round(1))
 claim("F13", "Sensitivitas: proyeksi lansia 2045 bila K = 92 vs 99", f"{S.loc[K_LO,'Lansia 2045']:.1f}% vs {S.loc[K_HI,'Lansia 2045']:.1f}%", "ensemble deterministik per K", "BPS Statistik Lansia 2021–2025")
 """)
 
+md(r"""
+## 6. Uji asumsi dan evaluasi model lansia 60+
+Bagian ini menjawab tiga pertanyaan:
+1. **Apakah asumsi OLS terpenuhi?** Kedua kurva ditaksir dengan OLS pada skala transformasi, jadi asumsinya diperiksa pada residual di skala itu: linearitas, kenormalan, autokorelasi, dan homoskedastisitas.
+2. **Seberapa jauh tebakannya meleset?** Model dilatih hanya dengan tahun-tahun awal, lalu menebak tahun berikutnya yang sudah ada jawabannya (MAE, RMSE, bias).
+3. **Apakah model overfit?** Galat data latih dibandingkan dengan galat data uji.
+
+Pembagian datanya mengikuti urutan waktu, bukan diacak: latih 2021–2023 menebak 2024 dan 2025, lalu latih 2021–2024 menebak 2025. Tidak ada data validasi terpisah karena titiknya hanya lima.
+
+p-value Durbin–Watson dan Breusch–Pagan dihitung dengan simulasi (200.000 residual normal acak dengan desain yang sama), karena tabel dan pendekatan chi-kuadratnya tidak akurat untuk n = 5.
+""")
+
+code(r"""
+R6 = np.random.default_rng(42)   # generator terpisah, supaya hasil bagian 1–5 tidak berubah
+yl = lan.loc[[2021, 2022, 2023, 2024, 2025]].values.astype(float); t5 = np.arange(5.); n5 = 5
+X5 = np.c_[np.ones(n5), t5]; M5 = np.eye(n5) - X5 @ np.linalg.inv(X5.T @ X5) @ X5.T
+dw = lambda e: (np.diff(e, axis=-1)**2).sum(-1)/(e**2).sum(-1)
+def bp(e):
+    g = e**2; g = g - g.mean(-1, keepdims=True); tc = t5 - t5.mean()
+    return n5*((g @ tc)**2/(tc @ tc))/(g**2).sum(-1)
+E0 = R6.standard_normal((200000, n5)) @ M5; D0, B0 = dw(E0), bp(E0)
+rows = []; RES = {}
+for K in [K_LO, K_BASE, K_HI]:
+    for mname in TR:
+        z = TR[mname][0](yl, K); e = M5 @ z; r = stats.linregress(t5, z); d = dw(e)
+        if K == K_BASE: RES[mname] = e/np.sqrt((e**2).sum()/(n5-2))
+        q = sm.OLS(z, np.c_[X5, t5**2]).fit()
+        rows.append({"K": K, "model": mname, "R²": r.rvalue**2, "p kemiringan": r.pvalue, "p linearitas (suku kuadrat)": q.pvalues[2],
+                     "p Shapiro–Wilk": stats.shapiro(e).pvalue, "Durbin–Watson": d, "p Durbin–Watson": 2*min((D0 <= d).mean(), (D0 >= d).mean()),
+                     "p Breusch–Pagan": (B0 >= bp(e)).mean()})
+UJI = pd.DataFrame(rows).set_index(["K", "model"]); display(UJI.round(4))
+UJI.round(5).to_csv(PROC/"forecast_uji_asumsi_lansia.csv")
+daya = np.mean([stats.shapiro(R6.exponential(size=5)).pvalue < .05 for _ in range(4000)])
+print(f"Daya uji Shapiro–Wilk pada n = 5 untuk data yang jelas tidak normal (eksponensial): {daya:.0%}")
+u = UJI.loc[K_BASE]; f3 = lambda c, k=3: " / ".join(f"{v:.{k}f}" for v in u[c]).replace(".", ",")
+claim("F17", "Uji asumsi model lansia, K=96 (logistik / Gompertz)", f"p kemiringan {f3('p kemiringan', 4)} · p linearitas {f3('p linearitas (suku kuadrat)')} · Shapiro–Wilk {f3('p Shapiro–Wilk')} · Durbin–Watson {f3('p Durbin–Watson')} · Breusch–Pagan {f3('p Breusch–Pagan')}; n=5, daya uji rendah (Shapiro {daya:.0%})", "OLS pada skala transformasi; p DW dan BP dari simulasi", "BPS Statistik Lansia 2021–2025")
+""")
+
+code(r"""
+panel = wide("internet_pct"); panel = panel.drop(index=[i for i in panel.index if i == "Indonesia" or "Papua" in i])[[2021, 2022, 2023, 2024, 2025]].dropna()
+def kurva(name, x, y, q):
+    x, y, q = np.asarray(x, float), np.asarray(y, float), np.asarray(q, float)
+    if name == "linier": b, a = np.polyfit(x, y, 1); return a + b*q
+    if name == "drift": return y[-1] + (y[-1]-y[0])/(x[-1]-x[0])*(q - x[-1])
+    if name == "naif (= tahun terakhir)": return np.full(len(q), y[-1])
+    w = W if name == "kurva-S gabungan" else {"logistik": .5, "gompertz": .5}
+    out = 0
+    for mname in TR:
+        b, a = np.polyfit(x, TR[mname][0](y, K_BASE), 1); out = out + w[mname]*TR[mname][1](a + b*q, K_BASE)
+    return out
+NAMA = ["kurva-S gabungan", "kurva-S bobot 50/50", "linier", "drift", "naif (= tahun terakhir)"]
+rms = lambda e: np.sqrt(np.mean(np.square(e)))
+rows = []; GALAT = {}
+for lab, D in [("Nasional", yl[None, :]), ("32 provinsi", panel.values)]:
+    for nm in NAMA:
+        tr = np.concatenate([kurva(nm, np.arange(h), r[:h], np.arange(h)) - r[:h] for h in (3, 4) for r in D])
+        te = np.array([kurva(nm, np.arange(h), r[:h], [q])[0] - r[q] for h, q in ((3, 3), (3, 4), (4, 4)) for r in D]); GALAT[lab, nm] = te
+        rows.append({"data": lab, "model": nm, "jumlah tebakan": len(te), "RMSE latih": rms(tr), "RMSE uji": rms(te), "MAE uji": np.abs(te).mean(), "bias uji": te.mean()})
+EV = pd.DataFrame(rows).set_index(["data", "model"]); display(EV.round(2)); EV.round(4).to_csv(PROC/"forecast_evaluasi_lansia.csv")
+
+def rentang80(y, h, q, galat_data, n=4000):
+    x = np.arange(h, dtype=float); X = np.c_[np.ones(h), x]; iv = np.linalg.inv(X.T @ X); v = np.array([1, q]); out = []
+    for mname in TR:
+        for K in np.linspace(K_LO, K_HI, 5):
+            z = TR[mname][0](y[:h], K); b = iv @ X.T @ z; s2 = ((z - X @ b)**2).sum()/(h-2)
+            out.append(TR[mname][1](v @ b + np.sqrt(s2*(v @ iv @ v + galat_data))*R6.standard_t(h-2, int(n*W[mname]/5)), K))
+    return np.percentile(np.concatenate(out), [10, 90])
+a25 = panel[2025].values; CAK = {}
+for lab, g in [("hanya parameter (dipakai di bagian 3)", 0), ("parameter + galat data", 1)]:
+    R_ = np.array([rentang80(r, 4, 4, g) for r in panel.values]); CAK[lab] = np.mean((a25 >= R_[:, 0]) & (a25 <= R_[:, 1]))
+    print(f"Cakupan rentang 80%, {lab}: {CAK[lab]:.0%} dari {len(a25)} provinsi")
+ks, li, nv = (EV.loc[("32 provinsi", m)] for m in ["kurva-S gabungan", "linier", "naif (= tahun terakhir)"])
+km = lambda v: f"{v:.2f}".replace(".", ",")
+claim("F18", "Akurasi tebakan 1–2 tahun akses lansia, 32 provinsi", f"kurva-S MAE {km(ks['MAE uji'])}, RMSE {km(ks['RMSE uji'])} poin; linier {km(li['MAE uji'])} / {km(li['RMSE uji'])}; naif {km(nv['MAE uji'])} / {km(nv['RMSE uji'])} ({int(ks['jumlah tebakan'])} tebakan per model)", "backtest urut waktu", "BPS Statistik Lansia 2021–2025")
+nk, nl = EV.loc[("Nasional", "kurva-S gabungan")], EV.loc[("Nasional", "linier")]
+claim("F19", "Pemeriksaan overfit dan cakupan rentang, lansia", f"RMSE latih/uji nasional: kurva-S {km(nk['RMSE latih'])}/{km(nk['RMSE uji'])}, linier {km(nl['RMSE latih'])}/{km(nl['RMSE uji'])}; rentang 80% memuat nilai 2025 di {CAK['hanya parameter (dipakai di bagian 3)']:.0%} provinsi", "latih vs uji; cakupan empiris", "BPS Statistik Lansia 2021–2025")
+
+fig, axes = plt.subplots(1, 2, figsize=(12, 4))
+ax = axes[0]
+for (mname, e), c, mk in zip(RES.items(), [NAVY, TERRA], ["o", "s"]): ax.plot([2021, 2022, 2023, 2024, 2025], e, mk+"-", color=c, label=mname, lw=1.5)
+ax.axhline(0, color=GREY, lw=1); ax.set_xticks([2021, 2022, 2023, 2024, 2025]); ax.set(ylabel="Residual terstandar", title="Residual model lansia (K = 96)"); ax.legend(frameon=False)
+ax = axes[1]; q = EV.loc["32 provinsi"].drop(index="kurva-S bobot 50/50").sort_values("MAE uji", ascending=False)
+ax.barh(q.index, q["MAE uji"], color=[TEAL if i.startswith("kurva") else GREY for i in q.index])
+for i, v in enumerate(q["MAE uji"]): ax.text(v+.1, i, km(v), va="center", fontsize=9)
+ax.set(xlabel="MAE (poin persen)", title="Rata-rata meleset, 96 tebakan di 32 provinsi")
+plt.tight_layout(); plt.savefig(FIG/"fig16_uji_model_lansia.png", bbox_inches="tight"); plt.show()
+""")
+
+md(r"""
+**Cara membaca hasilnya**
+- **Asumsi:** tidak ada uji yang menolak asumsi pada taraf 5%, untuk ketiga nilai K. Ini **bukan bukti** bahwa asumsinya terpenuhi. Dengan 5 titik, uji-uji ini jarang bisa mendeteksi pelanggaran, seperti terlihat dari daya Shapiro–Wilk di atas. Tulis "tidak ditemukan pelanggaran", jangan "asumsi terbukti".
+- **Akurasi:** kurva-S lebih kecil galatnya daripada garis lurus dan jauh lebih kecil daripada tebakan "sama dengan tahun lalu". Pada tebakan satu tahun dengan latih 2021–2023, garis lurus sedikit lebih baik, jadi keunggulannya tidak mutlak.
+- **Overfit:** galat uji lebih besar daripada galat latih, dan itu wajar untuk semua model. Kurva-S hanya punya dua parameter per kurva. R² tinggi pada 5 titik bukan ukuran akurasi ramalan, jadi pakailah MAE dan RMSE uji.
+- **Bobot gabungan** berasal dari backtest penduduk 5+ (bagian 2) yang ikut memakai data 2025. Karena itu bobot 50/50 ditampilkan sebagai pembanding, dan hasilnya hampir sama.
+- **Batas validasi:** yang teruji hanya tebakan 1–2 tahun ke depan. Angka 2030 dan 2045 tidak punya kunci jawaban, jadi selalu tulis dengan rentangnya.
+""")
+
 code(r"""
 reg = EXP/"CLAIMS_REGISTER.md"; txt = reg.read_text(encoding="utf-8")
-txt = re.split(r"\n\n## Forecasting \(notebook 03\)", txt)[0]
+bagian = re.split(r"\n\n## Forecasting \(notebook 03\)", txt); txt = bagian[0]
+m_ = re.search(r"\n\n## (?!Forecasting \(notebook 03\)).*", bagian[1], re.S) if len(bagian) > 1 else None
+ekor = m_.group(0) if m_ else ""   # bagian notebook lain (mis. notebook 04) tetap dipertahankan
 txt += "\n\n## Forecasting (notebook 03)\n\n| ID | Klaim | Nilai | Metode | Sumber |\n|---|---|---|---|---|\n" + "".join(
     f"| {c['id']} | {c['klaim']} | {c['nilai']} | {c['metode']} | {c['sumber']} |\n" for c in CLAIMS)
-reg.write_text(txt, encoding="utf-8")
+reg.write_text(txt.rstrip("\n") + (ekor or "\n"), encoding="utf-8")
 json.dump(CLAIMS, open(EXP/"claims_03_forecast.json", "w"), ensure_ascii=False, indent=1)
 print(len(CLAIMS), "klaim forecasting ditulis")
 """)
