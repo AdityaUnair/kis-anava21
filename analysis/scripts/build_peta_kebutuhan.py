@@ -1,4 +1,5 @@
 # Peta kebutuhan perlindungan lansia per provinsi. Jalankan dari folder utama proyek.
+# Hasil gambarnya: analysis/figures/fig17_peta_kebutuhan_lansia.png
 import json,csv
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -37,4 +38,5 @@ ax.plot([106.8,103.6],[-6.3,-7.95],color="#333",lw=.9,zorder=5)
 ax.legend(handles=H,loc="upper right",fontsize=11.5,frameon=False,ncol=2,bbox_to_anchor=(1,1.0))
 ax.set_xlim(94.5,145.5); ax.set_ylim(-13.2,10.6); ax.set_aspect(1); ax.axis("off")
 ax.text(94.8,-12.9,"Dihitung dari persentase lansia di tiap provinsi, bukan jumlah orangnya. Peta menunjukkan potensi risiko, bukan jumlah korban.\nSumber: BPS, Statistik Penduduk Lanjut Usia 2025, diolah.",fontsize=10,color="#555")
-fig.savefig("11_Peta_Kebutuhan_Lansia_per_Provinsi.png",bbox_inches="tight",facecolor="white")
+for keluaran in ["11_Peta_Kebutuhan_Lansia_per_Provinsi.png","analysis/figures/fig17_peta_kebutuhan_lansia.png"]:
+    fig.savefig(keluaran,bbox_inches="tight",facecolor="white")
