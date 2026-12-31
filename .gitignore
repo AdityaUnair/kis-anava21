@@ -13,3 +13,8 @@ __pycache__/
 
 # Berkas berisi data pribadi ketua tim
 *Orisinalitas*
+
+# Node.js / Vite website
+web/node_modules/
+web/dist/
+
